@@ -2,8 +2,12 @@ import type Site from "lume/core/site.ts";
 import type { Page } from "lume/core/file.ts";
 import { pruefeKapitel } from "../inhalt/pruefe_kapitel.ts";
 
+/** Seiten unter diesem Pfad müssen ein Kurs-Frontmatter haben. */
+const KURS_ORDNER = "/kurse/";
+
 /**
- * Lume-Plugin: prüft das Frontmatter aller Markdown-Seiten mit `kurs`.
+ * Lume-Plugin: prüft das Frontmatter aller Markdown-Seiten mit `kurs`
+ * oder unter `src/kurse/`.
  * Warnungen gehen an `console.warn`, Fehler werden gesammelt und am Ende
  * als ein Build-Fehler geworfen.
  */
@@ -12,8 +16,9 @@ export function inhaltCheck() {
     site.preprocess([".md"], (pages: Page[]) => {
       const fehler: string[] = [];
       for (const page of pages) {
-        if (page.data.kurs === undefined) continue;
         const pfad = `${page.src.path}${page.src.ext ?? ""}`;
+        const imKursOrdner = pfad.startsWith(KURS_ORDNER);
+        if (page.data.kurs === undefined && !imKursOrdner) continue;
         const body = page.data.content ?? page.content;
         const { fehler: f, warnungen } = pruefeKapitel(
           { ...page.data, content: body },

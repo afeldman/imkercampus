@@ -2,6 +2,7 @@ import { KURSE } from "./schema.ts";
 import { istText, istTextListe } from "./typen.ts";
 import { pruefeFragen } from "./pruefe_fragen.ts";
 import { pruefeAnhaenge } from "./pruefe_anhaenge.ts";
+import { heikelFehler } from "./heikel.ts";
 
 export interface Ergebnis {
   fehler: string[];
@@ -9,9 +10,6 @@ export interface Ergebnis {
 }
 
 const STATUS = ["entwurf-ki", "geprueft"];
-
-/** Mengenangabe wie „60 ml“ oder „3 Tage“ in heiklen Kapiteln. */
-const MENGE = /\d+\s?(ml|mg|g|%|Tage)\b/;
 
 /**
  * Prüft das Frontmatter eines Kapitels. `data.content` ist der Markdown-Body.
@@ -65,11 +63,4 @@ function statusfehler(data: Record<string, unknown>): string[] {
   if (!istText(data.geprueft_von)) fehler.push("geprueft_von fehlt");
   if (!istText(data.geprueft_am)) fehler.push("geprueft_am fehlt");
   return fehler;
-}
-
-function heikelFehler(data: Record<string, unknown>): string[] {
-  if (data.heikel !== true || typeof data.content !== "string") return [];
-  return MENGE.test(data.content)
-    ? ["heikles Kapitel enthält Mengenangabe"]
-    : [];
 }
