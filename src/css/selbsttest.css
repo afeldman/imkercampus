@@ -116,3 +116,7 @@
   font-family: var(--schrift-bedienung);
   font-weight: 600;
 }
+
+.selbsttest__abschluss:empty {
+  display: none;
+}

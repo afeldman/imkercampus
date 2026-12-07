@@ -9,7 +9,13 @@ liegen in `src/bilder/` und werden über `_config.ts` kopiert.
 
 ## Bilder erzeugen mit ComfyUI
 
-1. ComfyUI starten:
+1. ComfyUI starten. Ist ComfyUI mit uv eingerichtet, so:
+
+   ```sh
+   cd ~/Documents/comfy/ComfyUI && uv run python main.py
+   ```
+
+   Sonst ohne uv:
 
    ```sh
    cd ~/Documents/comfy/ComfyUI && python main.py

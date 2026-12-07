@@ -68,9 +68,9 @@ Das Arbeitsblatt steht als eigene Seite zum Drucken bereit, ohne Lösungen:
 
 ## Lösungen für Lehrkräfte
 
-**Aufgabe 1:** Königin, Arbeiterinnen, Drohnen. Die Königin legt die Eier. Die
-Arbeiterin sammelt Nektar und Pollen. Die Drohnen haben keinen Stachel und
-sammeln kein Futter.
+**Aufgabe 1:** Die Lücken in der Reihenfolge: (1) Königin, (2) Arbeiterinnen,
+(3) Drohnen. Danach: Die Königin legt die Eier. Die Arbeiterin sammelt Nektar
+und Pollen. Die Drohnen haben keinen Stachel und sammeln kein Futter.
 
 **Aufgabe 2:** 1 K, 2 A, 3 D, 4 A, 5 K, 6 D
 

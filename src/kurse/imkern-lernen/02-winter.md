@@ -136,8 +136,8 @@ stürmischen Nächten den Stand.
 
 ## Winterbehandlung gegen Varroa
 
-Die Varroa-Milbe ist eine der größten Gefahren für Bienenvölker. Ob und wie du
-im Winter behandelst, hängt von vielen Faktoren ab. Die Details, welche Mittel
+Die Varroamilbe ist eine der größten Gefahren für Bienenvölker. Ob und wie du im
+Winter behandelst, hängt von vielen Faktoren ab. Die Details, welche Mittel
 zugelassen sind und wie sie richtig angewendet werden, findest du im Kapitel
 [Varroa-Behandlung](/kurse/bienengesundheit/03-varroa-behandlung/). Halte dich
 immer an die Anleitung des zugelassenen Mittels.

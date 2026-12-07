@@ -33,6 +33,12 @@ Hinweise für Claude Code in diesem Repo.
 
 - `_config.ts`: Lume-Konfiguration (`src/` als Quelle)
 - `src/_includes/layouts/`: Vento-Layouts
-- `src/index.md`: Startseite
+- `src/index.vto`: Startseite
+- `src/_data/`: Daten (`kurse.yml`, `glossar.yml`)
+- `src/js/`: Browser-Module (Selbsttest, Fortschritt), ohne Build-Schritt
+- `lib/`: Reine Logik für Build und Vorlagen, mit Tests in `tests/`
+- `bilder/prompts/`: Prompts für Kapitelbilder, Liste mit
+  `deno task bilder:offen`
+- `scripts/`: Hilfsskripte, z. B. `bild_prompts_liste.ts`
 - `tests/helpers.ts`: `readSite()` liest aus `_site_test/`
 - `tests/`: Tests gegen den generierten Build
