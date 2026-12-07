@@ -26,9 +26,8 @@ layout: layouts/basis.vto
 {{ /for }}
 {{ /if }}
 {{ if selbsttest }}
-<section id="selbsttest">
-  <h2>Selbsttest</h2>
-</section>
+{{ include "teile/selbsttest.vto" }}
+<script type="module" src="/js/selbsttest/ui.js"></script>
 {{ /if }}
 {{ if quellen }}{{ include "teile/quellen.vto" }}{{ /if }}
 {{ if nav.vorher || nav.nachher }}

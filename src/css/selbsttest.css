@@ -1,0 +1,118 @@
+.selbsttest {
+  margin-top: 32px;
+}
+
+.frage {
+  min-width: 0;
+  margin: 0 0 24px;
+  padding: 16px;
+  border: 1px solid var(--linie);
+  border-radius: 4px;
+  background: var(--flaeche);
+}
+
+.frage legend {
+  padding: 0 4px;
+  font-family: var(--schrift-bedienung);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+.frage__nummer {
+  display: block;
+  font-size: 16px;
+  color: var(--tinte-gedaempft);
+}
+
+.optionen {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.optionen label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 8px 4px;
+  cursor: pointer;
+  font-family: var(--schrift-bedienung);
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.optionen input {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: var(--primaer);
+}
+
+.frage__pruefen {
+  margin-top: 12px;
+  padding: 0 20px;
+  border: 2px solid var(--primaer);
+  border-radius: 4px;
+  background: var(--primaer);
+  color: var(--auf-primaer);
+  cursor: pointer;
+}
+
+.rueckmeldung {
+  margin: 12px 0 0;
+  padding: 12px 16px;
+  border-radius: 4px;
+  font-family: var(--schrift-bedienung);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--tinte);
+  background: var(--flaeche-tief);
+}
+
+.rueckmeldung:empty {
+  display: none;
+}
+
+.rueckmeldung[data-status="richtig"] {
+  color: var(--erfolg);
+  background: var(--erfolg-flaeche);
+}
+
+.rueckmeldung[data-status="falsch"] {
+  color: var(--fehler);
+  background: var(--fehler-flaeche);
+}
+
+.loesung {
+  margin-top: 16px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--linie);
+}
+
+.loesung summary {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  cursor: pointer;
+  font-family: var(--schrift-bedienung);
+  font-weight: 600;
+  color: var(--primaer);
+}
+
+.js .loesung:not(.loesung--offen) {
+  display: none;
+}
+
+.selbsttest__abschluss {
+  margin-top: 24px;
+  padding: 12px 16px;
+  border-radius: 4px;
+  background: var(--flaeche-tief);
+  font-family: var(--schrift-bedienung);
+  font-weight: 600;
+}
