@@ -7,7 +7,7 @@ zielgruppe: [imker]
 status: entwurf-ki
 heikel: true
 quellen:
-  - titel: Bienenkrankheiten (Bayerische Landesamt für Gesundheit und Lebensmittelsicherheit, LGL)
+  - titel: Bienenkrankheiten (Bayerisches Landesamt für Gesundheit und Lebensmittelsicherheit, LGL)
     url: https://www.lgl.bayern.de/tiergesundheit/tierkrankheiten/tierkrankheiten_a_z/bienenkrankheiten.htm
   - titel: Bienenkrankheiten und Schädlinge (Bayerische Landesanstalt für Weinbau und Gartenbau, Fachzentrum Bienen)
     url: https://www.lwg.bayern.de/bienen/krankheiten/index.php
@@ -90,8 +90,9 @@ den Kot der Bienen in den Stock und in die Umgebung. Fast jedes Volk trägt die
 Erreger in sich, doch sichtbar wird die Krankheit vor allem bei geschwächten
 Völkern und nach langen Schlechtwetterphasen.
 
-Du erkennst sie an Kotspuren auf den Waben und am Flugloch, an einem stark
-aufgeblähten Hinterleib und an Bienen, die nicht mehr richtig fliegen können.
+Bei Nosema apis erkennst du die Krankheit oft an Kotspuren auf den Waben und am
+Flugloch. Bei Nosema ceranae fehlen solche Spuren oft. Auffällig sind dann ein
+stark aufgeblähter Hinterleib und Bienen, die nicht mehr richtig fliegen können.
 Vorbeugen hilft dir, wenn du sauber arbeitest. Halte die Waben sauber, sorge für
 eine gute Wasserversorgung und gib kein Futter aus fremden Völkern weiter. Ein
 zugelassenes Mittel gegen Nosemose gibt es nach Auskunft der Fachstellen derzeit
@@ -114,11 +115,12 @@ Volk lassen sich oft nur vor Ort klären.
 
 Sackbrut ist eine Viruserkrankung der Brut. Die Larve stirbt ab und bildet einen
 wassergefüllten Sack. Lässt sich dieser Sack als Ganzes von der Zellwand
-abziehen, liegt der Verdacht nahe. Eine direkte Behandlung gibt es nicht.
-Stärkst du das Volk durch gute Völkerführung und hältst du die Varroa im Griff,
-schützt du die Brut am besten. Mehr dazu findest du im Kapitel Bienengesundheit.
-Bei auffälliger Brut hilft ein Blick durch eine erfahrene Imkerin oder einen
-erfahrenen Imker oder eine Probe bei der Fachstelle.
+abziehen, liegt der Verdacht nahe. Eine direkte Behandlung gibt es nicht. Ein
+gut geführtes, starkes Volk mit niedriger Varroa-Belastung schützt die Brut am
+besten. Mehr dazu findest du im Kapitel
+[Varroa](/kurse/bienengesundheit/02-varroa/). Bei auffälliger Brut hilft ein
+Blick durch eine erfahrene Imkerin oder einen erfahrenen Imker oder eine Probe
+bei der Fachstelle.
 
 ### Viren allgemein
 
@@ -162,8 +164,8 @@ Meldewege und Fristen stehen in der amtlichen Quelle:
 
 Die Tropilaelaps-Milbe ist eine Milbe, die sich an der Brut vermehrt. Sie ist
 anzeigepflichtig. Die Milbe ähnelt der Varroa, bewegt sich aber deutlich
-schneller. Nach unserem derzeitigen Kenntnisstand ist sie in Deutschland bisher
-nicht nachgewiesen. Die Lage kann sich ändern. Deshalb gilt: Verwechselst du
+schneller. Nach derzeitigem Kenntnisstand ist sie in Deutschland bisher nicht
+nachgewiesen, die Lage kann sich aber ändern. Deshalb gilt: Verwechselst du
 etwas mit dieser Milbe, meldest du es sofort der zuständigen Behörde und
 behandelst nichts selbst. Vorbeugen heißt auch hier, keine Bienen oder
 Materialien aus unbekannten Quellen einzuführen.
@@ -180,8 +182,8 @@ Verwechsle sie nicht mit der heimischen Europäischen Hornisse. Diese steht unte
 Schutz und darf weder getötet noch an ihrem Nest gestört werden. Sichtungen und
 Nester meldest du über das Meldeportal deines Bundeslandes oder bei der
 zuständigen Stelle. Ein Foto hilft bei der Bestimmung. Wenn ein Nest in der Nähe
-deines Standes liegt, lass es von Fachleuten beurteilen. Eine Übersicht über die
-Lage in den einzelnen Ländern bietet die
+deines Standes liegt, lass es von Fachleuten beurteilen. Hinweise zur Lage in
+Bayern bietet die
 [LWG Bayern](https://www.lwg.bayern.de/bienen/krankheiten/index.php).
 
 ### Wespen

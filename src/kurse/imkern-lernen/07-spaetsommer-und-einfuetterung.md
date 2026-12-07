@@ -106,11 +106,11 @@ Gegen Varroa gibt es zugelassene Mittel. Sie wirken nur richtig, wenn du
 Zeitpunkt, Anwendung und alle Vorgaben genau einhältst. Ob und wann du
 behandelst, hängt vom Befall ab, den du zuvor festgestellt hast.
 
-Die genauen Vorgaben stehen in der Gebrauchsanleitung des Mittels und in der
+Die genauen Vorgaben stehen in der Gebrauchsinformation des Mittels und in der
 amtlichen Quelle. Das Kapitel
 [Varroa-Behandlung](/kurse/bienengesundheit/03-varroa-behandlung/) erklärt die
-Grundsätze. Frag im Zweifel bei einem erfahrenen Imker oder bei deiner
-Fachberatung nach.
+Grundsätze. Du behandelst nie bei aufgesetztem Honigraum. Frag im Zweifel bei
+einem erfahrenen Imker oder bei deiner Fachberatung nach.
 
 ## Einfüttern mit geeignetem Winterfutter
 

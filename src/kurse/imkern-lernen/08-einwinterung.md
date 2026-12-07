@@ -83,31 +83,34 @@ der bis zum Frühjahr reicht, und du kontrollierst ihn, indem du die Waben
 ansiehst und hebst. Fehlt Futter, ergänzt du es rechtzeitig, am besten bevor die
 Temperaturen stark fallen. Füttere nach Anleitung und achte darauf, dass du
 nicht zu viel auf einmal gibst. Die genaue Menge hängt von der Volksstärke ab.
-Für die Mengen und das Vorgehen beim Füttern schaust du in die Fachquellen und
-ins Kapitel [Winter](/kurse/imkern-lernen/02-winter/).
+Für die Mengen schaust du in die Fachquellen. Das Vorgehen beim Füttern erklärt
+das Kapitel
+[Spätsommer und Einfütterung](/kurse/imkern-lernen/07-spaetsommer-und-einfuetterung/).
 
 ## Gesundheit im Blick behalten
 
 Ein gesundes Volk übersteht den Winter deutlich besser. Achte deshalb auf
 Krankheitszeichen und auf den Varroabefall. Die Milbe ist der größte
 Gefahrenfaktor für die Völker, und ihre Behandlung gehört in den Spätsommer und
-Herbst. Wie du die Milbe erkennst und welche Mittel zugelassen sind, erfährst du
-im Kapitel
-[Weitere Krankheiten und Schädlinge](/kurse/bienengesundheit/05-weitere-krankheiten-und-schaedlinge/).
-Halte dich bei jeder Behandlung strikt an die Anleitung des zugelassenen
-Mittels.
+Herbst. Wie du die Milbe erkennst, zeigt das Kapitel
+[Varroa](/kurse/bienengesundheit/02-varroa/). Welche Grundsätze für die
+Behandlung gelten, steht im Kapitel
+[Varroa-Behandlung](/kurse/bienengesundheit/03-varroa-behandlung/). Halte dich
+bei jeder Behandlung strikt an die Anleitung des zugelassenen Mittels.
 
 ## Schwache Völker vereinigen
 
-Ist ein Volk zu schwach, lohnt sich oft das Vereinigen mit einem zweiten
-schwachen Volk. Die Bienen beider Völker ergeben dann ein Volk, das im Winter
-eine stabile Traube bilden kann. Dafür gibt es zwei bewährte Wege. Beim Prinzip
-des Vereinigens setzt du die Bienen des schwächeren Volkes auf das stärkere und
-achtest darauf, dass beide Völker zueinander passen. Bei der Zeitungsmethode
-legst du ein Zeitungsblatt zwischen die beiden Zargen. Die Bienen nagen sich
-durch das Papier, und dabei gewöhnen sie sich am Geruch des jeweils anderen
-Volkes. So vermeidest du Kämpfe. Lass dich beim ersten Mal am besten von einer
-erfahrenen Imkerin oder einem Imker begleiten.
+Ist ein Volk zu schwach, kann sich das Vereinigen mit einem zweiten Volk lohnen.
+Vereinigen darfst du nur gesunde Völker. Ein Volk mit Krankheitsverdacht bleibt
+außen vor. Vor dem Vereinigen entnimmst du eine der beiden Königinnen, meist die
+schwächere. So entsteht ein Volk, das im Winter eine stabile Traube bilden kann.
+Dafür gibt es zwei bewährte Wege. Bei der Zeitungsmethode legst du ein
+Zeitungsblatt zwischen die beiden Zargen. Die Bienen nagen sich durch das
+Papier, und dabei gewöhnen sie sich am Geruch des jeweils anderen Volkes. So
+vermeidest du Kämpfe. Beim direkten Vereinigen setzt du die Bienen des
+schwächeren Volkes auf das stärkere und achtest darauf, dass beide Völker
+zueinander passen. Lass dich beim ersten Mal am besten von einer erfahrenen
+Imkerin oder einem Imker begleiten.
 
 ## Mäusegitter und sturmsicheres Flugloch
 

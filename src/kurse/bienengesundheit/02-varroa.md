@@ -71,8 +71,9 @@ erkennt.
 Die Varroamilbe stammt ursprünglich von der Östlichen Honigbiene. Dort haben
 Milbe und Biene über lange Zeit zusammengefunden, und das Volk kommt mit dem
 Befall meist gut zurecht. Mit dem Handel von Bienenvölkern hat sich die Milbe
-weltweit auf der Westlichen Honigbiene ausgebreitet. Unsere Bienen haben keine
-natürliche Abwehr gegen sie entwickelt.
+weltweit auf der Westlichen Honigbiene ausgebreitet. Die Westliche Honigbiene
+hat kaum wirksame Abwehr gegen sie entwickelt. Manche Völker zeigen aber
+Hygieneverhalten gegen die Milbe.
 
 ## Wie die Milbe lebt
 

@@ -98,7 +98,7 @@ Wege sind:
   verfüttert, kann den Erreger direkt ins Volk bringen.
 - **Waben und Gerät:** Rähmchen, Zargen, Werkzeug und Schleuder können Sporen
   tragen, wenn sie nicht gründlich gereinigt werden.
-- **Völker und Ableger:** Bienen, die ohne Gesundheitsbescheinigung den Standort
+- **Völker und Ableger:** Bienen, die ohne Gesundheitszeugnis den Standort
   wechseln, können Sporen in neue Bestände tragen.
 
 ## Woran du es erkennst
@@ -141,14 +141,14 @@ Kapitel.
 
 Die Futterkranzprobe ist eine Vorsorgeprobe. Dabei wird das Futter aus dem
 Bereich um die Brut entnommen und auf Sporen untersucht. Sie ist eine
-Eigenkontrolle, und viele Länder bieten solche Untersuchungen auch im Rahmen
-eines Monitorings an. Ein unauffälliges Ergebnis ist eine gute Grundlage, aber
-kein Freibrief. Frag bei deinem Veterinäramt oder Bieneninstitut nach, wie die
-Probe bei dir läuft.
+Eigenkontrolle, und viele Bundesländer bieten solche Untersuchungen auch im
+Rahmen eines Monitorings an. Ein unauffälliges Ergebnis ist eine gute Grundlage,
+aber kein Freibrief. Frag bei deinem Veterinäramt oder Bieneninstitut nach, wie
+die Probe bei dir läuft.
 
 Weitere Vorsorge ist einfach und wirkungsvoll:
 
-- Kaufe Völker nur mit Gesundheitsbescheinigung.
+- Kaufe Völker nur mit Gesundheitszeugnis.
 - Verfüttere keinen fremden Honig.
 - Vermeide Räuberei, zum Beispiel durch engere Stände und sorgfältige Arbeit am
   Volk.

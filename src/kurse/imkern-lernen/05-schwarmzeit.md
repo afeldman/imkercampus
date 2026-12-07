@@ -29,13 +29,15 @@ selbsttest:
     optionen:
       - Bestiftete Weiselzellen, also Zellen mit Eiern oder Larven
       - Ein Volk mit viel Brut und wenig Platz
-      - Eine Königin, die nur noch wenige Eier legt
+      - Ein Volk mit wenig Brut und reichlich freiem Platz im Brutnest
       - Ein Volk, das früh und viele Drohnen aufzieht
     richtig: [0, 1, 3]
     erklaerung: >-
       Bestiftete Weiselzellen zeigen den erwachten Schwarmtrieb am klarsten.
-      Ein volles Brutnest und viele Drohnen sprechen ebenfalls dafür. Eine
-      schwache Legeleistung deutet eher auf ein Problem mit der Königin hin.
+      Ein volles Brutnest und viele Drohnen sprechen ebenfalls dafür. Ein Volk
+      mit wenig Brut und viel freiem Platz spricht dagegen eher nicht dafür. Ein
+      Rückgang der Legeleistung kann dagegen ein Zeichen sein, denn die Königin
+      wirkt vor dem Schwarm oft „schlank“.
   - frage: Warum lohnt es sich, Völker in der Schwarmzeit regelmäßig zu kontrollieren?
     typ: einfach
     optionen:
@@ -129,8 +131,10 @@ viel Brut, dass das neue Volk lebensfähig bleibt, aber das alte Volk nicht
 geschwächt wird. Das neue Volk braucht eine eigene Königin oder die Möglichkeit,
 eine zu ziehen. Ein Ableger braucht Futter und Pflege, sonst hilft er nicht.
 
-Im Stammvolk lässt man aus Sicherheit meist mehrere offene Weiselzellen stehen.
-Das gehört zur Lenkung, nicht zur reinen Vorbeugung.
+Nach der Ablegerbildung kann es sinnvoll sein, im Stammvolk nur eine gute
+Weiselzelle zu belassen. Lässt du mehrere Weiselzellen stehen, können
+Nachschwärme abgehen. Wie du das im Einzelfall umsetzt, besprichst du am besten
+mit deinem Imkerpaten oder schaust in der Fachliteratur nach.
 
 ## Einen Schwarm einfangen
 
@@ -158,5 +162,7 @@ beim Stich oder bei Stichangst von Nachbarn.
 
 Wenn du merkst, dass ein Schwarm aus deinem Stand abgeht, handle schnell. Bemühe
 dich, ihn einzufangen. Informiere deine Nachbarn, wenn ein Schwarm irgendwo
-hängt. Die genauen Regeln in deiner Gemeinde und Meldewege kannst du bei deinem
-Imkerverein oder beim Veterinäramt erfragen.
+hängt. Die genauen Regeln in deiner Gemeinde erfragst du bei deinem Imkerverein
+oder bei der Gemeinde. Wem ein abgegangener Schwarm gehört, regelt die
+allgemeine Rechtslage im Bürgerlichen Gesetzbuch. Dazu gibt dir der Verein meist
+Auskunft.

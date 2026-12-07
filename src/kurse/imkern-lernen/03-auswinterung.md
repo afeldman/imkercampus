@@ -27,8 +27,9 @@ selbsttest:
     richtig: [1]
     erklaerung: >-
       Nach der Winterruhe fliegen die Bienen an einem geeigneten Tag aus, um
-      sich zu entleeren. Das Flugloch ist dann oft verschmutzt, ein Zeichen
-      dafür, dass Bienen im Stock leben.
+      sich zu entleeren. Etwas Kot am Flugloch ist dabei normal. Starke
+      Verschmutzung, etwa durch Durchfall (Ruhr), ist dagegen ein Warnzeichen,
+      zum Beispiel für Nosema.
   - frage: Warum solltest du die erste Durchsicht an einem warmen, windstillen Tag machen?
     typ: einfach
     optionen:
@@ -54,12 +55,14 @@ selbsttest:
     typ: einfach
     optionen:
       - Die Waben sofort in die Futterkiste geben, damit nichts verloren geht.
-      - Den Stock unverändert lassen und den Verdacht auf eine Krankheit abklären lassen.
+      - Die Beute bienendicht verschließen, nichts reinigen und nichts verteilen, und den Verdacht abklären lassen.
       - Den Stock mit anderen Völkern zusammenstellen, damit sie die Waben nutzen.
     richtig: [1]
     erklaerung: >-
-      Bei Totvölkern kann eine Bienenkrankheit die Ursache sein. Waben und
-      Stock dürfen dann nicht weitergenutzt werden, bis die Ursache geklärt ist.
+      Bei unklarer Todesursache oder Krankheitsverdacht bleibt alles unverändert:
+      Die Beute wird bienendicht verschlossen, nichts gereinigt und nichts verteilt.
+      Bienensachverständige oder das Veterinäramt klären den Verdacht. Erst wenn
+      eine Krankheit ausgeschlossen ist, darfst du reinigen.
 ---
 
 Der Winter ist vorbei, und die ersten warmen Tage locken die Bienen aus dem
@@ -120,7 +123,10 @@ Nicht jedes Volk übersteht den Winter. Bei einem toten Volk liegen oft Bienen
 auf dem Boden oder zwischen den Waben. Oft findest du auch Futterreste, während
 die Waben leer und ohne Brut sind. Ein solches Volk solltest du nicht einfach
 übergehen. Eine Bienenkrankheit kann die Ursache sein, etwa eine Brutkrankheit.
-Dann dürfen Waben und Stock nicht ohne Weiteres weiterverwendet werden.
+Bei unklarer Todesursache oder Verdacht auf Krankheit reinigst du deshalb nichts
+und verteilst nichts. Verschließe die Beute bienendicht und lass den Verdacht
+von Bienensachverständigen oder dem Veterinäramt abklären. Erst wenn eine
+Krankheit ausgeschlossen ist, reinigst du den Stock.
 
 Die Bienenseuchen-Verordnung regelt, wann ein Verdacht gemeldet werden muss. Bei
 Unsicherheit fragst du das zuständige Veterinäramt. Das
@@ -130,11 +136,12 @@ bietet außerdem Krankheitsdiagnostik an. Mehr dazu findest du im Kapitel
 
 ## Hygiene nach der Durchsicht
 
-Reinige den Boden des Stocks, sobald du das Volk gesehen hast. Kehre
-abgestorbene Bienen und Wachsreste heraus. Bei einem Totvolk trägst du
-Handschuhe, wäschst dir danach die Hände und desinfizierst Werkzeug. Das schützt
-dich und andere Völker im Stand. Stelle die Waben eines Totvolks nicht offen
-auf, damit keine Bienen von anderen Völkern Krankheitserreger verschleppen.
+Reinige den Boden des Stocks, sobald du das Volk gesehen hast. Bei Verdacht auf
+eine Krankheit wartest du damit, bis sie ausgeschlossen ist. Kehre abgestorbene
+Bienen und Wachsreste heraus. Bei einem Totvolk trägst du Handschuhe, wäschst
+dir danach die Hände und desinfizierst Werkzeug. Das schützt dich und andere
+Völker im Stand. Stelle die Waben eines Totvolks nicht offen auf, damit keine
+Bienen von anderen Völkern Krankheitserreger verschleppen.
 
 ## Notizen in der Stockkarte
 
@@ -147,6 +154,3 @@ Eintrag genügt. Wichtig ist, dass du ihn regelmäßig machst.
 Die nächste Etappe im Jahr ist das Frühjahr, wenn die Völker wachsen und die
 Arbeit an Fahrt gewinnt. Dazu mehr im Kapitel
 [Frühjahr](/kurse/imkern-lernen/04-fruehjahr/).
-
-Quellen zum Nachlesen:
-[Fachportal Bienenkunde, DLR Rheinland-Pfalz](https://www.bienenkunde.rlp.de/).

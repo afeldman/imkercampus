@@ -141,8 +141,9 @@ niemand im Regal haben.
 
 ## Völker nach der Ernte nicht hungern lassen
 
-Honig ist das Winterfutter der Bienen. Wer alles abschöpft, nimmt dem Volk die
-Grundlage für den Winter. Deshalb lässt man nach der Ernte genug Honig im Stock.
+Honig ist ein wichtiger Vorrat der Bienen. Wer alles abschöpft, nimmt dem Volk
+die Grundlage für den Winter. Deshalb sorgst du nach der Ernte dafür, dass genug
+Futter im Stock bleibt, sei es als Restfutter aus Honig oder durch Einfütterung.
 Reicht der Vorrat nicht, muss im Spätsommer eingefüttert werden. Wie das geht,
 erklären die Kapitel
 [Spätsommer und Einfütterung](/kurse/imkern-lernen/07-spaetsommer-und-einfuetterung/)

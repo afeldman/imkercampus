@@ -18,7 +18,7 @@ bilder:
   - datei: bienengesundheit-flugloch.jpg
     alt: Bienen fliegen am Flugloch eines Bienenstocks ein und aus.
 selbsttest:
-  - frage: Woran erkennen Sie ein gesundes Volk? (Mehrere Antworten möglich)
+  - frage: Woran erkennst du ein gesundes Volk? (Mehrere Antworten möglich)
     typ: mehrfach
     optionen:
       - Ein geschlossenes Brutnest mit wenigen Lücken
@@ -66,7 +66,7 @@ selbsttest:
     erklaerung: >-
       Offener Honig oder ausgelaufenes Futter lockt fremde Bienen an. Dadurch
       können Räuberei und Krankheiten übertragen werden.
-  - frage: "Bei einem Verdacht auf eine Bienenkrankheit: Wen fragen Sie zuerst?"
+  - frage: "Bei einem Verdacht auf eine Bienenkrankheit: Wen fragst du zuerst?"
     typ: einfach
     optionen:
       - Einen Bienensachverständigen oder das Veterinäramt.
@@ -88,7 +88,7 @@ Eier, die Ammenbienen füttern die Brut, und die Sammelbienen bringen Nektar,
 Pollen und Wasser. Die Kunst der Imkerei liegt darin, diesen Alltag zu lesen.
 Wer regelmäßig in den Stock schaut, lernt schnell, was normal ist und was nicht.
 
-## Woran Sie ein gesundes Volk erkennen
+## Woran du ein gesundes Volk erkennst
 
 Das wichtigste Zeichen ist das **Brutnest**, also der Bereich der Waben, in dem
 die Königin Eier legt und die Brut heranwächst. Bei einem gesunden Volk bildet
@@ -103,13 +103,13 @@ gesunder Stock angenehm nach Wachs und Honig. Ein fauliger, stechender oder
 sonst auffälliger Geruch ist dagegen ein Warnzeichen.
 
 Als Einsteigerin oder Einsteiger fällt es oft schwer, diese Zeichen einzuordnen.
-Das ist normal. Hilfreich ist ein fester Blick: Schauen Sie bei jeder Durchsicht
-auf Brut, Larven, Verhalten am Flugloch und Geruch. Mit der Zeit entwickeln Sie
-ein Gefühl dafür, was zum Volk passt und was auffällt.
+Das ist normal. Hilfreich ist ein fester Blick: Schau bei jeder Durchsicht auf
+Brut, Larven, Verhalten am Flugloch und Geruch. Mit der Zeit entwickelst du ein
+Gefühl dafür, was zum Volk passt und was auffällt.
 
 ## Warnzeichen erkennen
 
-Manche Veränderungen sollten Sie genauer ansehen. Ein **lückenhaftes Brutbild**
+Manche Veränderungen solltest du genauer ansehen. Ein **lückenhaftes Brutbild**
 heißt, dass zwischen der Brut viele Zellen leer oder unbelegt sind. Das kann an
 der Königin liegen, an fehlender Pflege oder an einer Krankheit.
 
@@ -143,23 +143,22 @@ ausgelaufenes Futter locken fremde Bienen an. Bei schwachen Völkern kann es
 helfen, das Flugloch zu verkleinern, damit sich das Volk besser verteidigen
 kann.
 
-Auch Ihre tägliche Arbeit am Stock zählt. Arbeiten Sie ruhig und zügig, lassen
-Sie die Beuten nicht lange offen stehen und putzen Sie verschüttetes Futter weg.
-So bleibt der Stock ein Ort, an dem sich die Bienen wohlfühlen und an dem Sie
-Veränderungen früh bemerken.
+Auch deine tägliche Arbeit am Stock zählt. Arbeite ruhig und zügig, lass die
+Beuten nicht lange offen stehen und putz verschüttetes Futter weg. So bleibt der
+Stock ein Ort, an dem sich die Bienen wohlfühlen und an dem du Veränderungen
+früh bemerkst.
 
 ## Bei Verdacht nicht allein raten
 
-Wenn Sie etwas Ungewöhnliches entdecken, sollten Sie nicht lange rätseln.
-Notieren Sie, was Sie gesehen haben: welche Waben betroffen sind, wie die Brut
-aussieht und ob sich das Verhalten der Bienen verändert hat. Solche Notizen
-helfen jeder Fachperson, die Lage schnell einzuschätzen. Fragen Sie einen
-Bienensachverständigen oder das zuständige Veterinäramt. Auch die
-Bieneninstitute, etwa das
+Wenn du etwas Ungewöhnliches entdeckst, solltest du nicht lange rätseln.
+Notiere, was du gesehen hast: welche Waben betroffen sind, wie die Brut aussieht
+und ob sich das Verhalten der Bienen verändert hat. Solche Notizen helfen jeder
+Fachperson, die Lage schnell einzuschätzen. Frag einen Bienensachverständigen
+oder das zuständige Veterinäramt. Auch die Bieneninstitute, etwa das
 [LAVES Institut für Bienenkunde Celle](https://www.laves.niedersachsen.de/startseite/tiere/bienenkunde/bienenkunde-73177.html)
 oder das
 [Bieneninstitut Kirchhain](https://www.llh.hessen.de/unternehmen/bieneninstitut-kirchhain/),
 beraten und untersuchen Proben.
 
-Im BienenCampus vertiefen Bienensachverständige dieses Thema später. Dort lernen
-Sie, wie Sie Proben richtig entnehmen und welche Untersuchungen sinnvoll sind.
+Im BienenCampus vertiefen Bienensachverständige dieses Thema später. Dort lernst
+du, wie du Proben richtig entnimmst und welche Untersuchungen sinnvoll sind.

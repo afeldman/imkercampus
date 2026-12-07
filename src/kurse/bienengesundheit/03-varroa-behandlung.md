@@ -54,16 +54,16 @@ selbsttest:
       - Direkt nach dem Aufsetzen eines Honigraums
       - Sobald die Gebrauchsinformation gelesen wurde
     richtig: [0]
-    erklaerung: Im brutfreien Zustand erreicht das Mittel die Milben in der Brut nicht erst, und es ist kein Honig in Arbeit. Die Gebrauchsinformation ist zwar Pflicht, macht den Zeitpunkt aber nicht richtig.
+    erklaerung: Im brutfreien Zustand sitzen alle Milben auf den Bienen und sind deshalb für die Behandlung erreichbar. In verdeckelter Brut wären sie geschützt. Die Gebrauchsinformation ist zwar Pflicht, macht den Zeitpunkt aber nicht richtig.
   - frage: Welche Angaben gehören ins Bestandsbuch zu einer Behandlung?
     typ: mehrfach
     optionen:
-      - Datum und eingesetztes Mittel
-      - Das betroffene Volk und die Art der Maßnahme
-      - Das Ergebnis der Erfolgskontrolle
+      - Datum, eingesetztes Mittel und Chargennummer
+      - Die behandelten Völker
+      - Die Wartezeit laut Gebrauchsinformation
       - Die Lieblingssorte des Imkers
     richtig: [0, 1, 2]
-    erklaerung: Für die Nachvollziehbarkeit braucht es Datum, Mittel, Volk, Maßnahme und Ergebnis. Persönliche Vorlieben gehören nicht in die Dokumentation.
+    erklaerung: Mittel, Chargennummer, Datum, behandelte Völker und Wartezeit gehören ins Bestandsbuch. Eine Erfolgskontrolle ist eine Empfehlung, zum Beispiel in der Stockkarte. Persönliche Vorlieben gehören nicht in die Dokumentation.
 ---
 
 Die [Varroamilbe](/kurse/bienengesundheit/02-varroa/) ist der wichtigste
@@ -77,8 +77,8 @@ lohnt es sich, den Befall regelmäßig zu schätzen, damit du nicht erst im Herb
 merkst, dass die Milben dir davongelaufen sind. Wenn du den Befallsverlauf über
 das Jahr kennst, kannst du die Maßnahmen gezielt setzen statt auf Verdacht.
 
-Dieses Kapitel erklärt die Prinzipien. Es nennt keine Mittel, keine Mengen und
-keine Zeitpunkte. Diese Angaben stehen in der amtlichen Quelle, die du am Ende
+Dieses Kapitel erklärt die Prinzipien. Es nennt keine Konzentrationen, Mengen
+und Zeitpunkte. Diese Angaben stehen in der amtlichen Quelle, die du am Ende
 findest.
 
 ## Biotechnische Maßnahmen im Frühjahr und Sommer
@@ -87,12 +87,13 @@ Biotechnische Maßnahmen nutzen die Biologie der Milbe. Die Milbe vermehrt sich
 vor allem in verdeckelter Brut. Drohnenbrut ist für sie besonders attraktiv.
 
 Bei der **Drohnenbrutentnahme** gibst du dem Volk eine Drohnenwabe. Die Bienen
-bauen dort Drohnenzellen. Hast du die verdeckelte Drohnenbrut entnommen, hast du
-damit einen Teil der Milben aus dem Volk genommen.
+bauen dort Drohnenzellen. Entnimmst du die verdeckelte Drohnenbrut vor dem
+Schlupf und entsorgst sie, nimmst du damit einen Teil der Milben aus dem Volk.
 
-Die **Brutunterbrechung** oder **totale Brutentnahme** geht einen Schritt
-weiter. Die Königin wird für eine Zeit von der Brut getrennt, sodass das Volk
-brutfrei wird. Den Milben fehlt dann die Brut, in der sie sich vermehren können.
+Bei der **Brutunterbrechung** wird die Königin für eine Zeit gekäfigt. Die
+vorhandene Brut bleibt im Volk und läuft aus, sodass das Volk brutfrei wird. Bei
+der **totalen Brutentnahme** wird dagegen die Brut selbst aus dem Volk genommen.
+In beiden Fällen fehlt den Milben die Brut, in der sie sich vermehren können.
 Beide Verfahren sind Bausteine, keine Komplettlösung. Ihr Einsatz will gut
 überlegt sein, weil sie das Volk belasten.
 
@@ -110,13 +111,15 @@ genau ansiehst.
 ## Mittel nur nach Gebrauchsinformation
 
 Zur Behandlung gegen Varroa sind in Deutschland nur bestimmte Tierarzneimittel
-zugelassen. Dazu zählen Präparate mit organischen Säuren als Wirkstoffgruppe. Du
-wendest sie strikt nach der Gebrauchsinformation an. Eigene Mischungen,
+zugelassen. Es gibt verschiedene Präparate mit unterschiedlichen
+Wirkstoffgruppen, etwa organische Säuren oder ätherische Öle wie Thymol. Welche
+zugelassen sind, steht in der amtlichen Datenbank und bei den Bieneninstituten.
+Du wendest sie strikt nach der Gebrauchsinformation an. Eigene Mischungen,
 Hausrezepte oder Mittel aus unbekannter Quelle sind tabu. Auch eine Behandlung
 auf Verdacht, ohne vorherige Kontrolle des Befalls, bringt wenig. Dann
 behandelst du womöglich zur falschen Zeit und belastest das Volk ohne Nutzen.
 
-Gerade bei organischen Säuren lohnt sich der Blick in die Gebrauchsinformation
+Gerade bei starken Wirkstoffen lohnt sich der Blick in die Gebrauchsinformation
 besonders. Sie wirken stark, und ein Zuviel schadet dem Volk und der Königin.
 
 ## Rückstände im Honig vermeiden

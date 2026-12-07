@@ -14,7 +14,7 @@ bilder:
   - datei: imkern-lernen-wintertraube.jpg
     alt: Viele Bienen sitzen dicht beieinander zwischen den Waben in einem dunklen Stock.
   - datei: imkern-lernen-windel-totenfall.jpg
-    alt: Eine Windel unter dem Flugloch mit einigen toten Bienen.
+    alt: Eine Windel im Gitterboden des Stocks mit einigen toten Bienen.
 selbsttest:
   - frage: Warum solltest du einen Bienenstock im Winter möglichst nicht öffnen?
     typ: einfach
@@ -29,7 +29,7 @@ selbsttest:
   - frage: Welche Zeichen kannst du im Winter von außen beobachten, ohne den Stock zu öffnen?
     typ: mehrfach
     optionen:
-      - Tote Bienen und Reste auf der Windel unter dem Flugloch.
+      - Tote Bienen und Reste auf der Windel im Gitterboden.
       - Das Gewicht des Stocks, wenn du ihn vorsichtig anhebst.
       - Die Waben, wenn du den Deckel abnimmst.
       - Die Farbe des Anstrichs am Flugloch.
@@ -103,11 +103,11 @@ Beute stört die Bienen ebenso.
 Du musst den Stock nicht öffnen, um etwas zu erfahren. Diese Zeichen verraten
 dir viel:
 
-- **Totenfall auf der Windel:** Die Windel ist das Bodenbrett unter dem
-  Flugloch. Liegen dort viele tote Bienen, kann das ein Zeichen für ein Problem
-  im Volk sein. Ein paar tote Bienen sind dagegen normal. Auch Reste von Deckeln
-  oder Wachs sind kein Grund zur Sorge. Achte auf die Menge und ob sie sich
-  verändert.
+- **Totenfall auf der Windel:** Die Windel ist eine Einlage oder Schublade im
+  Gitterboden des Stocks. Liegen dort viele tote Bienen, kann das ein Zeichen
+  für ein Problem im Volk sein. Ein paar tote Bienen sind dagegen normal. Auch
+  Reste von Deckeln oder Wachs sind kein Grund zur Sorge. Achte auf die Menge
+  und ob sie sich verändert.
 - **Flugloch:** Bei milden Mittagen fliegen einige Bienen aus, um sich zu lösen.
   Ein lebendiges Treiben am Flugloch ist ein gutes Zeichen. Ein ganz ruhiges
   Flugloch ist nicht automatisch schlecht, aber du solltest es im Blick

@@ -44,7 +44,7 @@ selbsttest:
       - Der Rahmen lockt die Milben aus dem Honig heraus
       - Drohnenbrut ist für die Milben giftig
     richtig: [0]
-    erklaerung: Die Milbe vermehrt sich bevorzugt in Drohnenbrut, weil diese länger verdeckelt bleibt. Wird der Rahmen mit der verdeckelten Brut entnommen, verliert das Volk einen Teil der Milben.
+    erklaerung: Die Milbe vermehrt sich bevorzugt in Drohnenbrut, weil diese länger verdeckelt bleibt. Wird der verdeckelte Rahmen vor dem Schlupf der Drohnen entnommen und entsorgt, verliert das Volk einen Teil der Milben.
   - frage: Warum erneuert man alte, dunkle Waben nach und nach?
     typ: einfach
     optionen:
@@ -113,14 +113,13 @@ Im Frühjahr geht es auch um den Umgang mit der **Varroamilbe**, einem Parasiten
 der an Bienen saugt. Ein Hilfsmittel dafür ist der **Drohnenrahmen**. Das ist
 ein Rahmen, in dem die Bienen Drohnenzellen bauen. Die Varroamilbe bevorzugt
 Drohnenbrut, weil sich die Drohnen länger entwickeln. Die Milben sammeln sich
-deshalb in diesen Zellen. Entnimmst du den Rahmen, nachdem die Zellen verdeckelt
-sind, nimmst du damit einen Teil der Milben aus dem Volk.
+deshalb in diesen Zellen. Entnimmst du den verdeckelten Rahmen vor dem Schlupf
+der Drohnen und entsorgst ihn, nimmst du damit einen Teil der Milben aus dem
+Volk.
 
 Das ist eine biotechnische Maßnahme. Du nutzt also das Verhalten der Milbe,
-statt nur auf Mittel zu setzen. Wie wirksam Drohnenrahmen sind und wie sie zu
-anderen Maßnahmen passen, erfährst du im Kapitel
-[Varroa](/kurse/bienengesundheit/02-varroa/). Dort geht es auch um die Grenzen
-dieses Verfahrens. Die Grundsätze der Behandlung erklärt das Kapitel
+statt nur auf Mittel zu setzen. Wie du Drohnenrahmen in ein Gesamtkonzept
+einbettest und wo ihre Grenzen liegen, erklärt das Kapitel
 [Varroa-Behandlung](/kurse/bienengesundheit/03-varroa-behandlung/).
 
 ## Waben erneuern

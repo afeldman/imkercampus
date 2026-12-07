@@ -33,8 +33,9 @@ selbsttest:
       - Ein Stockmeißel
       - Ein Smoker
       - Ein Schweißbrenner für die Waben
-    richtig: [0, 1, 2]
-    erklaerung: Schutzkleidung, Stockmeißel und Smoker gehören zur Erstausstattung. Ein Schweißbrenner hat am Bienenstock nichts zu suchen.
+      - Ein Besen zum vorsichtigen Abkehren der Bienen
+    richtig: [0, 1, 2, 4]
+    erklaerung: Schutzkleidung, Stockmeißel, Smoker und Besen gehören zur Erstausstattung. Ein Schweißbrenner hat am Bienenstock nichts zu suchen.
   - frage: Warum solltest du den Standort deines Bienenstocks mit den Nachbarn besprechen?
     typ: einfach
     optionen:
@@ -56,12 +57,12 @@ selbsttest:
   - frage: Was ist ein Bestandsbuch?
     typ: einfach
     optionen:
-      - Eine laufende Aufzeichnung über deine Völker, Maßnahmen und Behandlungen
+      - Der gesetzlich vorgeschriebene Nachweis über Erwerb und Anwendung von Tierarzneimitteln
       - Ein Lehrbuch mit Rezepten für Honig
       - Eine Liste der Blühpflanzen in deiner Umgebung
       - Ein Verzeichnis der Honigpreise
     richtig: [0]
-    erklaerung: Im Bestandsbuch notierst du, welche Völker du hast und was du an ihnen getan hast. Das ist für deine Übersicht und für die Behörden wichtig.
+    erklaerung: Im Bestandsbuch hältst du fest, welche Tierarzneimittel du erworben und angewendet hast. Das ist gesetzlich gefordert. Notizen zu deinen Völkern gehören in die freiwillige Stockkarte.
 ---
 
 Du willst imkern? Gut so. Bevor du die erste Beute aufstellst, lohnt sich ein
@@ -105,7 +106,7 @@ eigenen Verein üblich ist. Dann bekommst du Rat und Material aus einer Hand.
 
 ## Ausrüstung für den Anfang
 
-Zur Grundausstattung gehören drei Dinge, die du am Stand wirklich brauchst. Die
+Zur Grundausstattung gehören vier Dinge, die du am Stand wirklich brauchst. Die
 **Schutzkleidung** mit Schleier schützt dich vor Stichen am Kopf und Hals. Der
 **Stockmeißel** ist ein kleines Werkzeug, mit dem du verklebte Rahmen löst und
 Wabenbrücken abschabst. Der **Smoker** erzeugt Rauch, der die Bienen beruhigt.
@@ -122,9 +123,10 @@ seriöser Imker zeigt dir das Volk gern vorab.
 
 ## Anmeldung bei den Behörden
 
-Wer Bienen hält, muss das den zuständigen Behörden melden. Die Bienenhaltung
-wird beim **Veterinäramt** angezeigt, dazu gehört auch die Zuständigkeit der
-**Tierseuchenkasse**. Die genauen Fristen, Formulare und Beiträge unterscheiden
+Wer Bienen hält, muss das den zuständigen Behörden melden. Dabei gibt es zwei
+getrennte Pflichten. Die Bienenhaltung zeigst du beim **Veterinäramt** an. Die
+Meldung an die **Tierseuchenkasse** ist eine eigene Pflicht, deren Regeln das
+Landesrecht festlegt. Die genauen Fristen, Formulare und Beiträge unterscheiden
 sich je nach Bundesland und Landkreis. Deshalb findest du sie nicht in diesem
 Kapitel, sondern bei deinem Veterinäramt und in der amtlichen Quelle. Die
 Grundlage bildet die Bienenseuchen-Verordnung, siehe
@@ -135,12 +137,12 @@ Kümmere dich früh darum, damit du rechtlich sauber startest.
 
 Ein
 [**Bestandsbuch**](/kurse/bienengesundheit/06-bestandsbuch-und-tierarzneimittel/)
-ist eine laufende Aufzeichnung über deine Völker. Dort trägst du ein, welche
-Völker du hast, wann du sie kontrolliert hast und welche Maßnahmen du
-durchgeführt hast. Am Anfang wirkt das nach Papierkram. Später ist es Gold wert,
-wenn du den Überblick behalten willst oder ein Volk Probleme macht. Wie du das
-Bestandsbuch führst und was du dort eintragen musst, erfährst du beim Verein und
-bei den Behörden.
+ist der gesetzlich geforderte Nachweis über Erwerb und Anwendung von
+Tierarzneimitteln. Deine Völker- und Kontrollnotizen gehören dagegen in die
+freiwillige **Stockkarte**. Sie hilft dir, die Entwicklung eines Volkes über die
+Zeit zu verfolgen. Am Anfang wirkt das alles nach Papierkram. Später ist es Gold
+wert, wenn du den Überblick behalten willst oder ein Volk Probleme macht. Wie du
+das Bestandsbuch führst, erfährst du beim Verein und bei den Behörden.
 
 ## Was du jetzt tun kannst
 
