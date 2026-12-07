@@ -1,0 +1,16 @@
+{
+  "imports": {
+    "lume/": "https://deno.land/x/lume@v3.2.5/"
+  },
+  "tasks": {
+    "lume": "echo \"import 'lume/cli.ts'\" | deno run -A -",
+    "build": "deno task lume",
+    "build:test": "LUME_DRAFTS=true deno task lume --dest=_site_test",
+    "serve": "deno task lume -s --port=3000",
+    "test": "deno test -A tests/",
+    "check": "deno fmt --check && deno lint && deno task build && deno task build:test && deno task test"
+  },
+  "fmt": {
+    "exclude": ["_site/", "_site_test/"]
+  }
+}
