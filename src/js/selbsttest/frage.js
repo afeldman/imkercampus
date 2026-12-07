@@ -49,3 +49,14 @@ export function baueBedienung(fieldset) {
     },
   };
 }
+
+/**
+ * Erklärung aus dem Lösungsblock der Frage (wird serverseitig escaped
+ * ausgegeben, hier als Text gelesen).
+ *
+ * @param {HTMLFieldSetElement} fieldset
+ * @returns {string}
+ */
+export function liesErklaerung(fieldset) {
+  return fieldset.querySelector(".loesung__erklaerung")?.textContent ?? "";
+}

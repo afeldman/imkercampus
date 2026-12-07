@@ -5,20 +5,20 @@ layout: layouts/basis.vto
   <ol>
     <li><a href="/">Start</a></li>
     <li><a href="/kurse/">Kurse</a></li>
-    <li aria-current="page">{{ title }}</li>
+    <li aria-current="page">{{ title |> escape }}</li>
   </ol>
 </nav>
-<h1 class="kurs-akzent">{{ title }}</h1>
-{{ if kurzbeschreibung }}<p>{{ kurzbeschreibung }}</p>{{ /if }}
+<h1 class="kurs-akzent">{{ title |> escape }}</h1>
+{{ if kurzbeschreibung }}<p>{{ kurzbeschreibung |> escape }}</p>{{ /if }}
 {{ set kapitel = search.pages("kurs=" + kursSlug, "reihenfolge") }}
 <h2>Kapitel</h2>
 {{ if kapitel.length }}
 <ol class="kurs-kapitel">
   {{ for k of kapitel }}
-  <li><a href="{{ k.url }}">{{ k.title }}</a></li>
+  <li><a href="{{ k.url |> escape }}">{{ k.title |> escape }}</a></li>
   {{ /for }}
 </ol>
 {{ else }}
 <p>Die Kapitel folgen in Kürze.</p>
 {{ /if }}
-{{ if bruecke }}<p class="kurs-vertiefung">Vertiefung: {{ bruecke }}</p>{{ /if }}
+{{ if bruecke }}<p class="kurs-vertiefung">Vertiefung: {{ bruecke |> escape }}</p>{{ /if }}

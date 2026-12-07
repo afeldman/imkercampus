@@ -2,14 +2,14 @@
   <h2 id="selbsttest-titel">Selbsttest</h2>
   {{ for nr, frage of selbsttest }}
   {{ set gemischt = frage |> mischeFrage(url + "#" + nr) }}
-  <fieldset class="frage" data-frage data-typ="{{ frage.typ }}" data-richtig="{{ gemischt.richtig.join(',') }}">
-    <legend><span class="frage__nummer">Frage {{ nr + 1 }}</span> {{ frage.frage }}{{ if frage.typ == 'mehrfach' }} <span class="frage__hinweis">Mehrere Antworten sind richtig.</span>{{ /if }}</legend>
+  <fieldset class="frage" data-frage data-typ="{{ frage.typ |> escape }}" data-richtig="{{ gemischt.richtig.join(',') }}">
+    <legend><span class="frage__nummer">Frage {{ nr + 1 }}</span> {{ frage.frage |> escape }}{{ if frage.typ == 'mehrfach' }} <span class="frage__hinweis">Mehrere Antworten sind richtig.</span>{{ /if }}</legend>
     <ul class="optionen">
       {{ for oi, option of gemischt.optionen }}
       <li>
         <label>
           <input type="{{ frage.typ == 'mehrfach' ? 'checkbox' : 'radio' }}" name="frage-{{ nr }}" id="frage-{{ nr }}-{{ oi }}" value="{{ oi }}">
-          <span>{{ option.text }}</span>
+          <span>{{ option.text |> escape }}</span>
         </label>
       </li>
       {{ /for }}
@@ -19,10 +19,10 @@
       <p>Richtig {{ gemischt.richtig.length == 1 ? 'ist' : 'sind' }}:</p>
       <ul>
         {{ for oi, option of gemischt.optionen }}
-        {{ if gemischt.richtig.includes(oi) }}<li>{{ option.text }}</li>{{ /if }}
+        {{ if gemischt.richtig.includes(oi) }}<li>{{ option.text |> escape }}</li>{{ /if }}
         {{ /for }}
       </ul>
-      <p>{{ frage.erklaerung }}</p>
+      <p class="loesung__erklaerung">{{ frage.erklaerung |> escape }}</p>
     </details>
   </fieldset>
   {{ /for }}

@@ -15,11 +15,11 @@ layout: layouts/basis.vto
 {{ for kurs of kurse }}
 {{ set kapitel = search.pages("kurs=" + kurs.slug, "reihenfolge") }}
 {{ if kapitel.length }}
-<section aria-labelledby="fortschritt-{{ kurs.slug }}">
-  <h2 id="fortschritt-{{ kurs.slug }}">{{ kurs.titel }}</h2>
+<section aria-labelledby="fortschritt-{{ kurs.slug |> escape }}">
+  <h2 id="fortschritt-{{ kurs.slug |> escape }}">{{ kurs.titel |> escape }}</h2>
   <ul class="fortschritt-liste">
     {{ for k of kapitel }}
-    <li data-kapitel="{{ k.url }}"><a href="{{ k.url }}">{{ k.title }}</a> <span class="fortschritt__stand"></span></li>
+    <li data-kapitel="{{ k.url |> escape }}"><a href="{{ k.url |> escape }}">{{ k.title |> escape }}</a> <span class="fortschritt__stand"></span></li>
     {{ /for }}
   </ul>
 </section>

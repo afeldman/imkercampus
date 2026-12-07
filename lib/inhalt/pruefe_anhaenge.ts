@@ -20,6 +20,10 @@ export function pruefeAnhaenge(
     quellen.forEach((q, i) => {
       if (!istObjekt(q) || !istText(q.titel) || !istText(q.url)) {
         befund.fehler.push(`quellen[${i}]: titel oder url fehlt`);
+      } else if (!/^https?:\/\//.test(q.url)) {
+        befund.fehler.push(
+          `quellen[${i}]: url muss mit https:// oder http:// beginnen`,
+        );
       }
     });
   }

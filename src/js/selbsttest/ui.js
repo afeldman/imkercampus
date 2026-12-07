@@ -4,7 +4,7 @@
  */
 import { erzeugeFortschritt } from "../fortschritt.js";
 import { bewerte } from "./bewertung.js";
-import { baueBedienung, liesFrage } from "./frage.js";
+import { baueBedienung, liesErklaerung, liesFrage } from "./frage.js";
 import { abschlussText, rueckmeldungText } from "./rueckmeldung.js";
 
 /** @returns {Storage | null} `null`, wenn localStorage fehlt oder wirft. */
@@ -49,7 +49,7 @@ export function starte() {
       }
       bedienung.zeige(
         status,
-        rueckmeldungText(status, fieldset.dataset.erklaerung ?? ""),
+        rueckmeldungText(status, liesErklaerung(fieldset)),
       );
       bedienung.oeffne();
       if (ergebnisse.has(index)) return;

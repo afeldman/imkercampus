@@ -1,9 +1,9 @@
 {{ set vorhanden = datei |> bildVorhanden }}
 {{ if vorhanden }}
 <figure class="bild">
-  <img src="/bilder/{{ datei }}" alt="{{ alt }}" loading="lazy">
-  <figcaption>{{ alt }}</figcaption>
+  <img src="/bilder/{{ datei |> escape }}" alt="{{ alt |> escape }}" loading="lazy">
+  <figcaption>{{ alt |> escape }}</figcaption>
 </figure>
 {{ else }}
-<div class="bild-platzhalter" role="img" aria-label="{{ alt }}">Bild folgt: {{ alt }}</div>
+<div class="bild-platzhalter" role="img" aria-label="{{ alt |> escape }}">Bild folgt: {{ alt |> escape }}</div>
 {{ /if }}

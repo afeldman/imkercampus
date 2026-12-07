@@ -115,3 +115,22 @@ Deno.test("jede Meldung beginnt mit dem Pfad", () => {
     assert(meldung.startsWith(PFAD + ": "), meldung);
   }
 });
+
+Deno.test("Quelle ohne http(s)-Schema wird als Fehler gemeldet", () => {
+  const data = {
+    ...gueltig,
+    quellen: [{ titel: "Quelle", url: "www.example.org" }],
+  };
+  const { fehler } = pruefeKapitel(data, PFAD);
+  assert(
+    fehler.some((m) =>
+      m.includes("quellen[0]: url muss mit https:// oder http:// beginnen")
+    ),
+    `kein Fehler für fehlendes Schema: ${JSON.stringify(fehler)}`,
+  );
+});
+
+Deno.test("Quelle mit https-Schema ist gültig", () => {
+  const { fehler } = pruefeKapitel(gueltig, PFAD);
+  assertEquals(fehler, []);
+});

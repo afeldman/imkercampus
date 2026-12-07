@@ -6,12 +6,12 @@ layout: layouts/basis.vto
 <p>ImkerCampus ist als Hintergrund für den Sachunterricht in Klasse 3 und 4 in Nordrhein-Westfalen gedacht.</p>
 <h2>Material je Kurs</h2>
 {{ for kurs of kurse }}
-<section class="lehr-kurs" aria-labelledby="lehr-{{ kurs.slug }}">
-  <h3 id="lehr-{{ kurs.slug }}">{{ kurs.titel }}</h3>
+<section class="lehr-kurs" aria-labelledby="lehr-{{ kurs.slug |> escape }}">
+  <h3 id="lehr-{{ kurs.slug |> escape }}">{{ kurs.titel |> escape }}</h3>
   {{ if kurs.material }}
   <ul>
     {{ for m of kurs.material }}
-    <li><a href="{{ m.url }}">{{ m.titel }}</a></li>
+    <li><a href="{{ m.url |> escape }}">{{ m.titel |> escape }}</a></li>
     {{ /for }}
   </ul>
   {{ else }}

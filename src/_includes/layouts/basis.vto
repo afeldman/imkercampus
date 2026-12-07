@@ -4,7 +4,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ title }} · ImkerCampus</title>
+    <title>{{ title |> escape }} · ImkerCampus</title>
     <link rel="stylesheet" href="/css/tokens.css">
     <link rel="stylesheet" href="/css/fonts.css">
     <link rel="stylesheet" href="/css/basis.css">
@@ -13,7 +13,7 @@
     <link rel="stylesheet" href="/css/start.css">
     <link rel="stylesheet" href="/css/druck.css" media="print">
   </head>
-  <body{{ if kursInfo }} style="--kurs-farbe: {{ kursInfo.farbe }}"{{ /if }}>
+  <body{{ if kursInfo }} style="--kurs-farbe: {{ kursInfo.farbe |> escape }}"{{ /if }}>
     <a class="sprunglink" href="#inhalt">Zum Inhalt springen</a>
     {{ include "teile/kopf.vto" }}
     <main id="inhalt">

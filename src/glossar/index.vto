@@ -7,10 +7,10 @@ layout: layouts/basis.vto
 {{ include "teile/entwurf_hinweis.vto" }}
 <dl class="glossar">
   {{ for eintrag of glossar |> glossarSortiert }}
-  <dt id="{{ eintrag.slug }}">{{ eintrag.begriff }}</dt>
+  <dt id="{{ eintrag.slug |> escape }}">{{ eintrag.begriff |> escape }}</dt>
   <dd>
-    {{ eintrag.erklaerung }}
-    {{ if eintrag.kapitel }}<a href="{{ eintrag.kapitel }}">Mehr dazu</a>{{ /if }}
+    {{ eintrag.erklaerung |> escape }}
+    {{ if eintrag.kapitel }}<a href="{{ eintrag.kapitel |> escape }}">Mehr dazu</a>{{ /if }}
   </dd>
   {{ /for }}
 </dl>
