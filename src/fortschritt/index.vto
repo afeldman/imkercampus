@@ -1,0 +1,28 @@
+---
+title: Fortschritt
+layout: layouts/basis.vto
+---
+<h1>Fortschritt</h1>
+<p>Dein Fortschritt wird nur in diesem Browser gespeichert.</p>
+<p>Ein Kapitel gilt als erledigt, wenn du seinen Selbsttest vollständig beantwortet hast.</p>
+<div class="fortschritt__werkzeuge">
+  <button type="button" id="fortschritt-loeschen" hidden>Fortschritt löschen</button>
+  <p id="fortschritt-status" aria-live="polite"></p>
+</div>
+{{ if !search.pages("kurs").length }}
+<p>Noch keine Kapitel.</p>
+{{ /if }}
+{{ for kurs of kurse }}
+{{ set kapitel = search.pages("kurs=" + kurs.slug, "reihenfolge") }}
+{{ if kapitel.length }}
+<section aria-labelledby="fortschritt-{{ kurs.slug }}">
+  <h2 id="fortschritt-{{ kurs.slug }}">{{ kurs.titel }}</h2>
+  <ul class="fortschritt-liste">
+    {{ for k of kapitel }}
+    <li data-kapitel="{{ k.url }}"><a href="{{ k.url }}">{{ k.title }}</a> <span class="fortschritt__stand"></span></li>
+    {{ /for }}
+  </ul>
+</section>
+{{ /if }}
+{{ /for }}
+<script type="module" src="/js/fortschritt_ansicht.js"></script>

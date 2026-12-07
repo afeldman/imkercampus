@@ -1,0 +1,8 @@
+<ul class="kurs-liste">
+  {{ for kurs of kurse }}
+  <li class="kurs-liste__eintrag" style="--kurs-farbe: {{ kurs.farbe }}">
+    <a href="/kurse/{{ kurs.slug }}/">{{ kurs.titel }}</a>
+    {{ if kurs.kurzbeschreibung }}<p>{{ kurs.kurzbeschreibung }}</p>{{ /if }}
+  </li>
+  {{ /for }}
+</ul>

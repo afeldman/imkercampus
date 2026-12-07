@@ -1,0 +1,16 @@
+---
+title: Glossar
+layout: layouts/basis.vto
+---
+<h1>Glossar</h1>
+<p>Begriffe rund um Biene und Imkerei, alphabetisch sortiert.</p>
+{{ include "teile/entwurf_hinweis.vto" }}
+<dl class="glossar">
+  {{ for eintrag of glossar |> glossarSortiert }}
+  <dt id="{{ eintrag.slug }}">{{ eintrag.begriff }}</dt>
+  <dd>
+    {{ eintrag.erklaerung }}
+    {{ if eintrag.kapitel }}<a href="{{ eintrag.kapitel }}">Mehr dazu</a>{{ /if }}
+  </dd>
+  {{ /for }}
+</dl>
