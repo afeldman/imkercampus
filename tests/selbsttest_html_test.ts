@@ -92,3 +92,58 @@ Deno.test("Selbsttest: Kapitel mit selbsttest lädt ui.js als Modul und das CSS"
     "selbsttest.css fehlt",
   );
 });
+
+/** Paare aus Eingabe-Wert und Optionstext einer Frage-Seite. */
+function optionenMitWert(fieldset: string): { wert: number; text: string }[] {
+  return [
+    ...fieldset.matchAll(
+      /<input[^>]*value="(\d+)"[^>]*>\s*<span>([\s\S]*?)<\/span>/g,
+    ),
+  ].map((m) => ({ wert: Number(m[1]), text: m[2] }));
+}
+
+Deno.test("Selbsttest: Mehrfachwahl kündigt mehrere richtige Antworten an", async () => {
+  const [einfach, mehrfach] = fragen(await readSite(MIT));
+  assert(
+    mehrfach.includes(
+      '<span class="frage__hinweis">Mehrere Antworten sind richtig.</span>',
+    ),
+    "Hinweis bei mehrfach fehlt",
+  );
+  assert(!einfach.includes("frage__hinweis"), "Hinweis bei einfach");
+});
+
+Deno.test("Selbsttest: data-richtig zeigt nach dem Mischen auf die richtigen Texte", async () => {
+  const [einfach, mehrfach] = fragen(await readSite(MIT));
+  const erwartet: [string, string[]][] = [
+    [einfach, ["Sie sammeln Nektar und Pollen."]],
+    [mehrfach, [
+      "Ein Volk hat in der Regel genau eine Königin.",
+      "Honig dient den Bienen als Wintervorrat.",
+    ]],
+  ];
+  for (const [fieldset, texte] of erwartet) {
+    const optionen = optionenMitWert(fieldset);
+    const werte = optionen.map((o) => o.wert);
+    assert(
+      JSON.stringify(werte) === JSON.stringify(werte.map((_, i) => i)),
+      `Werte nicht 0..n-1: ${werte.join(",")}`,
+    );
+    const richtig = fieldset.match(/data-richtig="([^"]*)"/)?.[1]
+      .split(",").map(Number) ?? [];
+    const imTest = optionen.filter((o) => richtig.includes(o.wert))
+      .map((o) => o.text).sort();
+    assert(
+      JSON.stringify(imTest) === JSON.stringify([...texte].sort()),
+      `data-richtig zeigt auf: ${imTest.join(" | ")}`,
+    );
+    const loesung =
+      [...fieldset.matchAll(/<details[\s\S]*?<\/details>/g)][0][0];
+    const liTexte = [...loesung.matchAll(/<li>([\s\S]*?)<\/li>/g)]
+      .map((m) => m[1]).sort();
+    assert(
+      JSON.stringify(liTexte) === JSON.stringify([...texte].sort()),
+      "Lösung zeigt falsche Texte",
+    );
+  }
+});
