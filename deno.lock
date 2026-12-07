@@ -499,5 +499,10 @@
     "https://deno.land/x/lume@v3.2.5/plugins/url.ts": "15f2e80b6fcbf86f8795a3676b8d533bab003ac016ff127e58165a6ac3bffc1a",
     "https://deno.land/x/lume@v3.2.5/plugins/vento.ts": "11272f4de3a02e97e91ec31d9efd7568b74334352b141ff302844d8f309a225a",
     "https://deno.land/x/lume@v3.2.5/plugins/yaml.ts": "d0ebf37c38648172c6b95c502753a3edf60278ab4f6a063f3ca00f31e0dd90cc"
+  },
+  "workspace": {
+    "dependencies": [
+      "jsr:@std/front-matter@1.0.9"
+    ]
   }
 }

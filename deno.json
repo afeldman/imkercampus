@@ -1,6 +1,7 @@
 {
   "imports": {
-    "lume/": "https://deno.land/x/lume@v3.2.5/"
+    "lume/": "https://deno.land/x/lume@v3.2.5/",
+    "@std/front-matter/yaml": "jsr:@std/front-matter@1.0.9/yaml"
   },
   "tasks": {
     "lume": "echo \"import 'lume/cli.ts'\" | deno run -A -",
@@ -8,9 +9,10 @@
     "build:test": "LUME_DRAFTS=true deno task lume --dest=_site_test",
     "serve": "deno task lume -s --port=3000",
     "test": "deno test -A tests/",
+    "bilder:offen": "deno run -A scripts/bild_prompts_liste.ts",
     "check": "deno fmt --check && deno lint && deno task build && deno task build:test && deno task test"
   },
   "fmt": {
-    "exclude": ["_site/", "_site_test/"]
+    "exclude": ["_site/", "_site_test/", "bilder/prompts/"]
   }
 }
