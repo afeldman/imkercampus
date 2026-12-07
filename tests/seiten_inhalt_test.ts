@@ -1,4 +1,11 @@
+import { parse } from "lume/deps/yaml.ts";
 import { assert, readSite } from "./helpers.ts";
+import {
+  type GlossarEintrag,
+  sortiereGlossar,
+} from "../lib/glossar/sortiere.ts";
+
+const GLOSSAR_DATEI = "src/_data/glossar.yml";
 
 const KURSE = [
   "bienen-entdecken",
@@ -16,45 +23,18 @@ const TITEL = [
   "Honig",
 ];
 
-const GLOSSAR_IDS = [
-  "arbeiterin",
-  "bestaeubung",
-  "bluetenstetigkeit",
-  "brut",
-  "brutnest",
-  "drohn",
-  "gebietseigen",
-  "honigblase",
-  "honigtau",
-  "impfhonig",
-  "invertase",
-  "koenigin",
-  "kristallisation",
-  "nektar",
-  "neophyt",
-  "nisthilfe",
-  "pheromon",
-  "pollen",
-  "propolis",
-  "schwaenzeltanz",
-  "schwarm",
-  "sortenhonig",
-  "spaetblueher",
-  "staffelmahd",
-  "stockdienst",
-  "tracht",
-  "trachtluecke",
-  "trachtpflanze",
-  "wabe",
-  "waechterin",
-  "wildbiene",
-];
+/** Erwartete Glossar-Ids: aus `glossar.yml`, sortiert und mit Slug versehen. */
+async function erwarteteGlossarIds(): Promise<string[]> {
+  const roh = parse(await Deno.readTextFile(GLOSSAR_DATEI)) as GlossarEintrag[];
+  return sortiereGlossar(roh).map((e) => e.slug);
+}
 
 Deno.test("Glossar: Einträge alphabetisch mit id", async () => {
   const html = await readSite("glossar/index.html");
   const ids = [...html.matchAll(/<dt id="([^"]+)"/g)].map((m) => m[1]);
+  const erwartet = await erwarteteGlossarIds();
   assert(
-    JSON.stringify(ids) === JSON.stringify(GLOSSAR_IDS),
+    JSON.stringify(ids) === JSON.stringify(erwartet),
     `Reihenfolge falsch: ${ids.join(", ")}`,
   );
 });
