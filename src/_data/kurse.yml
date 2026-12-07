@@ -4,6 +4,9 @@
   kurzbeschreibung: Erfahre, was Bienen tun und warum sie für uns wichtig sind.
   zielgruppe:
     - Neugierige
+  material:
+    - titel: "Bienen entdecken – Material für Klasse 3/4"
+      url: /lehrkraefte/bienen-entdecken/
 - slug: bienenweide
   titel: Bienenweide
   farbe: "#2F6B5A"

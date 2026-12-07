@@ -18,13 +18,22 @@ const TITEL = [
 
 const GLOSSAR_IDS = [
   "arbeiterin",
+  "bestaeubung",
+  "bluetenstetigkeit",
+  "brut",
   "brutnest",
   "drohn",
   "koenigin",
+  "nisthilfe",
+  "pheromon",
   "pollen",
   "propolis",
+  "schwaenzeltanz",
   "schwarm",
+  "stockdienst",
   "wabe",
+  "waechterin",
+  "wildbiene",
 ];
 
 Deno.test("Glossar: Einträge alphabetisch mit id", async () => {
@@ -45,7 +54,11 @@ Deno.test("Lehrkräfte: Zielgruppe Klasse 3/4 Sachunterricht", async () => {
 Deno.test("Lehrkräfte: je Kurs Materialbereich mit Leertext", async () => {
   const html = await readSite("lehrkraefte/index.html");
   const leer = html.split("Material für diesen Kurs folgt.").length - 1;
-  assert(leer === KURSE.length, `erwartet ${KURSE.length}, gefunden ${leer}`);
+  // bienen-entdecken hat Material, die anderen vier noch nicht.
+  assert(
+    leer === KURSE.length - 1,
+    `erwartet ${KURSE.length - 1}, gefunden ${leer}`,
+  );
   for (const titel of TITEL) {
     assert(html.includes(titel), `Kurs ${titel} fehlt`);
   }

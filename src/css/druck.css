@@ -1,0 +1,45 @@
+@media print {
+  .sprunglink,
+  .kopf,
+  .fuss,
+  .brotkrumen,
+  .vor-zurueck,
+  nav,
+  header,
+  footer {
+    display: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    background: transparent !important;
+    color: #000 !important;
+    box-shadow: none !important;
+  }
+
+  body {
+    background: #fff !important;
+    font-size: 12pt;
+  }
+
+  main {
+    max-width: none;
+    padding: 0;
+  }
+
+  a {
+    text-decoration: underline;
+  }
+
+  .arbeitsblatt {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+}
