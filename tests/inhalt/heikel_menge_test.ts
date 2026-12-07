@@ -102,3 +102,16 @@ Deno.test("geprueftes heikles Kapitel mit Menge ist erlaubt", () => {
 Deno.test("heikles Kapitel ohne Zahlen ist fehlerfrei", () => {
   assert(!meldet(heikel("Nur Verweis auf die amtliche Quelle.")));
 });
+
+Deno.test("Mengenangabe im Frage-Text wird erkannt", () => {
+  const data = heikel("Ohne Zahlen.", {
+    selbsttest: [{
+      frage: "Wie lange 2 Tage warten?",
+      typ: "einfach",
+      optionen: ["Ja", "Nein"],
+      richtig: [0],
+      erklaerung: "Siehe Quelle.",
+    }],
+  });
+  assert(meldet(data));
+});

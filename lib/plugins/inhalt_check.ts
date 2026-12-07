@@ -5,6 +5,14 @@ import { pruefeKapitel } from "../inhalt/pruefe_kapitel.ts";
 /** Seiten unter diesem Pfad müssen ein Kurs-Frontmatter haben. */
 const KURS_ORDNER = "/kurse/";
 
+/** Ob eine Seite geprüft wird: Kurs-Frontmatter oder Pfad unter `/kurse/`. */
+export function sollGeprueftWerden(
+  srcPfad: string,
+  data: Record<string, unknown>,
+): boolean {
+  return data.kurs !== undefined || srcPfad.startsWith(KURS_ORDNER);
+}
+
 /**
  * Lume-Plugin: prüft das Frontmatter aller Markdown-Seiten mit `kurs`
  * oder unter `src/kurse/`.
@@ -17,8 +25,7 @@ export function inhaltCheck() {
       const fehler: string[] = [];
       for (const page of pages) {
         const pfad = `${page.src.path}${page.src.ext ?? ""}`;
-        const imKursOrdner = pfad.startsWith(KURS_ORDNER);
-        if (page.data.kurs === undefined && !imKursOrdner) continue;
+        if (!sollGeprueftWerden(pfad, page.data)) continue;
         const body = page.data.content ?? page.content;
         const { fehler: f, warnungen } = pruefeKapitel(
           { ...page.data, content: body },
