@@ -89,3 +89,19 @@ Deno.test("Fixture: fehlendes Bild wird als Platzhalter mit Alt-Text gerendert",
     "Bild-Platzhalter fehlt",
   );
 });
+
+/** Prüft, ob die Regel für `selektor` (in einer Selektorliste) eine Mindesthöhe von 44px setzt. */
+function hatMindesthoehe(css: string, selektor: string): boolean {
+  const regeln = [...css.matchAll(/([^{}]+)\{([^}]*)\}/g)];
+  return regeln.some(([, sel, body]) =>
+    sel.split(",").map((s) => s.trim()).includes(selektor) &&
+    /min-height:\s*44px/.test(body)
+  );
+}
+
+Deno.test("CSS: Quellen- und Brotkrumen-Links mind. 44px hoch", async () => {
+  const css = await readSite("css/kapitel.css");
+  for (const selektor of [".quellen a", ".brotkrumen a"]) {
+    assert(hatMindesthoehe(css, selektor), `${selektor} ohne min-height: 44px`);
+  }
+});

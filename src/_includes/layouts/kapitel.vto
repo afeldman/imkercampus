@@ -2,11 +2,15 @@
 layout: layouts/basis.vto
 ---
 {{ set kursInfo = kurse |> kursDaten(kurs) }}
+{{ if kursInfo }}
 {{ set nav = search.pages("kurs=" + kurs, "reihenfolge") |> nachbarn(url) }}
+{{ else }}
+{{ set nav = {} }}
+{{ /if }}
 <nav class="brotkrumen" aria-label="Pfad">
   <ol>
     <li><a href="/">Start</a></li>
-    <li>{{ kursInfo.titel }}</li>
+    {{ if kursInfo }}<li>{{ kursInfo.titel }}</li>{{ /if }}
     <li aria-current="page">{{ title }}</li>
   </ol>
 </nav>
