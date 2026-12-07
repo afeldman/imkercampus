@@ -1,8 +1,8 @@
 import { istObjekt } from "./typen.ts";
 
-/** Mengenangabe wie „60 ml“, „3 Tagen“, „2,5 g“, „10 Prozent“. */
+/** Mengenangabe wie „60 ml“, „3 Tagen“, „2,5 g“, „10 Prozent“, „35 °C“, „3 Tropfen“. */
 const MENGE =
-  /\d+([.,]\d+)?\s*(%|prozent|tage?n?|wochen?|stunden?|milliliter|liter|ml|mg|gramm|g|kg|[µμ]l|[µμ]g|l)(?!\p{L})/iu;
+  /\d+([.,]\d+)?\s*(%|°\s*c|grad|tropfen|prozent|tage?n?|wochen?|stunden?|milliliter|liter|ml|mg|gramm|g|kg|[µμ]l|[µμ]g|l)(?!\p{L})/iu;
 
 /** Verhältnis wie „1:10“. */
 const VERHAELTNIS = /\d+\s*:\s*\d+/;

@@ -48,6 +48,10 @@ const POSITIV = [
   "50 µl",
   "0.5 mg",
   "1:10",
+  "35 °C",
+  "35°C",
+  "10 Grad",
+  "3 Tropfen",
 ];
 
 for (const menge of POSITIV) {
@@ -56,7 +60,12 @@ for (const menge of POSITIV) {
   });
 }
 
-const NEGATIV = ["Kapitel 3", "im Jahr 2024", "3 Bienen"];
+const NEGATIV = [
+  "Kapitel 3",
+  "im Jahr 2024",
+  "3 Bienen",
+  "ein Grad Unterschied",
+];
 
 for (const text of NEGATIV) {
   Deno.test(`„${text}“ ist keine Mengenangabe`, () => {
