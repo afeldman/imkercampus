@@ -87,7 +87,7 @@ aus Wachs. Wenn sie älter ist, fliegt sie aus. Sie sammelt Nektar und Pollen.
 Der Nektar wird zu Honig. Der Pollen ist das Eiweiß für die Brut. Am Eingang
 wachen einige Arbeiterinnen, ob Fremde kommen.
 
-Im Sommer hat ein Volk oft zehntausende Arbeiterinnen. Ein Arbeiterinnen- leben
+Im Sommer hat ein Volk oft zehntausende Arbeiterinnen. Ein Arbeiterinnenleben
 dauert im Sommer nur einige Wochen. Im Winter lebt sie länger.
 
 ## Die Drohnen

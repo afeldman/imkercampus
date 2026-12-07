@@ -63,8 +63,8 @@ Pflanzen wollen Samen bilden. Dafür brauchen sie Pollen. Pollen sind kleine
 Pulverkörner. Sie tragen die männlichen Zellen der Pflanze.
 
 Der Pollen muss von einer Blüte zur anderen wandern. Diesen Vorgang nennen wir
-Bestäubung. Die Blüte nimmt den Pollen dann auf. Danach kann sich ein Samen
-bilden.
+Bestäubung. Dort, auf der Narbe, bleibt der Pollen haften. Die Narbe ist die
+klebrige Spitze in der Blütenmitte. Danach kann sich ein Samen bilden.
 
 ## Wie helfen Bienen?
 

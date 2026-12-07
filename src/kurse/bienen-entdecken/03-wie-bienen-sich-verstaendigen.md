@@ -79,6 +79,11 @@ Winkel zur Sonne.
 Zweitens die Entfernung. Je länger die Biene schwänzelt, desto weiter liegt das
 Futter. Wer genau hinschaut, merkt: Bei kurzen Wegen tanzt sie kürzer.
 
+Ein Beispiel: Am Rand des Dorfes blüht ein großes Rapsfeld, ein Stück vom Stock
+entfernt. Eine Sammelbiene findet es zuerst und tanzt im Stock. Bald fliegen
+viele Bienen dorthin. Ohne Tanz müsste jede Biene selbst suchen. Mit Tanz spart
+das Volk viel Zeit und Kraft.
+
 Wichtig ist: Die anderen Bienen fliegen nicht sofort los. Sie laufen dem Tanz
 zuerst nach. Sie riechen dabei am Futter, das die Tänzerin im Maul trägt. Erst
 dann machen sie sich auf den Weg. So wissen sie genau, welche Blüten gemeint
@@ -107,11 +112,6 @@ Am Eingang sitzen oft ältere Arbeiterinnen. Man nennt sie Wächterinnen. Sie
 prüfen jede Biene, die zurückkommt. Sie achten auf den Stockgeruch. Gehört eine
 Biene nicht zum Volk, wehren die Wächterinnen sie ab. So bleibt der Stock vor
 Räubern geschützt.
-
-Ein Beispiel aus dem Alltag: Stell dir vor, im Garten blüht ein großes Feld mit
-Raps. Eine Biene findet es zuerst. Sie tanzt, und bald fliegen viele Bienen
-dorthin. Ohne Tanz müsste jede Biene selbst suchen. Mit Tanz spart das Volk viel
-Zeit und Kraft.
 
 ## Zum Mitnehmen
 

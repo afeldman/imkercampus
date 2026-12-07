@@ -114,10 +114,8 @@ Wildbienen fliegen schon früh im Jahr. Dann sind Honigbienen oft noch nicht so
 aktiv.
 
 Beide Bienenarten ergänzen sich. Manche Wildbienen sind auf wenige Pflanzen
-spezialisiert. Verschwinden diese Pflanzen, verschwinden auch sie.
-
-Beide Bienenarten ergänzen sich. Gehen die einen zurück, fehlt den anderen oft
-auch etwas.
+spezialisiert. Verschwinden diese Pflanzen, verschwinden auch sie. Gehen die
+einen zurück, fehlt den anderen oft auch etwas.
 
 ## Was kannst du im Garten tun?
 

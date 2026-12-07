@@ -57,7 +57,7 @@ Arbeitsblatt unten bearbeiten die Kinder am Ende der Erarbeitung.
 **Sicherung (ca. 20 Minuten).** Die Gruppen stellen ihre wichtigste Erkenntnis
 vor. Gemeinsam ergänzt ihr an der Tafel eine Übersicht: Königin, Arbeiterin und
 Drohn auf der einen Seite, Honigbiene und Wildbiene auf der anderen. Danach
-lösen die Kinder das Arbeitsblatt und vergleichen es mit der Lösung.
+vergleichen die Kinder ihr Arbeitsblatt mit der Lösung.
 
 ## Arbeitsblatt
 
@@ -95,7 +95,7 @@ Schreibe hinter jede Tätigkeit: **K** (Königin), **A** (Arbeiterin) oder **D**
 ### Aufgabe 3: Zeichnen
 
 Zeichne eine Königin und eine Arbeiterin nebeneinander. Beschrifte beide Bienen
-mit: Kopf, Hinterleib, Flügel, Beine.
+mit: Kopf, Brust, Hinterleib, Flügel, Beine.
 
 Schreibe darunter: Woran erkennst du die Königin?
 
@@ -111,9 +111,10 @@ sammeln kein Futter.
 
 **Aufgabe 2:** 1 K, 2 A, 3 D, 4 A, 5 K, 6 D
 
-**Aufgabe 3:** Die Königin ist größer und hat einen längeren Hinterleib, die
-Arbeiterin ist kleiner. Die Zeichnung muss nicht genau sein. Wichtig ist, dass
-die Kinder die Unterschiede benennen.
+**Aufgabe 3:** Beschriftung: Kopf, Brust (mit Flügeln und Beinen), Hinterleib.
+Die Königin ist größer und hat einen längeren Hinterleib, die Arbeiterin ist
+kleiner. Die Zeichnung muss nicht genau sein. Wichtig ist, dass die Kinder die
+Unterschiede benennen.
 
 </section>
 

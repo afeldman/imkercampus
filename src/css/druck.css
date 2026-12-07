@@ -32,7 +32,8 @@
     text-decoration: underline;
   }
 
-  .arbeitsblatt {
+  .arbeitsblatt,
+  .loesungen {
     break-before: page;
     page-break-before: always;
   }

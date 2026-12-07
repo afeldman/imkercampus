@@ -45,7 +45,7 @@ selbsttest:
       - Zellen putzen
       - Waben bauen
       - Eier legen
-      - Die Königin ersetzen
+      - Sie fliegen als Erstes zum Sammeln hinaus.
     richtig: [0, 1]
     erklaerung: >-
       Junge Bienen putzen Zellen und bauen Waben. Die Eier legt in der Regel
@@ -62,10 +62,10 @@ selbsttest:
       durch die kalte Jahreszeit.
 ---
 
-Eine Honigbiene beginnt klein. Sie ist zuerst ein Ei. Ein Volk besteht aus
-vielen Bienen, und jede hat ihre Zeit im Stock. Die Königin legt es in eine
-Wabenzelle. Danach wird aus der Biene erst eine Arbeiterin und später eine
-Sammlerin. Das ist ein weiter Weg.
+Eine Honigbiene beginnt klein. Sie ist zuerst ein Ei, das die Königin in eine
+Wabenzelle legt. Danach wird aus der Biene erst eine Arbeiterin und später eine
+Sammlerin. Das ist ein weiter Weg. Im Volk hat jede Biene dabei ihre eigene
+Zeit.
 
 ## Vom Ei zur fertigen Biene
 
