@@ -40,7 +40,12 @@ export function baueBedienung(fieldset) {
     /** @param {string} status @param {string} text */
     zeige(status, text) {
       rueckmeldung.dataset.status = status;
-      rueckmeldung.textContent = text;
+      // Erst leeren, dann im nächsten Tick setzen: Screenreader kündigen
+      // den Text nur an, wenn sich der Inhalt wirklich ändert.
+      rueckmeldung.textContent = "";
+      setTimeout(() => {
+        rueckmeldung.textContent = text;
+      }, 0);
     },
     oeffne() {
       if (!loesung) return;

@@ -3,9 +3,11 @@
  * mit JavaScript gibt es je Frage „Antwort prüfen“ und eine Rückmeldung.
  */
 import { erzeugeFortschritt } from "../fortschritt.js";
+import { kapitelSchluessel } from "../kapitel_schluessel.js";
 import { bewerte } from "./bewertung.js";
 import { baueBedienung, liesErklaerung, liesFrage } from "./frage.js";
 import { abschlussText, rueckmeldungText } from "./rueckmeldung.js";
+import { erzeugeVerlauf, verbucheErgebnis, zaehleRichtig } from "./verlauf.js";
 
 /** @returns {Storage | null} `null`, wenn localStorage fehlt oder wirft. */
 function holeSpeicher() {
@@ -28,13 +30,15 @@ export function starte() {
   abschluss.setAttribute("aria-live", "polite");
   abschnitt.append(abschluss);
 
-  /** Erstes Ergebnis je Frage (Index → Status). */
-  const ergebnisse = new Map();
+  const verlauf = erzeugeVerlauf(fragen.length);
 
   const abschliessen = () => {
-    const richtig = [...ergebnisse.values()].filter((s) => s === "richtig")
-      .length;
-    fortschritt.merke(location.pathname, richtig, fragen.length);
+    const richtig = zaehleRichtig(verlauf);
+    fortschritt.merke(
+      kapitelSchluessel(location.pathname),
+      richtig,
+      fragen.length,
+    );
     abschluss.textContent = abschlussText(richtig, fragen.length);
   };
 
@@ -52,9 +56,9 @@ export function starte() {
         rueckmeldungText(status, liesErklaerung(fieldset)),
       );
       bedienung.oeffne();
-      if (ergebnisse.has(index)) return;
-      ergebnisse.set(index, status);
-      if (ergebnisse.size === fragen.length) abschliessen();
+      if (verbucheErgebnis(verlauf, index, status).abgeschlossen) {
+        abschliessen();
+      }
     });
   });
 }

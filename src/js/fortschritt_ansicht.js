@@ -5,6 +5,7 @@
  */
 import { erzeugeFortschritt } from "./fortschritt.js";
 import { formatiereStand } from "./fortschritt_format.js";
+import { istSpeicherNutzbar } from "./speicher.js";
 
 /** @returns {Storage | null} `null`, wenn localStorage fehlt oder wirft. */
 function holeSpeicher() {
@@ -28,8 +29,12 @@ function zeigeStaende(daten) {
 }
 
 export function starte() {
-  const fortschritt = erzeugeFortschritt(holeSpeicher());
+  const speicher = holeSpeicher();
+  const fortschritt = erzeugeFortschritt(speicher);
   zeigeStaende(fortschritt.lies());
+
+  const hinweis = document.querySelector("#fortschritt-kein-speicher");
+  if (hinweis && !istSpeicherNutzbar(speicher)) hinweis.hidden = false;
 
   const knopf = document.querySelector("#fortschritt-loeschen");
   const status = document.querySelector("#fortschritt-status");
