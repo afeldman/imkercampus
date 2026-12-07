@@ -10,7 +10,8 @@ layout: layouts/basis.vto
 <nav class="brotkrumen" aria-label="Pfad">
   <ol>
     <li><a href="/">Start</a></li>
-    {{ if kursInfo }}<li>{{ kursInfo.titel |> escape }}</li>{{ /if }}
+    {{ if kursInfo }}<li><a href="/kurse/">Kurse</a></li>
+    <li><a href="/kurse/{{ kursInfo.slug |> escape }}/">{{ kursInfo.titel |> escape }}</a></li>{{ /if }}
     <li aria-current="page">{{ title |> escape }}</li>
   </ol>
 </nav>
