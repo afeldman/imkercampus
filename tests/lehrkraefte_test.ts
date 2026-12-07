@@ -48,12 +48,50 @@ Deno.test("Lehrkräfte-Material: genau ein <h1>", async () => {
   assert(anzahl === 1, `erwartet 1 <h1>, gefunden ${anzahl}`);
 });
 
-Deno.test("Lehrkräfte-Material: Arbeitsblatt und Entwurfshinweis", async () => {
+const ARBEITSBLATT = "lehrkraefte/bienen-entdecken/arbeitsblatt/index.html";
+
+Deno.test("Lehrkräfte-Material: Entwurfshinweis und Link Arbeitsblatt drucken", async () => {
   const html = await readSite(SEITE);
-  assert(html.includes('class="arbeitsblatt"'), "Arbeitsblatt fehlt");
   assert(
     html.includes("Entwurf – dieser Text ist noch nicht fachlich geprüft."),
     "Entwurfshinweis fehlt",
+  );
+  assert(
+    hatLink(
+      html,
+      "/lehrkraefte/bienen-entdecken/arbeitsblatt/",
+      "Arbeitsblatt drucken",
+    ),
+    "Link Arbeitsblatt drucken fehlt",
+  );
+});
+
+Deno.test("Lehrkräfte-Material: Lösungen, aber kein Arbeitsblatt", async () => {
+  const html = await readSite(SEITE);
+  assert(
+    html.includes('class="loesungen"'),
+    "Lösungen fehlen auf Materialseite",
+  );
+  assert(
+    !html.includes('class="arbeitsblatt"'),
+    "Arbeitsblatt noch auf Materialseite",
+  );
+});
+
+Deno.test("Arbeitsblatt-Seite: nur Arbeitsblatt, keine Lösungen, genau ein <h1>", async () => {
+  const html = await readSite(ARBEITSBLATT);
+  assert(html.includes('class="arbeitsblatt"'), "Arbeitsblatt fehlt");
+  assert(
+    !html.includes('class="loesungen"'),
+    "Lösungen auf Arbeitsblatt-Seite",
+  );
+  const anzahl = html.match(/<h1[\s>]/g)?.length ?? 0;
+  assert(anzahl === 1, `erwartet 1 <h1>, gefunden ${anzahl}`);
+  assert(
+    html.includes(
+      '<link rel="stylesheet" href="/css/druck.css" media="print">',
+    ),
+    "druck.css fehlt auf Arbeitsblatt-Seite",
   );
 });
 
