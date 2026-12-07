@@ -12,5 +12,6 @@ site.use(vorlagenFilter());
 site.copy("fonts");
 site.copy("css");
 site.copy("bilder");
+site.copy("js");
 
 export default site;
