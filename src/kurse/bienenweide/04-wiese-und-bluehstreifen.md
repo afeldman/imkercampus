@@ -151,11 +151,6 @@ Randstreifen nicht mehr düngt, verliert Ertrag auf diesem Stück. Eine Kommune,
 die seltener mäht, spart Arbeit, muss den Bürgern aber erklären, warum das Gras
 länger stehen darf. Mit einer klaren Absprache lässt sich beides gut verbinden.
 
-Die Fragen rund um Wiesenpflege, Weidenutzung und Saatgut sind umfangreich.
-Sachverständige aus dem Bereich Wiese und Weide vertiefen sie im WiesenCampus.
-Für den Einstieg reicht dieses Kapitel. Wenn du tiefer einsteigen willst,
-findest du dort mehr.
-
 Passende Vorarbeit leisten die Kapitel
 [Was ist Bienenweide?](/kurse/bienenweide/01-was-ist-bienenweide/), der
 [Blühkalender](/kurse/bienenweide/02-bluehkalender-und-trachtluecken/) und

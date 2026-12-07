@@ -29,7 +29,7 @@ selbsttest:
     richtig: [0]
     erklaerung: >-
       Die Salweide ist eine der ersten Pollenquellen im Jahr. Efeu blüht im
-      Herbst, Robinie und Linde erst im Frühsommer.
+      Herbst, Robinie und Linde erst im Frühsommer bis Sommer.
   - frage: Wann blüht der Efeu?
     typ: einfach
     optionen:
@@ -91,20 +91,19 @@ reich an Pollen, und Honigbienen sammeln ihn gern. Die Schlehe blüht noch vor
 dem Laub mit weißen Blüten. Die Kornelkirsche setzt mit gelben Blüten schon im
 Februar oder März ein und gilt als eine der ersten Nahrungsquellen des Jahres.
 
-## Obstgehölze: Blüte mit Arbeit
+## Obstgehölze: Frühe Blüte für Bienen
 
 Apfel, Birne, Kirsche und Pflaume blühen im Frühling, meist im April und Mai.
 Viele Obstsorten brauchen Insekten, damit sich Früchte bilden. Die Bienen
-bestäuben die Blüten und holen Nektar und Pollen. Der Deutsche Imkerbund zählt
-Bäume und Sträucher ausdrücklich zur Bienenweide und nennt dort Linde und
-Weißdorn.
+bestäuben die Blüten und holen Nektar und Pollen. Auch Bäume und Sträucher
+gehören zur Bienenweide, zum Beispiel Linde und Weißdorn.
 
 ## Ahorn, Linde und Kastanie
 
 Der Feldahorn ist heimisch und blüht im Frühjahr mit Nektar. Auch andere
 Ahornarten liefern im April Futter. Die Linde ist ein wichtiger Baum für die
-Tracht, denn sie blüht im Frühsommer, meist Juni und Juli. Sie ist deshalb
-vielen Imkerinnen und Imkern ein Begriff.
+Tracht, denn sie blüht von Frühsommer bis Sommer, meist Juni und Juli. Sie ist
+deshalb vielen Imkerinnen und Imkern ein Begriff.
 
 Die Rosskastanie blüht im Frühling und bietet Nektar. Sie stammt aber
 ursprünglich aus Südosteuropa. Die Esskastanie wächst vor allem in wärmeren

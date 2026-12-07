@@ -47,8 +47,9 @@ selbsttest:
       - Wassergehalt
     richtig: [0, 1, 2]
     erklaerung: >-
-      Geruch, Geschmack und Konsistenz prüft man mit den Sinnen. Der Wassergehalt
-      wird dagegen im Labor gemessen.
+      Geruch, Geschmack und Konsistenz prüft man mit den Sinnen. Den Wassergehalt
+      misst man mit dem Refraktometer, das auch Imkerinnen und Imker selbst nutzen
+      können.
   - frage: Warum gelten die Richtlinien des Deutschen Imkerbunds als strenger als das Gesetz?
     typ: einfach
     optionen:
@@ -76,9 +77,9 @@ sachgerecht gelagert wurde.
 ### Wassergehalt
 
 Der Wassergehalt beschreibt, wie viel Wasser im Honig steckt. Honig ist von
-Natur aus wasserarm, weil Imkerinnen und Imker ihn im Stock reifen lassen. Ein
-zu hoher Wassergehalt macht den Honig anfällig für Gärung. Er kann dann sauer
-und unangenehm riechen.
+Natur aus wasserarm, weil die Bienen ihn im Stock reifen lassen und dabei Wasser
+entziehen. Ein zu hoher Wassergehalt macht den Honig anfällig für Gärung. Er
+kann dann sauer und unangenehm riechen.
 
 ### HMF: ein Frischemerkmal
 
@@ -127,9 +128,10 @@ Verkauf stehen im Kapitel
 Verbände gehen oft weiter. Die Qualitätsrichtlinien des Deutschen Imkerbunds
 sind bei mehreren Merkmalen strenger als das Gesetz. Beim Wassergehalt liegen
 die Verbandswerte niedriger als die Verordnung erlaubt. Dazu kommen
-Herkunftsnachweise. Jedes Glas trägt eine Kontrollnummer, über die sich der
-Honig zurückverfolgen lässt. Imkerinnen und Imker müssen außerdem einen
-Fachkundenachweis vorweisen.
+Herkunftsnachweise. Nur wer Honig unter der Marke des Deutschen Imkerbunds
+vermarktet, muss diese Verbandsregeln erfüllen. Für Mitglieder, die die Marke
+nutzen, gilt: Ihr Glas trägt eine Kontrollnummer, über die sich der Honig
+zurückverfolgen lässt, und sie brauchen einen Fachkundenachweis.
 
 Die konkreten Zahlenwerte findest du nicht in diesem Kapitel. Sie stehen in der
 amtlichen Quelle und in den Richtlinien des Verbands. Schau dort nach, bevor du

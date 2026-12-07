@@ -81,9 +81,8 @@ Als Faustregel gilt die Spritzprobe. Man schüttelt eine Wabe oder hält sie
 schräg über ein Gefäß. Spritzt der Honig wie Wasser davon, ist er meist noch zu
 feucht. Bleibt er zäh und klebt, ist er eher reif.
 
-Ganz sicher wird man mit einem Refraktometer. Dieses Messgerät zeigt den
-Wassergehalt an. Die Fachstellen empfehlen, bei unklaren Ergebnissen zu messen.
-Dafür nimmt man Honig möglichst aus dem Randbereich der Wabe. Welche Werte
+Genauer wird es mit einem Refraktometer. Dieses Messgerät zeigt den Wassergehalt
+an. Die Fachstellen empfehlen, bei unklaren Ergebnissen zu messen. Welche Werte
 gelten, steht in der amtlichen Quelle und im Kapitel
 [Honigqualität](/kurse/honig/04-honigqualitaet/).
 
@@ -106,10 +105,10 @@ oder zieht Insekten an.
 
 ## Schleudern
 
-Im Schleuder wird der Honig durch Fliehkraft aus den Waben gezogen. Die Waben
-bleiben dabei meist erhalten und können zurück in den Stock. Man beginnt langsam
-und erhöht die Drehzahl erst dann, wenn der Honig fließt. So bleibt die Wabe
-stabil. Zu schnelles Schleudern kann die Wabe zerstören.
+In der Schleuder wird der Honig durch Fliehkraft aus den Waben gezogen. Die
+Waben bleiben dabei meist erhalten und können zurück in den Stock. Man beginnt
+langsam und erhöht die Drehzahl erst dann, wenn der Honig fließt. So bleibt die
+Wabe stabil. Zu schnelles Schleudern kann die Wabe zerstören.
 
 ## Sieben und Klären
 

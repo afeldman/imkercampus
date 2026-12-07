@@ -109,10 +109,9 @@ dienen dann als Startpunkte, und der übrige Honig kristallisiert ebenfalls fein
 So wird das Ergebnis gleichmäßig cremig.
 
 Praxisbeispiel: Du hast Rapshonig geschleudert und willst ihn streichfähig im
-Glas haben. Rühre ihn in den ersten Tagen nach dem Abfüllen immer wieder um,
-sobald er trüb wird. Wer das versäumt, hat später einen festen Block im Glas.
-Dann hilft nur noch das sanfte Verflüssigen, das im nächsten Abschnitt
-beschrieben ist.
+Glas haben. Rühre ihn im Eimer oder Rührgefäß vor dem Abfüllen, solange er noch
+flüssig ist. Wer damit wartet, hat später einen festen Block im Glas. Dann hilft
+nur noch das sanfte Verflüssigen, das im nächsten Abschnitt beschrieben ist.
 
 ## Schonend verflüssigen
 
@@ -126,22 +125,21 @@ natürlichen Enzymen, also den empfindlichen Eiweißstoffen im Honig. Von der
 Herdplatte oder aus der Mikrowelle solltest du deshalb die Finger lassen. Lieber
 etwas mehr Geduld als zu viel Wärme.
 
-Praxisbeispiel: Ein Glas, das in der Küche neben einer offenen Packung Gewürze
-steht, nimmt deren Aroma mit der Zeit an. Der Honig schmeckt dann nicht mehr
-nach Honig. Ein dicht schließender Deckel und ein eigener Platz im Schrank
-verhindern das.
-
 ## Richtig lagern
 
 Honig ist ein haltbares Lebensmittel, aber er nimmt Dinge aus seiner Umgebung
 auf. Er zieht Feuchtigkeit an und speichert Gerüche. Deshalb gilt: kühl, dunkel,
 trocken und fest verschlossen lagern. Ein gut verschlossenes Glas bleibt
-geruchsneutral, auch wenn Gewürze oder Seife im selben Schrank stehen. Offen
-stehender Honig dagegen wird schnell feucht und nimmt den Geruch seiner Umgebung
-an.
+geruchsneutral, auch wenn Gewürze im selben Schrank stehen. Offen stehender
+Honig dagegen wird schnell feucht und nimmt den Geruch seiner Umgebung an.
 
-Der Landesbetrieb LAVES betont, dass eine richtige Lagerung wichtig ist, um die
-hohe Qualität von naturbelassenem Honig zu bewahren.
+Praxisbeispiel: Ein Glas mit schlecht schließendem Deckel, das in der Küche
+neben einer offenen Packung Gewürze steht, nimmt deren Aroma mit der Zeit an.
+Der Honig schmeckt dann nicht mehr nach Honig. Ein dicht schließender Deckel und
+ein eigener Platz im Schrank verhindern das.
+
+Das Landesamt LAVES in Niedersachsen betont, dass eine richtige Lagerung wichtig
+ist, um die hohe Qualität von naturbelassenem Honig zu bewahren.
 
 ## Gärung erkennen
 
@@ -149,7 +147,7 @@ Honig enthält von Natur aus wenig Wasser. Ist er doch zu feucht, können Hefen
 darin aktiv werden. Sie wandeln Zucker in Alkohol und Säure um. Das erkennst du
 an mehreren Zeichen: Der Honig schäumt, riecht säuerlich oder alkoholisch, und
 manchmal wölbt sich der Deckel des Glases. Solchen Honig solltest du nicht mehr
-essen.
+verkaufen und vor dem Essen genau prüfen.
 
 Gut gereifter Honig ist dagegen lagerfähig. Deshalb schleudern Imkerinnen und
 Imker den Honig erst, wenn die Bienen ihn eingedickt und die Waben verdeckelt

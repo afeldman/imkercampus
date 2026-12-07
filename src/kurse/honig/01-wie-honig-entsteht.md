@@ -58,7 +58,8 @@ selbsttest:
     richtig: [0]
     erklaerung: >-
       Die Bienen verdeckeln erst, wenn der Honig genug Wasser verloren hat.
-      Der Deckel ist ein sicheres Zeichen für die Reife.
+      Der Deckel ist in der Regel ein Zeichen für die Reife. Sicherer ist die Messung
+      des Wassergehalts.
 ---
 
 Honig ist kein fertiges Produkt aus dem Blütengarten. Bienen machen ihn im Stock
@@ -107,9 +108,10 @@ prüfen die Reife nicht mit einer Messung, sondern über Erfahrung und Verhalten
 Ist der Honig reif, verschließen sie die Zelle mit einem dünnen Wachsdeckel. Der
 Deckel schützt den Honig vor Feuchtigkeit und vor Gärung.
 
-Ein verdeckelter Honig gilt deshalb als reif. Offene Zellen mit flüssigem Honig
-sind dagegen noch nicht fertig. Bei der Ernte achtet man darauf, dass die Waben
-überwiegend verdeckelt sind. Mehr dazu steht im Kapitel
+Ein verdeckelter Honig gilt deshalb in der Regel als reif. Sicherer ist die
+Messung des Wassergehalts. Offene Zellen mit flüssigem Honig sind dagegen noch
+nicht fertig. Bei der Ernte achtet man darauf, dass die Waben überwiegend
+verdeckelt sind. Mehr dazu steht im Kapitel
 [Ernte und Schleudern](/kurse/honig/03-ernte-und-schleudern/).
 
 ## Warum das alles wichtig ist

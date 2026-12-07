@@ -44,7 +44,7 @@ selbsttest:
       - Man darf Honig nur in kleinen Gläsern verkaufen
     richtig: [0]
     erklaerung: Rückverfolgbarkeit heißt, dass Herkunft und Weg eines Produkts dokumentiert sind. Das hilft im Fall eines Problems, Ware gezielt zurückzurufen.
-  - frage: Wer Honig regelmäßig an Endkunden verkauft, gilt rechtlich als …?
+  - frage: Wer Honig regelmäßig und organisiert an Endkunden verkauft, gilt rechtlich als …?
     typ: einfach
     optionen:
       - Lebensmittelunternehmer
@@ -52,7 +52,7 @@ selbsttest:
       - Tierhalter ohne Lebensmittelbezug
       - Importeur
     richtig: [0]
-    erklaerung: Wer Lebensmittel in Verkehr bringt, ist Lebensmittelunternehmer und muss sich bei der zuständigen Behörde registrieren. Wie genau das abläuft, klärt die Lebensmittelüberwachung.
+    erklaerung: Wer Lebensmittel regelmäßig und organisiert in Verkehr bringt, ist Lebensmittelunternehmer und zeigt seine Tätigkeit bei der zuständigen Behörde an. Wie genau das abläuft, klärt die Lebensmittelüberwachung.
   - frage: Welche Regelwerke spielen beim Honigverkauf eine Rolle?
     typ: mehrfach
     optionen:
@@ -81,8 +81,9 @@ bestimmt, welche Informationen auf jedem verpackten Lebensmittel stehen müssen.
 Dazu kommen die **Lebensmittelhygiene-Vorschriften**. Sie sorgen dafür, dass
 Honig sauber gewonnen, gelagert und abgefüllt wird.
 
-Wichtig ist: Die Regeln gelten nicht erst für große Betriebe. Sobald du Honig an
-andere abgibst, bist du für dessen Sicherheit und Kennzeichnung verantwortlich.
+Wichtig ist: Die Regeln gelten nicht erst für große Betriebe. Sobald du Honig
+verkaufst, also in Verkehr bringst, trägst du Verantwortung für seine Sicherheit
+und Kennzeichnung.
 
 ## Was auf das Etikett gehört
 
@@ -117,8 +118,10 @@ Gläser zurückzurufen.
 
 Viele Imkerinnen und Imker verkaufen direkt ab Hof, auf dem Wochenmarkt oder
 über den eigenen Online-Shop. Diese Form nennt man **Direktvermarktung**. Sie
-unterliegt denselben Grundregeln wie jeder andere Honigverkauf. Eine
-Erleichterung gibt es nicht allein deshalb, weil du selbst imkerst.
+unterliegt denselben Kennzeichnungsregeln wie jeder andere Honigverkauf. Für
+Imkerinnen und Imker als Primärerzeuger können bei den Hygieneanforderungen
+teils vereinfachte Regeln gelten. Welche für deinen Betrieb zutreffen, klärt die
+zuständige Lebensmittelüberwachung.
 
 Daneben gibt es Honig, der über einen Verband oder ein Gemeinschaftsprogramm
 vertrieben wird. Der **Deutsche Imkerbund** als Dachverband seiner
@@ -129,12 +132,12 @@ Recht. Schau dort nach, bevor du so etwas verwendest.
 
 ## Registrierung als Lebensmittelunternehmer
 
-Wer Honig regelmäßig an Endkunden verkauft, gilt rechtlich als
-**Lebensmittelunternehmer**. Das gilt auch dann, wenn es nur ein kleiner Verkauf
-neben der Imkerei ist. Du musst deine Tätigkeit bei der zuständigen Behörde
-anzeigen, in der Regel bei der Lebensmittelüberwachung deines Landkreises oder
-deiner Stadt. Auch die Hygiene-Anforderungen an Räume und Geräte gelten dann für
-dich.
+Wer Honig regelmäßig und organisiert abgibt, etwa an Endkunden oder Händler,
+gilt rechtlich als **Lebensmittelunternehmer**. Dann musst du deine Tätigkeit
+bei der zuständigen Behörde anzeigen, in der Regel bei der
+Lebensmittelüberwachung deines Landkreises oder deiner Stadt. Die
+Hygiene-Anforderungen an Räume und Geräte gelten dann in der Regel für dich. Ob
+dein Verkauf schon so weit geht, klärst du am besten mit dieser Stelle.
 
 Wie das Verfahren im Einzelnen abläuft, unterscheidet sich je nach Bundesland
 und Umfang. Frag bei der zuständigen Stelle nach. Das ist unkompliziert und
@@ -145,8 +148,8 @@ spart Ärger.
 Drei Dinge sind zentral. Erstens: Honig ist ein Lebensmittel, und seine
 Bezeichnung und Kennzeichnung sind geregelt. Zweitens: Ein Glas muss
 nachvollziehbar sein, dafür dienen Los-Kennzeichnung und eigene Aufzeichnungen.
-Drittens: Sobald du verkaufst, bist du Lebensmittelunternehmer und musst dich
-anmelden.
+Drittens: Wer Honig regelmäßig und organisiert verkauft, gilt als
+Lebensmittelunternehmer und zeigt seine Tätigkeit bei der Behörde an.
 
 Für verbindliche Angaben gilt der Gesetzestext bzw. die zuständige
 Lebensmittelüberwachung. Verlass dich bei konkreten Fragen zu Etikett, Mengen

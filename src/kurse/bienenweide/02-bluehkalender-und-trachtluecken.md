@@ -60,8 +60,8 @@ selbsttest:
       - Winterblüher
     richtig: [1]
     erklaerung: >-
-      Die Linde blüht meist im Juni und Juli und ist eine wichtige Tracht für
-      Honigbienen. Sie gehört damit zu den Sommerblühern.
+      Die Linde blüht von Frühsommer bis Sommer, meist im Juni und Juli. Sie ist eine
+      wichtige Tracht für Honigbienen. Sie gehört damit zu den Sommerblühern.
 ---
 
 Bienen fliegen nicht das ganze Jahr über gleich gut. Ob ein Volk genug Nektar
@@ -83,7 +83,8 @@ Wochen später als im Süden.
 - **Frühsommer (Mai bis Juni):** Klee und Weißklee, dazu Akazie und viele
   Wiesenblumen.
 - **Sommer (Juni bis August):** Linde, Phacelia, Sonnenblume und Thymian. Die
-  Linde ist eine der wichtigsten Trachtpflanzen im Jahr.
+  Linde blüht von Frühsommer bis Sommer und ist eine der wichtigsten
+  Trachtpflanzen im Jahr.
 - **Spätsommer und Herbst (August bis Oktober):** Herbstaster, Efeu und
   Herbstanemone. Efeu ist eine der letzten Pflanzen, die im Herbst noch Nektar
   und Pollen bietet.
@@ -99,7 +100,7 @@ Viele Arten blühen über mehrere Wochen, und die Übergänge sind fließend.
 | Mai bis Juni           | Weißklee, Rotklee, Akazie, Wiesenblumen       |
 | Juni bis Juli          | Linde, Phacelia, Lavendel, Thymian            |
 | Juli bis August        | Sonnenblume, Phacelia, Buchweizen, Oregano    |
-| August bis September   | Herbstaster, Sonnenblume, Goldrute            |
+| August bis September   | Herbstaster, Sonnenblume, Wegwarte            |
 | September bis November | Efeu, Herbstanemone, Herbstaster              |
 
 ## Was ist eine Trachtlücke?
@@ -108,9 +109,8 @@ Als Tracht bezeichnen Imkerinnen und Imker das reichliche Nahrungsangebot, aus
 dem ein Volk Vorräte sammeln kann. Eine Trachtlücke ist die Zeit, in der dieses
 Angebot knapp wird. Sie entsteht oft im Frühsommer. Die Obst- und Rapsblüte ist
 dann vorbei, und die Sommerpflanzen wie die Linde haben noch nicht begonnen.
-Auch im Spätsommer fehlen vielerorts Nahrungsquellen. Das Deutsche
-Imkerbund-Portal beschreibt diesen Zeitraum als besonders wichtig, weil sich das
-Volk dann auf den Winter vorbereitet.
+Auch im Spätsommer fehlen vielerorts Nahrungsquellen. Dann bereitet sich das
+Volk auf den Winter vor und braucht genug Vorräte.
 
 Während einer Trachtlücke fliegen die Bienen oft weite Strecken und finden
 wenig. Das Volk zehrt dann von Vorräten. Wenn diese Zeit lang wird, fehlt es der

@@ -31,7 +31,7 @@ selbsttest:
     erklaerung: >-
       Blattläuse und andere saugende Insekten geben Zucker ab, den Bienen
       sammeln. Daraus entsteht der Waldhonig, auch Honigtauhonig genannt.
-  - frage: Welcher Sortenhonig gilt als besonders aromatisch und wird oft als Scheibenhonig gewonnen?
+  - frage: Welcher Sortenhonig ist geleeartig und wird deshalb oft gestochen statt geschleudert?
     typ: einfach
     optionen:
       - Rapshonig
@@ -40,8 +40,8 @@ selbsttest:
       - Akazienhonig
     richtig: [2]
     erklaerung: >-
-      Heidehonig ist für sein kräftiges Aroma bekannt. Weil er sehr fest wird,
-      gewinnen Imkerinnen und Imker ihn oft als Scheibenhonig aus der Wabe.
+      Heidehonig ist geleeartig (thixotrop) und lässt sich nicht schleudern. Man
+      rührt oder sticht ihn, oft als Scheibenhonig aus der Wabe.
   - frage: Welche Aussagen zur Sortenbestimmung stimmen?
     typ: mehrfach
     optionen:
@@ -105,7 +105,8 @@ Einige Beispiele:
 - **Akazie oder Robinie** liefert einen sehr klaren, lange flüssig bleibenden
   Honig mit milder Süße.
 - **Heide** ist dunkler und kräftiger. Viele Menschen schätzen das markante
-  Aroma.
+  Aroma. Er ist geleeartig und lässt sich nicht schleudern. Man rührt oder
+  sticht ihn, oft als Scheibenhonig aus der Wabe.
 - **Kastanie** bringt einen herben, würzigen Honig hervor.
 
 Wie stark sich Geschmack, Farbe und Kristallisation unterscheiden, hängt auch
@@ -157,10 +158,9 @@ werden darf, behandelt das Kapitel
 ## Wer prüft Honig?
 
 Wer Sorten sicher bestimmen will, lässt sie von Honigsachverständigen sensorisch
-bewerten, oft zusätzlich im Labor. Auch HonigCampus greift das Thema Sensorik
-auf. Für Einsteigerinnen und Einsteiger ist vor allem wichtig: Du kannst
-Honigsorten mit allen Sinnen erkunden. Die genaue Bestimmung überlässt du den
-Fachleuten. Wenn dich ein bestimmter Honig interessiert, frag bei Imkereien in
-deiner Nähe oder bei den Beratungsstellen der Länder nach. Dort erfährst du oft,
-welche Trachtpflanzen in deiner Region blühen und welche Sorten dort realistisch
-sind.
+bewerten, oft zusätzlich im Labor. Für Einsteigerinnen und Einsteiger ist vor
+allem wichtig: Du kannst Honigsorten mit allen Sinnen erkunden. Die genaue
+Bestimmung überlässt du den Fachleuten. Wenn dich ein bestimmter Honig
+interessiert, frag bei Imkereien in deiner Nähe oder bei den Beratungsstellen
+der Länder nach. Dort erfährst du oft, welche Trachtpflanzen in deiner Region
+blühen und welche Sorten dort realistisch sind.

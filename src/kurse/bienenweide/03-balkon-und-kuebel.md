@@ -85,8 +85,7 @@ kleine Töpfe.
 
 Achte beim Einkauf auf einfache, ungefüllte Blüten. Bei gefüllten Blüten
 verdecken viele Blütenblätter die Staubblätter. Bienen kommen dann schlecht an
-Nektar und Pollen. Die Bayerische Landesanstalt für Weinbau und Gartenbau
-empfiehlt darum bei Stauden ungefüllte Blüten.
+Nektar und Pollen. Darum sind bei Stauden ungefüllte Blüten die bessere Wahl.
 
 ## Kübel und Töpfe richtig nutzen
 
@@ -114,8 +113,7 @@ Schädlinge kannst du oft einfach absammeln oder abspritzen.
 
 Nicht alle Wildbienen leben in einem Volk. Viele nisten in Röhren aus Holz oder
 Schilf. Eine Nisthilfe bietet ihnen dafür einen Platz. Nimm am besten Laubholz
-aus dem eigenen Garten. Die Bayerische Landesanstalt empfiehlt das oft statt
-fertiger Produkte.
+aus dem eigenen Garten. Das ist oft besser als fertige Produkte.
 
 Achte auf eine gute Bauweise:
 

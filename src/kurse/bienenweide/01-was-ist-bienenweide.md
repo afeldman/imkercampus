@@ -115,4 +115,4 @@ für kleine Flächen.
 
 Wenn du die Grundlagen verstanden hast, bist du gut vorbereitet. Eine
 Bienenweide ist kein Spezialwissen, sondern eine Frage der Abwechslung und der
-Geduld. Die Bienen danken es mit Besuch.
+Geduld.
