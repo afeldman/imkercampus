@@ -1,0 +1,105 @@
+.brotkrumen {
+  margin-bottom: 16px;
+  font-family: var(--schrift-bedienung);
+  font-size: 16px;
+  color: var(--tinte-gedaempft);
+}
+
+.brotkrumen ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.brotkrumen li + li::before {
+  content: "›";
+  margin-right: 8px;
+  color: var(--rand);
+}
+
+.kurs-akzent {
+  padding-inline-start: 12px;
+  border-inline-start: 4px solid var(--kurs-farbe);
+}
+
+.hinweis {
+  margin: 0 0 16px;
+  padding: 12px 16px;
+  border-radius: 4px;
+  font-family: var(--schrift-bedienung);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--tinte);
+}
+
+.hinweis--entwurf {
+  background: var(--honig-weich);
+  border-inline-start: 4px solid var(--honig);
+}
+
+.hinweis--heikel {
+  background: var(--flaeche-tief);
+  border: 1px solid var(--linie);
+}
+
+.bild,
+.bild-platzhalter,
+.video-platzhalter {
+  margin: 24px 0;
+}
+
+.bild figcaption {
+  margin-top: 8px;
+  font-family: var(--schrift-bedienung);
+  font-size: 16px;
+  color: var(--tinte-gedaempft);
+}
+
+.bild-platzhalter,
+.video-platzhalter {
+  padding: 24px 16px;
+  border: 1px dashed var(--rand);
+  background: var(--flaeche-tief);
+  color: var(--tinte-gedaempft);
+  font-family: var(--schrift-bedienung);
+}
+
+#selbsttest {
+  margin-top: 32px;
+}
+
+.quellen {
+  margin-top: 32px;
+  font-family: var(--schrift-bedienung);
+  font-size: 16px;
+}
+
+.quellen ul {
+  padding: 0;
+  list-style: none;
+}
+
+.quellen li {
+  margin-bottom: 8px;
+}
+
+.vor-zurueck {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 40px;
+  padding-top: 16px;
+  border-top: 1px solid var(--linie);
+}
+
+.vor-zurueck a {
+  flex: 1;
+}
+
+.vor-zurueck__nach {
+  justify-content: flex-end;
+  text-align: end;
+}

@@ -1,0 +1,35 @@
+---
+layout: layouts/basis.vto
+---
+{{ set kursInfo = kurse |> kursDaten(kurs) }}
+{{ set nav = search.pages("kurs=" + kurs, "reihenfolge") |> nachbarn(url) }}
+<nav class="brotkrumen" aria-label="Pfad">
+  <ol>
+    <li><a href="/">Start</a></li>
+    <li>{{ kursInfo.titel }}</li>
+    <li aria-current="page">{{ title }}</li>
+  </ol>
+</nav>
+<h1 class="kurs-akzent">{{ title }}</h1>
+{{ if status == "entwurf-ki" }}{{ include "teile/entwurf_hinweis.vto" }}{{ /if }}
+{{ if heikel }}{{ include "teile/heikel_hinweis.vto" }}{{ /if }}
+<article class="kapitel">
+  {{ content }}
+</article>
+{{ if bilder }}
+{{ for bild of bilder }}
+{{ include "teile/bild.vto" { datei: bild.datei, alt: bild.alt } }}
+{{ /for }}
+{{ /if }}
+{{ if selbsttest }}
+<section id="selbsttest">
+  <h2>Selbsttest</h2>
+</section>
+{{ /if }}
+{{ if quellen }}{{ include "teile/quellen.vto" }}{{ /if }}
+{{ if nav.vorher || nav.nachher }}
+<nav class="vor-zurueck" aria-label="Kurs-Navigation">
+  {{ if nav.vorher }}<a class="vor-zurueck__vor" href="{{ nav.vorher.url }}">← {{ nav.vorher.title }}</a>{{ /if }}
+  {{ if nav.nachher }}<a class="vor-zurueck__nach" href="{{ nav.nachher.url }}">{{ nav.nachher.title }} →</a>{{ /if }}
+</nav>
+{{ /if }}

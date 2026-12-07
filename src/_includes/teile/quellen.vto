@@ -1,0 +1,8 @@
+<section class="quellen" aria-labelledby="quellen-titel">
+  <h2 id="quellen-titel">Quellen</h2>
+  <ul>
+    {{ for q of quellen }}
+    <li><a href="{{ q.url }}">{{ q.titel }}</a></li>
+    {{ /for }}
+  </ul>
+</section>

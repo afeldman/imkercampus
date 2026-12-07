@@ -1,11 +1,21 @@
+{{ set kursInfo = kurse |> kursDaten(kurs) }}
 <!doctype html>
 <html lang="de">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ title }} · ImkerCampus</title>
+    <link rel="stylesheet" href="/css/tokens.css">
+    <link rel="stylesheet" href="/css/fonts.css">
+    <link rel="stylesheet" href="/css/basis.css">
+    <link rel="stylesheet" href="/css/kapitel.css">
   </head>
-  <body>
-    {{ content }}
+  <body{{ if kursInfo }} style="--kurs-farbe: {{ kursInfo.farbe }}"{{ /if }}>
+    <a class="sprunglink" href="#inhalt">Zum Inhalt springen</a>
+    {{ include "teile/kopf.vto" }}
+    <main id="inhalt">
+      {{ content }}
+    </main>
+    {{ include "teile/fuss.vto" }}
   </body>
 </html>

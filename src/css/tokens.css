@@ -1,0 +1,20 @@
+:root {
+  --papier: #F7F3EA;
+  --flaeche: #FFFDF8;
+  --flaeche-tief: #EFE9DC;
+  --tinte: #1C2420;
+  --tinte-gedaempft: #4F5A53;
+  --linie: #DDD5C4;
+  --rand: #857C6C;
+  --primaer: #2E4A38;
+  --auf-primaer: #FFFDF8;
+  --honig: #8F5400;
+  --honig-weich: #F3E2BE;
+  --erfolg: #1E6B3F;
+  --erfolg-flaeche: #E2EEE3;
+  --fehler: #A3322A;
+  --fehler-flaeche: #F6E1DC;
+  --kurs-farbe: var(--primaer);
+  --schrift-lesen: "Source Serif 4 SmText", "Source Serif 4", Georgia, serif;
+  --schrift-bedienung: "Source Sans 3", system-ui, sans-serif;
+}

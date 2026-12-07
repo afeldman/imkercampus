@@ -1,0 +1,110 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--papier);
+  color: var(--tinte);
+  font-family: var(--schrift-lesen);
+  font-size: 18px;
+  line-height: 1.6;
+  hyphens: auto;
+}
+
+main {
+  max-width: 68ch;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--schrift-bedienung);
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--tinte);
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+p,
+ul,
+ol {
+  margin: 0 0 1em;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--primaer);
+  text-underline-offset: 3px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--primaer);
+  outline-offset: 2px;
+}
+
+button,
+.vor-zurueck a {
+  min-height: 52px;
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--schrift-bedienung);
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.sprunglink {
+  position: absolute;
+  left: 16px;
+  top: -100px;
+  z-index: 10;
+  padding: 12px 16px;
+  background: var(--flaeche);
+  color: var(--primaer);
+  border: 2px solid var(--primaer);
+  font-family: var(--schrift-bedienung);
+  font-weight: 600;
+}
+
+.sprunglink:focus {
+  top: 8px;
+}
+
+.kopf {
+  padding: 8px 16px;
+  border-bottom: 1px solid var(--linie);
+  font-family: var(--schrift-bedienung);
+}
+
+.kopf__name {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--primaer);
+  text-decoration: none;
+}
+
+.fuss {
+  padding: 16px;
+  border-top: 1px solid var(--linie);
+  color: var(--tinte-gedaempft);
+  font-family: var(--schrift-bedienung);
+  font-size: 16px;
+}
+
+.fuss p {
+  max-width: 68ch;
+  margin: 0 auto;
+}

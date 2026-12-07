@@ -1,5 +1,6 @@
 import lume from "lume/mod.ts";
 import { inhaltCheck } from "./lib/plugins/inhalt_check.ts";
+import { vorlagenFilter } from "./lib/plugins/vorlagen_filter.ts";
 
 const site = lume({
   src: "./src",
@@ -7,5 +8,9 @@ const site = lume({
 });
 
 site.use(inhaltCheck());
+site.use(vorlagenFilter());
+site.copy("fonts");
+site.copy("css");
+site.copy("bilder");
 
 export default site;

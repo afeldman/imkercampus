@@ -1,0 +1,35 @@
+- slug: bienen-entdecken
+  titel: Bienen entdecken
+  farbe: "#5B7A2E"
+  kurzbeschreibung: Erfahre, was Bienen tun und warum sie für uns wichtig sind.
+  zielgruppe:
+    - Neugierige
+- slug: bienenweide
+  titel: Bienenweide
+  farbe: "#2F6B5A"
+  kurzbeschreibung: Welche Pflanzen Bienen über das Jahr hinweg nutzen können.
+  zielgruppe:
+    - Gartenbesitzende
+    - Kommunen
+  bruecke: Mehr in WiesenCampus
+- slug: imkern-lernen
+  titel: Imkern lernen
+  farbe: "#8F5400"
+  kurzbeschreibung: Vom ersten Besuch am Bienenstand bis zur eigenen Beute.
+  zielgruppe:
+    - Angehende Imkerinnen und Imker
+- slug: bienengesundheit
+  titel: Bienengesundheit
+  farbe: "#7A3B2E"
+  kurzbeschreibung: Krankheiten, Schädlinge und was gute Hygiene im Volk bedeutet.
+  zielgruppe:
+    - Imkerinnen und Imker
+  bruecke: Mehr in BienenCampus
+- slug: honig
+  titel: Honig
+  farbe: "#6B4A12"
+  kurzbeschreibung: Wie Honig entsteht, wie man ihn gewinnt und was in ihm steckt.
+  zielgruppe:
+    - Neugierige
+    - Verbraucherinnen und Verbraucher
+  bruecke: Mehr in HonigCampus
