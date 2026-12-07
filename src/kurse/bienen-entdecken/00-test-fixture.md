@@ -16,6 +16,8 @@ quellen:
 bilder:
   - datei: fehlendes-bild.jpg
     alt: Eine Arbeiterin sitzt auf einer Blüte
+  - datei: test-fixture-3x2.png
+    alt: Kleines Testbild
 ---
 
 Dieses Kapitel prüft nur das Layout. Ein Bienenvolk besteht aus vielen Tieren

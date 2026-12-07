@@ -13,5 +13,6 @@ site.copy("fonts");
 site.copy("css");
 site.copy("bilder");
 site.copy("js");
+site.copy("favicon.svg");
 
 export default site;

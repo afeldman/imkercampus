@@ -1,8 +1,7 @@
 {{ set vorhanden = datei |> bildVorhanden }}
 {{ if vorhanden }}
 <figure class="bild">
-  <img src="/bilder/{{ datei |> escape }}" alt="{{ alt |> escape }}" loading="lazy">
-  <figcaption>{{ alt |> escape }}</figcaption>
+  <img src="/bilder/{{ datei |> escape }}" alt="{{ alt |> escape }}" loading="lazy" decoding="async" width="1536" height="1024">
 </figure>
 {{ else }}
 <div class="bild-platzhalter" role="img" aria-label="{{ alt |> escape }}">Bild folgt: {{ alt |> escape }}</div>
