@@ -6,7 +6,7 @@
 
 ## Alt-Text
 
-Eine Bienenkönigin, zu erkennen am langen Hinterleib, zwischen Arbeiterinnen auf einer Wabe.
+Eine markierte Bienenkönigin mit blauem Punkt und langem Hinterleib zwischen Arbeiterinnen auf einer Wabe.
 
 ## Kapitel
 
@@ -14,19 +14,19 @@ Eine Bienenkönigin, zu erkennen am langen Hinterleib, zwischen Arbeiterinnen au
 
 ## Prompt
 
-Close macro photograph of a honeybee queen walking on a brood comb, in the
-centre of the image and sharp. Her abdomen is clearly long and tapered and
-reaches well beyond the tips of her folded wings, her body shiny and less hairy.
-Around her a ring of smaller worker bees face her with their heads pointing to
-her (the queen's court). Correct anatomy: four wings, six legs, two antennae for
+Close macro photograph from above of a marked honeybee queen on a brood comb, in
+the centre and sharp. A small round bright blue paint dot sits on the top of her
+thorax, the way beekeepers mark queens. Her abdomen is long, smooth and tapered
+and extends well beyond her folded wings. Around her a ring of smaller worker
+bees face towards her. Correct anatomy: four wings, six legs, two antennae for
 every bee. Soft daylight, 100 mm macro lens, shallow depth of field. Muted wax-
 yellow, deep brown and paper-toned highlights.
 
 ## Negativ
 
-Queen same size as the workers; extra wings or legs; fused or distorted body;
-crown, paint dot or decoration; cartoon or 3D look; text, arrows or labels;
-oversaturated colours; faces.
+Queen same size as the workers; dot on a worker; several dots; extra wings or
+legs; fused or distorted body; crown; cartoon or 3D look; text, numbers, arrows
+or labels; oversaturated colours; faces.
 
 ## Seitenverhältnis
 

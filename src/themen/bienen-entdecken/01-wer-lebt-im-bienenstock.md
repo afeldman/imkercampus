@@ -16,7 +16,7 @@ quellen:
     url: https://www.lwg.bayern.de/bienen/
 bilder:
   - datei: bienen-entdecken-koenigin.jpg
-    alt: Eine Bienenkönigin, zu erkennen am langen Hinterleib, zwischen Arbeiterinnen auf einer Wabe.
+    alt: Eine markierte Bienenkönigin mit blauem Punkt und langem Hinterleib zwischen Arbeiterinnen auf einer Wabe.
   - datei: bienen-entdecken-arbeiterinnen.jpg
     alt: Arbeiterinnen auf einer Wabe, eine trägt gelben Pollen an den Beinen.
 selbsttest:
