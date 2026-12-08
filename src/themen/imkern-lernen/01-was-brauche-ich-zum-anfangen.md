@@ -113,22 +113,78 @@ damit niemand direkt davor steht. Drittens das **Wasser**: In der Nähe sollte
 eine Tränke oder ein Gewässer sein, damit die Bienen nicht an Pools oder
 Regentonnen Wasser holen.
 
+## Mit zwei Völkern anfangen
+
+Viele Vereine raten, mit zwei Völkern zu starten. Dann kannst du vergleichen:
+Entwickelt sich ein Volk schlechter als das andere, fällt dir das früher auf.
+Und wenn einem Volk die Königin fehlt, kannst du mit einer Brutwabe aus dem
+zweiten Volk aushelfen. Plane die Ausrüstung deshalb gleich für zwei Völker.
+
 ## Die Beute
 
 Die Beute ist das Gehäuse, in dem das Bienenvolk lebt. In Deutschland ist die
 **Magazinbeute** am weitesten verbreitet. Sie besteht aus übereinandergesetzten
-Kästen, in die Rahmen mit Waben eingehängt werden. Andere Systeme gibt es auch.
-Für Einsteiger ist es meist am einfachsten, die Beutenart zu wählen, die im
-eigenen Verein üblich ist. Dann bekommst du Rat und Material aus einer Hand.
+Kästen, den **Zargen**, in die Rahmen mit Waben eingehängt werden. Es gibt
+verschiedene Rähmchenmaße, zum Beispiel Deutsch Normalmaß, Zander oder Dadant.
+Die Maße passen nicht zueinander. Für Einsteiger ist es meist am einfachsten,
+das Maß zu wählen, das im eigenen Verein üblich ist. Dann kannst du Waben,
+Ableger und Material mit anderen tauschen.
 
-## Ausrüstung für den Anfang
+Zu einer Magazinbeute gehören:
 
-Zur Grundausstattung gehören vier Dinge, die du am Stand wirklich brauchst. Die
-**Schutzkleidung** mit Schleier schützt dich vor Stichen am Kopf und Hals. Der
-**Stockmeißel** ist ein kleines Werkzeug, mit dem du verklebte Rahmen löst und
-Wabenbrücken abschabst. Der **Smoker** erzeugt Rauch, der die Bienen beruhigt.
-Ein **Besen** hilft dir, Bienen vorsichtig von Waben oder aus dem Weg zu kehren.
-Mehr braucht es zu Beginn nicht. Vieles andere kommt mit der Zeit.
+- ein **Boden** mit Gitter und einer Einschubschublade, der **Windel**. Darauf
+  siehst du, wie viele Varroamilben von selbst herunterfallen.
+- zwei bis drei **Zargen** pro Volk, dazu eine Reservezarge
+- **Rähmchen** und **Mittelwände** aus Bienenwachs, auf denen die Bienen ihre
+  Waben bauen
+- ein **Absperrgitter**. Es hält die Königin aus dem Honigraum fern.
+- eine **Folie** oder ein Innendeckel und ein dichter **Deckel**
+- ein **Futtergeschirr**, etwa eine Futterzarge oder Futtertasche, für das
+  Einfüttern im Spätsommer
+- ein stabiler, ebener **Unterbau**, damit die Beute nicht direkt auf dem
+  feuchten Boden steht
+
+## Schutzkleidung
+
+Ein **Schleier** mit Hut oder eine Imkerjacke mit angesetztem Schleier schützt
+Gesicht und Hals. Das ist das Wichtigste. Dazu kommen **Handschuhe**. Viele
+Imker arbeiten mit der Zeit ohne Handschuhe, weil sie so feinfühliger sind. Am
+Anfang geben dir Handschuhe Sicherheit. Helle, glatte Kleidung und geschlossene
+Schuhe helfen ebenfalls, denn Bienen reagieren auf dunkle, raue Stoffe stärker.
+
+## Werkzeug für die Arbeit am Volk
+
+- **Stockmeißel**: löst verklebte Rahmen und schabt Wachs- und Kittharzreste ab
+- **Smoker** mit Brennmaterial, etwa getrocknetem Gras, Holzpellets oder
+  Jutestücken: Rauch macht die Bienen ruhiger
+- **Abkehrbesen** oder eine große Feder: kehrt Bienen vorsichtig von den Waben
+- **Wabenbock** oder eine leere Zarge: hier stellst du gezogene Waben während
+  der Durchsicht ab
+- **Wassersprüher**: feiner Sprühnebel beruhigt die Bienen, wenn der Smoker
+  ausgeht
+- **Stockkarte** und Stift: für Notizen zu jedem Volk
+
+## Für die Bienengesundheit
+
+Zur Grundausstattung gehört auch, was du für die Kontrolle der Varroamilbe
+brauchst. Die Windel im Boden hast du schon. Welche Mittel du zur Behandlung
+einsetzt, besprichst du am besten mit deinem Imkerpaten und dem Verein. Ein
+**Bestandsbuch** brauchst du, sobald du ein Tierarzneimittel anwendest.
+
+## Was erst später kommt
+
+Für die erste Honigernte brauchst du mehr Gerät: eine **Honigschleuder**, eine
+**Entdeckelungsgabel**, **Siebe**, **Eimer** aus lebensmittelechtem Material und
+**Gläser**. Vieles davon musst du nicht sofort kaufen. Viele Imkervereine
+verleihen Schleudern und anderes Gerät an ihre Mitglieder. Frag einfach nach.
+
+## Gebraucht kaufen
+
+Gebrauchte Beuten und Werkzeug sind oft günstig. Sei bei gebrauchten **Beuten
+und Waben** aber vorsichtig: Über altes Material können Krankheiten wie die
+Amerikanische Faulbrut übertragen werden. Kaufe gebrauchte Beuten nur, wenn du
+die Herkunft kennst, und reinige sie gründlich. Alte Waben aus unbekannter
+Quelle nimmst du besser nicht.
 
 ## Woher die Bienenvölker kommen
 
