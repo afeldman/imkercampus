@@ -15,18 +15,18 @@ Arbeiterinnen auf einer Wabe, eine trägt gelben Pollen an den Beinen.
 ## Prompt
 
 Several worker honeybees walking across a wooden frame of honeycomb, busy with
-cleaning cells and moving between them; one worker in the foreground carries
-yellow pollen in her hind-leg baskets. All bees show correct anatomy: four wings
-folded along the back, six legs, two antennae. Documentary macro photograph in
-soft daylight from a window, 85 mm lens, shallow depth of field, the foreground
-worker sharp. Calm, realistic, muted wax-yellow and deep brown wood tones, with
-paper-toned highlights.
+cleaning cells. One worker in the foreground, seen from the side, carries a
+round orange-yellow pollen load packed on each hind leg, at the back of her body
+far from her head; her mouth and front legs are clean. Correct anatomy: four
+wings folded along the back, six legs, two antennae. Documentary macro
+photograph in soft daylight, 85 mm lens, shallow depth of field, foreground
+worker sharp. Muted wax-yellow and deep brown wood tones.
 
 ## Negativ
 
-Extra legs or wings; fused body parts; cartoon or 3D look; text or labels;
-hexagon decoration beyond real comb; oversaturated colours; a queen with crown;
-people in frame.
+Pollen at the head, mouth or front legs; pile of pollen on the comb; extra legs
+or wings; fused body parts; cartoon or 3D look; text or labels; hexagon
+decoration; oversaturated colours; a queen with crown; people in frame.
 
 ## Seitenverhältnis
 

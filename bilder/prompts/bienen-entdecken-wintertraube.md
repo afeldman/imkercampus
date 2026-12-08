@@ -14,19 +14,19 @@ Viele Bienen sitzen dicht zusammen in einer Wintertraube im dunklen Stock.
 
 ## Prompt
 
-A dense winter cluster of honeybees (Wintertraube) on and between wooden frames
-inside a dark hive box, the bees packed tightly into a rounded, slightly
-shimmering mass, some with honey stores visible on the comb beside them.
-Photographed with a small red-filtered torch or infrared-free low light to keep
-the scene dark and calm, 50 mm lens, shallow depth of field, bees in the centre
-sharp. Quiet, cool, contemplative mood. Palette of deep brown wood, muted wax
-tones, and a warm paper-toned highlight from the torch.
+A winter cluster of honeybees tightly packed between wooden frames inside an
+opened hive box, seen from above, the bees forming a compact rounded mass that
+covers several combs, with capped honey stores beside them. Soft, even daylight
+falls in from the side through the lifted lid, the image well exposed with clear
+detail on bees, wax and wood. 50 mm lens, shallow depth of field, the cluster in
+sharp focus. Quiet, cool, contemplative late-autumn mood. Palette of deep brown
+wood, muted wax tones and paper-toned highlights.
 
 ## Negativ
 
-Bright or flash lighting; cartoon or 3D look; text or labels; hexagon
-decoration; bees with extra legs or wings; oversaturated colours; a person's
-face; dead bees in a pile.
+Underexposed or almost black image; red light; glowing embers; bright flash
+lighting; cartoon or 3D look; text or labels; hexagon decoration; bees with
+extra legs or wings; oversaturated colours; a person's face; dead bees piled up.
 
 ## Seitenverhältnis
 

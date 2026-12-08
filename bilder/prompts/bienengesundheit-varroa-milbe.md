@@ -14,20 +14,19 @@ Eine Varroamilbe sitzt auf dem Rücken einer Bienenpuppe in einer verdeckelten B
 
 ## Prompt
 
-Macro photograph of a reddish-brown varroa mite, flat and oval, resting on the
-back of a honeybee pupa inside an opened capped brood cell. The pupa is pale and
-partly visible through the removed cap; the cell walls are warm wax tones.
-Scientific documentary style, 100 mm macro lens with focus stacking, even soft
-light from a small diffused source, neutral backdrop, shallow depth of field,
-mite in sharp focus. Realistic, not graphic: no gore, no wound, the pupa intact.
-Palette of muted reddish-brown, pale cream, and warm paper-toned background.
+Extreme macro photograph of a single varroa mite on the pale back of a honeybee
+pupa inside an opened brood cell. The mite is tiny compared to the pupa, about
+one tenth of its length: a shiny, flattened, reddish-brown oval shield that is
+wider than long, like a tiny crab seen from above, with short legs hidden at the
+front edge. The pupa is pale cream, smooth and intact; the cell walls are warm
+wax tones. Scientific documentary style, focus stacking, soft diffused light,
+mite in sharp focus. Realistic, not graphic.
 
 ## Negativ
 
-Gore or wounds; cartoon or illustration; exaggerated size or unrealistic
-colours; text, arrows or labels; extra legs on the mite beyond the eight real
-legs; extra legs or wings on the bee; watermark; hexagon decoration; hands or
-faces.
+Beetle; elytra; large insect; tick; spider; long legs; gore or wounds; cartoon
+or illustration; exaggerated mite size; text, arrows or labels; watermark;
+hexagon decoration; hands or faces.
 
 ## Seitenverhältnis
 

@@ -14,20 +14,19 @@ Eine Bienenkönigin, zu erkennen am langen Hinterleib, zwischen Arbeiterinnen au
 
 ## Prompt
 
-A honeybee queen on a honeycomb surrounded by several worker bees: the queen is
-noticeably longer and more slender in the abdomen than the workers, with a
-slightly more tapered body, and she is the central subject, sharp in focus.
-Workers around her are smaller and busy with the comb. Correct anatomy for all
-bees: four wings, six legs, two antennae. Documentary macro photograph in soft
-daylight from a window, 85 mm lens, shallow depth of field, frame of a wooden
-hive in the background. Calm and realistic, muted wax-yellow, deep brown wood,
-and paper-toned highlights.
+Close macro photograph of a honeybee queen walking on a brood comb, in the
+centre of the image and sharp. Her abdomen is clearly long and tapered and
+reaches well beyond the tips of her folded wings, her body shiny and less hairy.
+Around her a ring of smaller worker bees face her with their heads pointing to
+her (the queen's court). Correct anatomy: four wings, six legs, two antennae for
+every bee. Soft daylight, 100 mm macro lens, shallow depth of field. Muted wax-
+yellow, deep brown and paper-toned highlights.
 
 ## Negativ
 
-Extra wings or legs; fused or distorted body; exaggerated queen size; crown or
-any decoration on the queen; cartoon or 3D look; text, arrows or labels; hexagon
-decoration beyond real comb; oversaturated colours; faces.
+Queen same size as the workers; extra wings or legs; fused or distorted body;
+crown, paint dot or decoration; cartoon or 3D look; text, arrows or labels;
+oversaturated colours; faces.
 
 ## Seitenverhältnis
 

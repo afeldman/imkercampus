@@ -15,15 +15,15 @@ Ein Bienenvolk steht auf einer Stockwaage, daneben ein Anzeigegerät.
 ## Prompt
 
 A wooden beehive standing on a flat electronic scale platform (Stockwaage) in a
-garden, a small display unit beside it on a wooden post, showing no readable
-numbers. Bees fly near the entrance. Documentary photograph in soft daylight, 35
+garden, a small display unit beside it on a wooden post with a blank dark screen.
+The scale platform is plain metal without any print. Bees fly near the entrance. Documentary photograph in soft daylight, 35
 mm lens, moderate depth of field with the hive sharp, garden and hedge softly
 blurred. Calm and practical. Palette of warm wood brown, muted grey metal, deep
 green foliage, and paper-toned highlights.
 
 ## Negativ
 
-Readable numbers or text on the display; logos or brand marks; watermark;
+Letters, words, numbers or text anywhere; logos or brand marks; watermark;
 cartoon or 3D look; hexagon decoration; bees with extra legs or wings;
 oversaturated colours; people in frame.
 

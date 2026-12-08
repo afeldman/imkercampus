@@ -14,19 +14,18 @@ Waben mit Brutzellen, in einigen Zellen sind Eier und Larven zu sehen.
 
 ## Prompt
 
-Close view into an open brood comb with several cells in different development
-stages: tiny white eggs standing upright at the cell bottoms, small curled white
-larvae lying in the bottom of open cells, and some capped cells. The comb is
-backlit by soft daylight from a window, 100 mm macro lens, shallow depth of
-field, centre sharp. Scientific, calm and realistic, not cartoonish. Palette of
-pale wax tones, cream larvae, muted honey-amber, and warm paper-toned
-background.
+Macro photograph looking straight into open honeybee brood cells. In some cells
+a single tiny white egg, thin like a grain of rice, stands upright at the cell
+bottom. In other cells a glossy pearly-white larva lies curled in a C shape in a
+little pool of milky food at the bottom. Beside them a few capped cells. Soft
+backlight, 100 mm macro lens, focus stacking, centre sharp. Scientific, calm and
+realistic. Pale wax tones, cream larvae, muted honey-amber.
 
 ## Negativ
 
-Gore or dead larvae; cartoon or illustration; text, arrows or labels; hexagon
-pattern decoration beyond the real comb; extra or missing legs or wings on any
-insect; oversaturated colours; watermark; faces.
+Spikes, cones or horns; round balls filling the cells; gore or dead larvae;
+cartoon or illustration; text, arrows or labels; hexagon decoration; extra legs
+or wings; oversaturated colours; watermark; faces.
 
 ## Seitenverhältnis
 
