@@ -7,6 +7,15 @@ zielgruppe:
   - einsteiger
   - imker
 status: entwurf-ki
+mehr:
+  - titel: "Formblätter Gute Hygienepraxis"
+    url: https://www.landwirtschaftskammer.de/landwirtschaft/tierproduktion/bienenkunde/formblaetter.htm
+    anbieter: "Landwirtschaftskammer NRW, Bienenkunde"
+    text: "Vorlagen, mit denen du Hygiene bei Ernte, Schleudern und Abfüllen dokumentierst."
+  - titel: "Wassergehalt im Honig"
+    url: https://www2.hu-berlin.de/bienenkunde2/index.php?id=96
+    anbieter: "Länderinstitut für Bienenkunde Hohen Neuendorf"
+    text: "Warum der Wassergehalt über Reife und Gärung entscheidet."
 quellen:
   - titel: Bienenkunde – LAVES Institut für Bienenkunde Celle
     url: https://www.laves.niedersachsen.de/startseite/tiere/bienenkunde/bienenkunde-73177.html

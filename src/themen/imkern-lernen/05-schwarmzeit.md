@@ -5,6 +5,19 @@ kurs: imkern-lernen
 reihenfolge: 5
 zielgruppe: [einsteiger, imker]
 status: entwurf-ki
+mehr:
+  - titel: "Bienenschwarm"
+    url: https://de.wikipedia.org/wiki/Bienenschwarm
+    anbieter: "Wikipedia"
+    text: "Warum und wie ein Volk schwärmt."
+  - titel: "Bearbeitung der Bienenvölker"
+    url: https://www2.hu-berlin.de/bienenkunde2/index.php?id=216
+    anbieter: "Länderinstitut für Bienenkunde Hohen Neuendorf"
+    text: "Praxis zu Durchsicht und Eingriffen am Volk."
+  - titel: "Praktische Zuchtarbeit"
+    url: https://www.lwg.bayern.de/bienen/haltung/084469/index.php
+    anbieter: "LWG Bayern, Fachzentrum Bienen"
+    text: "Woher gute Königinnen kommen und wie du selbst nachziehst."
 quellen:
   - titel: LAVES Institut für Bienenkunde Celle – Infobrief „Die Schwarmzeit ist die beste Zeit für die Erstellung von Jungvölkern“ (08.05.2025)
     url: https://www.laves.niedersachsen.de/download/217571/Vermehrung_der_Bienenvoelker_waehrend_der_Schwarmzeit.pdf

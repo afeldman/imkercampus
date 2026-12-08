@@ -6,6 +6,19 @@ reihenfolge: 5
 zielgruppe: [imker]
 status: entwurf-ki
 heikel: true
+mehr:
+  - titel: "Kennzeichnung von Honig"
+    url: https://www2.hu-berlin.de/bienenkunde2/index.php?id=98
+    anbieter: "Länderinstitut für Bienenkunde Hohen Neuendorf"
+    text: "Welche Angaben auf das Honigglas gehören."
+  - titel: "Honig als Lebensmittel"
+    url: https://www.laves.niedersachsen.de/startseite/lebensmittel/lebensmittelgruppen/honig/
+    anbieter: "LAVES Institut für Bienenkunde Celle"
+    text: "Echtheit, Verfälschung und Rückstandskontrolle bei Honig."
+  - titel: "Honigbuch für Vermarktung und Loskennzeichnung"
+    url: https://www.apis-ev.de/broschueren/honigbuch-fuer-die-dokumentation-der-honigvermarktung-und-fuer-die-gesetzliche-loskennzeichnung.html
+    anbieter: "Apis e.V. / Bieneninstitut Münster"
+    text: "Heft zum Dokumentieren von Verkauf und Losnummern, kostenpflichtig."
 quellen:
   - titel: Honigverordnung (HonigV) auf gesetze-im-internet.de
     url: https://www.gesetze-im-internet.de/honigv_2004/

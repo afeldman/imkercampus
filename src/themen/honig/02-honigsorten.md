@@ -7,6 +7,19 @@ zielgruppe:
   - neugierige
   - einsteiger
 status: entwurf-ki
+mehr:
+  - titel: "Was ist ein Sortenhonig?"
+    url: https://www.laves.niedersachsen.de/startseite/lebensmittel/lebensmittelgruppen/honig/was-ist-ein-sortenhonig-148797.html
+    anbieter: "LAVES Institut für Bienenkunde Celle"
+    text: "Wann ein Honig nach einer Pflanze benannt werden darf."
+  - titel: "Honigtauhonig"
+    url: https://www.laves.niedersachsen.de/startseite/lebensmittel/lebensmittelgruppen/honig/honigtauhonig--der-etwas-andere-sortenhonig-73824.html
+    anbieter: "LAVES Institut für Bienenkunde Celle"
+    text: "Wald- und Tannenhonig als besondere Sorte."
+  - titel: "Pollenanalyse"
+    url: https://www.laves.niedersachsen.de/startseite/tiere/bienenkunde/pollenanalyse-73618.html
+    anbieter: "LAVES Institut für Bienenkunde Celle"
+    text: "Wie Pollen im Honig seine Herkunft verraten."
 quellen:
   - titel: Bieneninstitut Kirchhain (LLH Hessen)
     url: https://llh.hessen.de/bildung/bieneninstitut-kirchhain/

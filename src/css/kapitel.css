@@ -110,3 +110,34 @@
   align-items: center;
   min-height: 44px;
 }
+
+.mehr {
+  margin-top: 32px;
+  font-family: var(--schrift-bedienung);
+  font-size: 16px;
+}
+
+.mehr ul,
+ul.mehr {
+  padding: 0;
+  list-style: none;
+}
+
+.mehr li {
+  margin-bottom: 16px;
+}
+
+.mehr a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.mehr__anbieter {
+  display: block;
+  color: var(--tinte-gedaempft);
+}
+
+.mehr li p {
+  margin: 4px 0 0;
+}

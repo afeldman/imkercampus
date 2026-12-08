@@ -6,6 +6,23 @@ reihenfolge: 1
 zielgruppe: [einsteiger]
 status: entwurf-ki
 heikel: true
+mehr:
+  - titel: "Imkerei in NRW"
+    url: https://www.mlv.nrw.de/themen/verbraucherschutz/tierschutz-und-tierhaltung/hobby-tierhaltung/imkerei/
+    anbieter: "Landwirtschaftsministerium NRW"
+    text: "Die Seite des Landes NRW zur Bienenhaltung als Hobby."
+  - titel: "Bienenkunde der Landwirtschaftskammer NRW"
+    url: https://www.landwirtschaftskammer.de/landwirtschaft/tierproduktion/bienenkunde/index.htm
+    anbieter: "Landwirtschaftskammer NRW, Bienenkunde"
+    text: "Das Bieneninstitut für NRW, mit Kursen und Formblättern."
+  - titel: "Imkern Schritt für Schritt"
+    url: https://www2.hu-berlin.de/bienenkunde2/index.php?id=118
+    anbieter: "Länderinstitut für Bienenkunde Hohen Neuendorf"
+    text: "Die Arbeiten im Bienenjahr der Reihe nach erklärt."
+  - titel: "Informationsmaterial Bienenkunde"
+    url: https://www.laves.niedersachsen.de/startseite/tiere/bienenkunde/informationsmaterial/
+    anbieter: "LAVES Institut für Bienenkunde Celle"
+    text: "Sammlung zu Honig, Krankheiten, Praxis und Formularen."
 quellen:
   - titel: LAVES Institut für Bienenkunde Celle
     url: https://www.laves.niedersachsen.de/

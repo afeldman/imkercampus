@@ -6,6 +6,19 @@ reihenfolge: 4
 zielgruppe: [einsteiger, imker]
 status: entwurf-ki
 heikel: true
+mehr:
+  - titel: "Honig-Qualitätsuntersuchung"
+    url: https://www2.hu-berlin.de/bienenkunde2/index.php?id=72
+    anbieter: "Länderinstitut für Bienenkunde Hohen Neuendorf"
+    text: "Sensorik, Wassergehalt und Pollenanalyse als Prüfkriterien."
+  - titel: "Wassergehalt im Honig"
+    url: https://www2.hu-berlin.de/bienenkunde2/index.php?id=96
+    anbieter: "Länderinstitut für Bienenkunde Hohen Neuendorf"
+    text: "Warum der Wassergehalt über Reife und Gärung entscheidet."
+  - titel: "QM Honig & Imkerei"
+    url: https://www.landwirtschaftskammer.de/landwirtschaft/tierproduktion/bienenkunde/qm-honig-imkerei.htm
+    anbieter: "Landwirtschaftskammer NRW, Bienenkunde"
+    text: "Qualitätsmanagement für Imkereien, die Honig verkaufen."
 quellen:
   - titel: Honig und andere Bienenprodukte (LAVES Institut für Bienenkunde Celle)
     url: https://www.laves.niedersachsen.de/startseite/tiere/bienenkunde/informationsmaterial/honig-und-andere-bienenprodukte-134750.html

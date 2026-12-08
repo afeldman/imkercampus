@@ -1,0 +1,155 @@
+# Linksammlung für /weiterlesen/. Beschreibungen in eigenen Worten.
+gruppen:
+  - slug: institute
+    titel: "Bieneninstitute und Behörden"
+    text: "Hier stehen Merkblätter, Kurse und aktuelle Warnungen. Für uns in NRW ist das Bieneninstitut der Landwirtschaftskammer in Münster zuständig."
+    links:
+      - titel: "Imkerei in NRW"
+        url: https://www.mlv.nrw.de/themen/verbraucherschutz/tierschutz-und-tierhaltung/hobby-tierhaltung/imkerei/
+        anbieter: "Landwirtschaftsministerium NRW"
+        text: "Die Seite des Landes NRW zur Bienenhaltung als Hobby."
+      - titel: "Bienenkunde der Landwirtschaftskammer NRW"
+        url: https://www.landwirtschaftskammer.de/landwirtschaft/tierproduktion/bienenkunde/index.htm
+        anbieter: "Landwirtschaftskammer NRW, Bienenkunde"
+        text: "Das Bieneninstitut für NRW, mit Kursen und Formblättern."
+      - titel: "Bieneninstitut Münster (Apis e.V.)"
+        url: https://www.apis-ev.de/
+        anbieter: "Apis e.V. / Bieneninstitut Münster"
+        text: "Förderverein des NRW-Bieneninstituts, mit Themenseiten und Infobrief."
+      - titel: "Institut für Bienenkunde Celle"
+        url: https://www.laves.niedersachsen.de/startseite/tiere/bienenkunde/bienenkunde-73177.html
+        anbieter: "LAVES Niedersachsen"
+        text: "Bieneninstitut mit viel Infomaterial zu Honig und Krankheiten."
+      - titel: "Bieneninstitut Kirchhain"
+        url: https://llh.hessen.de/bildung/bieneninstitut-kirchhain/
+        anbieter: "LLH Hessen"
+        text: "Imkerei-Wissen, Krankheiten und aktuelle Listen zu Tierarzneimitteln."
+      - titel: "Länderinstitut für Bienenkunde Hohen Neuendorf"
+        url: https://www2.hu-berlin.de/bienenkunde2/
+        anbieter: "an der Humboldt-Universität Berlin"
+        text: "Gut erklärte Seiten zu Honigqualität, Kennzeichnung und Krankheiten."
+      - titel: "Fachzentrum Bienen"
+        url: https://www.lwg.bayern.de/bienen/
+        anbieter: "LWG Bayern"
+        text: "Merkblätter zu Haltung, Zucht und Honig."
+      - titel: "Landesanstalt für Bienenkunde"
+        url: https://bienenkunde.uni-hohenheim.de/
+        anbieter: "Universität Hohenheim"
+        text: "Forschung und Praxisinformationen aus Baden-Württemberg."
+      - titel: "Fachzentrum Bienen und Imkerei Mayen"
+        url: https://www.bienenkunde.rlp.de/
+        anbieter: "DLR Rheinland-Pfalz"
+        text: "Bienenkunde für Rheinland-Pfalz."
+      - titel: "Webseiten der Bieneninstitute"
+        url: https://www.apis-ev.de/webseiten-der-bieneninstitute.html
+        anbieter: "Apis e.V."
+        text: "Liste aller Bieneninstitute in Deutschland."
+  - slug: honig
+    titel: "Honig, Hygiene und Recht"
+    text: "Vorlagen und Erklärungen für alle, die Honig ernten, abfüllen oder verkaufen."
+    links:
+      - titel: "Formblätter Gute Hygienepraxis"
+        url: https://www.landwirtschaftskammer.de/landwirtschaft/tierproduktion/bienenkunde/formblaetter.htm
+        anbieter: "Landwirtschaftskammer NRW, Bienenkunde"
+        text: "Vorlagen, mit denen du Hygiene bei Ernte, Schleudern und Abfüllen dokumentierst."
+      - titel: "QM Honig & Imkerei"
+        url: https://www.landwirtschaftskammer.de/landwirtschaft/tierproduktion/bienenkunde/qm-honig-imkerei.htm
+        anbieter: "Landwirtschaftskammer NRW, Bienenkunde"
+        text: "Qualitätsmanagement für Imkereien, die Honig verkaufen."
+      - titel: "Honig-Qualitätsuntersuchung"
+        url: https://www2.hu-berlin.de/bienenkunde2/index.php?id=72
+        anbieter: "Länderinstitut für Bienenkunde Hohen Neuendorf"
+        text: "Sensorik, Wassergehalt und Pollenanalyse als Prüfkriterien."
+      - titel: "Kennzeichnung von Honig"
+        url: https://www2.hu-berlin.de/bienenkunde2/index.php?id=98
+        anbieter: "Länderinstitut für Bienenkunde Hohen Neuendorf"
+        text: "Welche Angaben auf das Honigglas gehören."
+      - titel: "Honig als Lebensmittel"
+        url: https://www.laves.niedersachsen.de/startseite/lebensmittel/lebensmittelgruppen/honig/
+        anbieter: "LAVES Institut für Bienenkunde Celle"
+        text: "Echtheit, Verfälschung und Rückstandskontrolle bei Honig."
+      - titel: "Broschüre: Hygiene-Fibel"
+        url: https://www.apis-ev.de/broschueren/hygiene-fibel.html
+        anbieter: "Apis e.V. / Bieneninstitut Münster"
+        text: "Lebensmittelhygiene in der Imkerei, gedruckt und kostenpflichtig."
+      - titel: "Broschüre: Honig-Fibel"
+        url: https://www.apis-ev.de/broschueren/honig-fibel.html
+        anbieter: "Apis e.V. / Bieneninstitut Münster"
+        text: "Fachwissen zum Honig, gedruckt und kostenpflichtig."
+  - slug: gesundheit
+    titel: "Bienengesundheit"
+    text: "Wer hilft bei Krankheiten, und welche Mittel sind zugelassen."
+    links:
+      - titel: "Bienengesundheitsdienst NRW"
+        url: https://www.apis-ev.de/bienengesundheitsdienst-nrw.html
+        anbieter: "Apis e.V. / Bieneninstitut Münster"
+        text: "Ansprechpartner in NRW und der Weg zum Veterinäramt."
+      - titel: "Bienenkrankheiten"
+        url: https://llh.hessen.de/bildung/bieneninstitut-kirchhain/imkerei-wissen/krankheiten/
+        anbieter: "Bieneninstitut Kirchhain (LLH Hessen)"
+        text: "Übersicht über Varroose, Brutkrankheiten, Schädlinge und Vergiftungen."
+      - titel: "Zugelassene Varroa-Tierarzneimittel (PDF)"
+        url: https://llh.hessen.de/wp-content/uploads/2026/01/Liste-Varroamedikamente-20251022_GBS.pdf
+        anbieter: "Bieneninstitut Kirchhain (LLH Hessen)"
+        text: "Amtliche Liste der in Deutschland zugelassenen Mittel."
+      - titel: "Vorlage Bestandsbuch (PDF)"
+        url: https://llh.hessen.de/wp-content/uploads/2026/01/Bestandsbuch-Vorlage-20260115_GBS.pdf
+        anbieter: "Bieneninstitut Kirchhain (LLH Hessen)"
+        text: "Ausdruckbare Vorlage für das Bestandsbuch."
+  - slug: zucht
+    titel: "Zucht und Bienenrassen"
+    text: "Gute Königinnen sind die Grundlage für sanfte, gesunde Völker. Dazu gehört auch die Frage, welche Biene zu deiner Gegend passt."
+    links:
+      - titel: "Rassen der Westlichen Honigbiene"
+        url: https://de.wikipedia.org/wiki/Rassen_der_Westlichen_Honigbiene
+        anbieter: "Wikipedia"
+        text: "Überblick über die Unterarten, etwa Carnica, Dunkle Biene und Buckfast."
+      - titel: "Dunkle Europäische Biene"
+        url: https://de.wikipedia.org/wiki/Dunkle_Europ%C3%A4ische_Biene
+        anbieter: "Wikipedia"
+        text: "Die ursprüngliche Honigbiene Nord- und Mitteleuropas, heute selten."
+      - titel: "Bundesverband Dunkle Biene Deutschland"
+        url: https://www.bv-dunkle-biene.de/
+        anbieter: "Bundesverband Dunkle Biene Deutschland e.V."
+        text: "Verband, der die Dunkle Biene erhalten und wieder verbreiten will."
+      - titel: "Dunkle Biene in Mecklenburg-Vorpommern"
+        url: https://dunkle-biene-mv.de/
+        anbieter: "Züchter aus Mecklenburg-Vorpommern"
+        text: "Erhaltungszucht der Dunklen Biene, mit Erklärungen zu Rassemerkmalen und Belegstellen."
+      - titel: "Praktische Zuchtarbeit"
+        url: https://www.lwg.bayern.de/bienen/haltung/084469/index.php
+        anbieter: "LWG Bayern, Fachzentrum Bienen"
+        text: "Woher gute Königinnen kommen und wie du selbst nachziehst."
+  - slug: broschueren
+    titel: "Broschüren und Vereine"
+    text: "Gedruckte Hefte und Vereine mit eigenem Ansatz."
+    links:
+      - titel: "Broschüren von Apis e.V."
+        url: https://www.apis-ev.de/broschueren.html
+        anbieter: "Apis e.V. / Bieneninstitut Münster"
+        text: "Hefte zu Honig, Hygiene, Recht und Bienengesundheit, meist gegen eine kleine Gebühr."
+      - titel: "Mellifera e.V."
+        url: https://www.mellifera.de/
+        anbieter: "Verein für wesensgemäße Bienenhaltung"
+        text: "Ein anderer Ansatz der Bienenhaltung, mit Kursen und Bildungsangeboten. Der Verein betreibt auch einen Shop."
+      - titel: "Arbeiten am Bienenstand"
+        url: https://www.immelieb.de/am-bienenstand/
+        anbieter: "immelieb.de, privater Ratgeber"
+        text: "Arbeiten Monat für Monat. Einige Beiträge sind älter, prüfe Angaben zu Behandlungen bei einem Institut."
+  - slug: lexikon
+    titel: "Nachschlagen"
+    text: "Für einen schnellen Überblick."
+    links:
+      - titel: "Honig"
+        url: https://de.wikipedia.org/wiki/Honig
+        anbieter: "Wikipedia"
+        text: "Entstehung, Zusammensetzung, Sorten und Kristallisation."
+      - titel: "Westliche Honigbiene"
+        url: https://de.wikipedia.org/wiki/Westliche_Honigbiene
+        anbieter: "Wikipedia"
+        text: "Die Art, die bei uns gehalten wird, mit ihren Unterarten."
+      - titel: "Varroamilbe"
+        url: https://de.wikipedia.org/wiki/Varroamilbe
+        anbieter: "Wikipedia"
+        text: "Herkunft, Vermehrung in der Brut und Schäden der Milbe."
+buecher: []

@@ -1,0 +1,31 @@
+---
+title: Weiterlesen
+layout: layouts/basis.vto
+---
+<h1>Weiterlesen</h1>
+<p>Seiten von Bieneninstituten, Behörden und Vereinen, die wir für verlässlich halten. Hier findest du Merkblätter, Broschüren und aktuelle Hinweise.</p>
+{{ for gruppe of weiterlesen.gruppen }}
+<section class="weiterlesen-gruppe" aria-labelledby="gruppe-{{ gruppe.slug |> escape }}">
+  <h2 id="gruppe-{{ gruppe.slug |> escape }}">{{ gruppe.titel |> escape }}</h2>
+  {{ if gruppe.text }}<p>{{ gruppe.text |> escape }}</p>{{ /if }}
+  <ul class="mehr">
+    {{ for m of gruppe.links }}
+    <li>
+      <a href="{{ m.url |> escape }}">{{ m.titel |> escape }}</a>
+      {{ if m.anbieter }}<span class="mehr__anbieter">{{ m.anbieter |> escape }}</span>{{ /if }}
+      {{ if m.text }}<p>{{ m.text |> escape }}</p>{{ /if }}
+    </li>
+    {{ /for }}
+  </ul>
+</section>
+{{ /for }}
+{{ if weiterlesen.buecher && weiterlesen.buecher.length }}
+<section class="weiterlesen-gruppe" aria-labelledby="gruppe-buecher">
+  <h2 id="gruppe-buecher">Bücher</h2>
+  <ul class="mehr">
+    {{ for b of weiterlesen.buecher }}
+    <li><cite>{{ b.titel |> escape }}</cite> <span class="mehr__anbieter">{{ b.angaben |> escape }}</span>{{ if b.text }}<p>{{ b.text |> escape }}</p>{{ /if }}</li>
+    {{ /for }}
+  </ul>
+</section>
+{{ /if }}

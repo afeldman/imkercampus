@@ -30,6 +30,7 @@ layout: layouts/basis.vto
 {{ include "teile/selbsttest.vto" }}
 <script type="module" src="/js/selbsttest/ui.js"></script>
 {{ /if }}
+{{ if mehr }}{{ include "teile/mehr.vto" }}{{ /if }}
 {{ if quellen }}{{ include "teile/quellen.vto" }}{{ /if }}
 {{ if nav.vorher || nav.nachher }}
 <nav class="vor-zurueck" aria-label="Kapitel-Navigation">

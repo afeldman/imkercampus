@@ -7,6 +7,15 @@ zielgruppe:
   - neugierige
   - schule
 status: entwurf-ki
+mehr:
+  - titel: "Wildbienen"
+    url: https://de.wikipedia.org/wiki/Wildbienen
+    anbieter: "Wikipedia"
+    text: "Artenvielfalt, Lebensweise und Nistplätze der Wildbienen."
+  - titel: "Broschüre: Wildbienen – Biologie, Bedrohung, Schutz"
+    url: https://www.apis-ev.de/broschueren/wildbienen-biologie-bedrohung-schutz.html
+    anbieter: "Apis e.V. / Bieneninstitut Münster"
+    text: "Gedruckte Broschüre, kostenpflichtig."
 quellen:
   - titel: LAVES Institut für Bienenkunde Celle
     url: https://www.laves.niedersachsen.de/startseite/tiere/bienenkunde/bienenkunde-73177.html

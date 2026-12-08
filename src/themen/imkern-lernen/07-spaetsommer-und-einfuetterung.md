@@ -8,6 +8,11 @@ zielgruppe:
   - imker
 status: entwurf-ki
 heikel: true
+mehr:
+  - titel: "Varroabehandlung"
+    url: https://www.apis-ev.de/varroabehandlung.html
+    anbieter: "Apis e.V. / Bieneninstitut Münster"
+    text: "Hinweise zur Behandlung, mit der aktuellen Liste zugelassener Mittel."
 quellen:
   - titel: Bienenbiologie, Bienenweide und Bienenernährung – LAVES Institut für Bienenkunde Celle
     url: https://www.laves.niedersachsen.de/startseite/tiere/bienenkunde/informationsmaterial/bienenbiologie-bienenweide-und-bienenernaehrung-166495.html

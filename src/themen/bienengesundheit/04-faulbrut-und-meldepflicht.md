@@ -7,6 +7,19 @@ zielgruppe:
   - imker
 status: entwurf-ki
 heikel: true
+mehr:
+  - titel: "Bienengesundheitsdienst NRW"
+    url: https://www.apis-ev.de/bienengesundheitsdienst-nrw.html
+    anbieter: "Apis e.V. / Bieneninstitut Münster"
+    text: "Ansprechpartner in NRW und der Weg zum Veterinäramt."
+  - titel: "Amerikanische Faulbrut"
+    url: https://www2.hu-berlin.de/bienenkunde2/index.php?id=84
+    anbieter: "Länderinstitut für Bienenkunde Hohen Neuendorf"
+    text: "Erkennen der Brutkrankheit und was dann zu tun ist."
+  - titel: "Bienenseuchen-Verordnung"
+    url: https://www.apis-ev.de/bienenseuchenverordnung.html
+    anbieter: "Apis e.V. / Bieneninstitut Münster"
+    text: "Was die Verordnung für Imker bedeutet, etwa die Anzeigepflicht."
 quellen:
   - titel: Amerikanische Faulbrut – Bieneninstitut Kirchhain, Landesbetrieb Landwirtschaft Hessen (LLH)
     url: https://llh.hessen.de/bildung/bieneninstitut-kirchhain/imkerei-wissen/krankheiten/

@@ -7,6 +7,11 @@ zielgruppe:
   - neugierige
   - schule
 status: entwurf-ki
+mehr:
+  - titel: "Imkern Schritt für Schritt"
+    url: https://www2.hu-berlin.de/bienenkunde2/index.php?id=118
+    anbieter: "Länderinstitut für Bienenkunde Hohen Neuendorf"
+    text: "Die Arbeiten im Bienenjahr der Reihe nach erklärt."
 quellen:
   - titel: Bienenkunde – LAVES Institut für Bienenkunde Celle
     url: https://www.laves.niedersachsen.de/startseite/tiere/bienenkunde/bienenkunde-73177.html

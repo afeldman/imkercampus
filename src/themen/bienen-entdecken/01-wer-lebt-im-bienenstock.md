@@ -7,6 +7,15 @@ zielgruppe:
   - neugierige
   - schule
 status: entwurf-ki
+mehr:
+  - titel: "Biologie der Biene"
+    url: https://www2.hu-berlin.de/bienenkunde2/index.php?id=68
+    anbieter: "Länderinstitut für Bienenkunde Hohen Neuendorf"
+    text: "Körperbau, Entwicklung und Lebensweise der Honigbiene."
+  - titel: "Westliche Honigbiene"
+    url: https://de.wikipedia.org/wiki/Westliche_Honigbiene
+    anbieter: "Wikipedia"
+    text: "Die Art, die bei uns gehalten wird, mit ihren Unterarten."
 quellen:
   - titel: Bienenbiologie – Landesbetrieb Landwirtschaft Hessen (Bieneninstitut Kirchhain)
     url: https://llh.hessen.de/bildung/bieneninstitut-kirchhain/imkerei-wissen/biologie/

@@ -7,6 +7,15 @@ zielgruppe:
   - einsteiger
   - imker
 status: entwurf-ki
+mehr:
+  - titel: "Bienengesundheit"
+    url: https://www.apis-ev.de/bienengesundheit.html
+    anbieter: "Apis e.V. / Bieneninstitut Münster"
+    text: "Übersicht des Bieneninstituts Münster zu Krankheiten und Vorsorge."
+  - titel: "Bienenkrankheiten"
+    url: https://llh.hessen.de/bildung/bieneninstitut-kirchhain/imkerei-wissen/krankheiten/
+    anbieter: "Bieneninstitut Kirchhain (LLH Hessen)"
+    text: "Übersicht über Varroose, Brutkrankheiten, Schädlinge und Vergiftungen."
 quellen:
   - titel: LAVES – Institut für Bienenkunde Celle
     url: https://www.laves.niedersachsen.de/startseite/tiere/bienenkunde/bienenkunde-73177.html

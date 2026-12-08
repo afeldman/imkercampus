@@ -5,6 +5,11 @@ kurs: bienen-entdecken
 reihenfolge: 3
 zielgruppe: [neugierige, schule]
 status: entwurf-ki
+mehr:
+  - titel: "Schwänzeltanz"
+    url: https://de.wikipedia.org/wiki/Schw%C3%A4nzeltanz
+    anbieter: "Wikipedia"
+    text: "Wie Sammlerinnen Richtung und Entfernung einer Futterquelle weitergeben."
 quellen:
   - titel: Bienenkunde – Fachportal des DLR Rheinland-Pfalz
     url: https://www.bienenkunde.rlp.de/

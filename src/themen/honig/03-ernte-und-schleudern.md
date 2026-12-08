@@ -8,6 +8,19 @@ zielgruppe:
   - imker
 status: entwurf-ki
 heikel: true
+mehr:
+  - titel: "Formblätter Gute Hygienepraxis"
+    url: https://www.landwirtschaftskammer.de/landwirtschaft/tierproduktion/bienenkunde/formblaetter.htm
+    anbieter: "Landwirtschaftskammer NRW, Bienenkunde"
+    text: "Vorlagen, mit denen du Hygiene bei Ernte, Schleudern und Abfüllen dokumentierst."
+  - titel: "Checkliste Honigverarbeitung (PDF)"
+    url: https://www.landwirtschaftskammer.de/landwirtschaft/tierproduktion/bienenkunde/pdf/checkliste-honigverarbeitung.pdf
+    anbieter: "Landwirtschaftskammer NRW, Bienenkunde"
+    text: "Hygieneschritte zum Abhaken."
+  - titel: "Broschüre: Hygiene-Fibel"
+    url: https://www.apis-ev.de/broschueren/hygiene-fibel.html
+    anbieter: "Apis e.V. / Bieneninstitut Münster"
+    text: "Lebensmittelhygiene in der Imkerei, gedruckt und kostenpflichtig."
 quellen:
   - titel: Wassergehaltsbestimmung und Honigernte – Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Fachzentrum Bienen
     url: https://www.lwg.bayern.de/mam/cms06/bienen/dateien/honigernte.pdf

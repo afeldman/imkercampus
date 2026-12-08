@@ -7,6 +7,15 @@ zielgruppe:
   - neugierige
   - schule
 status: entwurf-ki
+mehr:
+  - titel: "Biologie der Biene"
+    url: https://www2.hu-berlin.de/bienenkunde2/index.php?id=68
+    anbieter: "Länderinstitut für Bienenkunde Hohen Neuendorf"
+    text: "Körperbau, Entwicklung und Lebensweise der Honigbiene."
+  - titel: "Honigbienen"
+    url: https://de.wikipedia.org/wiki/Honigbienen
+    anbieter: "Wikipedia"
+    text: "Überblick über die Gattung Apis und ihre Merkmale."
 quellen:
   - titel: Bieneninstitut Kirchhain (LLH Hessen)
     url: https://llh.hessen.de/bildung/bieneninstitut-kirchhain/

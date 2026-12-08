@@ -8,6 +8,19 @@ zielgruppe:
   - imker
 status: entwurf-ki
 heikel: true
+mehr:
+  - titel: "Varroose"
+    url: https://www2.hu-berlin.de/bienenkunde2/index.php?id=113
+    anbieter: "Länderinstitut für Bienenkunde Hohen Neuendorf"
+    text: "Die Varroamilbe und ihre Folgen für das Volk."
+  - titel: "Varroabehandlung"
+    url: https://www.apis-ev.de/varroabehandlung.html
+    anbieter: "Apis e.V. / Bieneninstitut Münster"
+    text: "Hinweise zur Behandlung, mit der aktuellen Liste zugelassener Mittel."
+  - titel: "Varroamilbe"
+    url: https://de.wikipedia.org/wiki/Varroamilbe
+    anbieter: "Wikipedia"
+    text: "Herkunft, Vermehrung in der Brut und Schäden der Milbe."
 quellen:
   - titel: Varroose – LWG Bayern, Fachzentrum Bienen
     url: https://www.lwg.bayern.de/bienen/krankheiten/082090/index.php

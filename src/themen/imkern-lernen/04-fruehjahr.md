@@ -7,6 +7,11 @@ zielgruppe:
   - einsteiger
   - imker
 status: entwurf-ki
+mehr:
+  - titel: "Bearbeitung der Bienenvölker"
+    url: https://www2.hu-berlin.de/bienenkunde2/index.php?id=216
+    anbieter: "Länderinstitut für Bienenkunde Hohen Neuendorf"
+    text: "Praxis zu Durchsicht und Eingriffen am Volk."
 quellen:
   - titel: LLH Bieneninstitut Kirchhain – Landesbetrieb Landwirtschaft Hessen
     url: https://llh.hessen.de/bildung/bieneninstitut-kirchhain/

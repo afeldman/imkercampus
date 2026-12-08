@@ -7,6 +7,11 @@ zielgruppe:
   - neugierige
 status: entwurf-ki
 draft: true
+mehr:
+  - titel: Merkblatt "Honig"
+    url: https://www.apis-ev.de/
+    anbieter: Apis & Co.
+    text: Erklärt <em>roh</em> die Ernte.
 quellen:
   - titel: Bienenkunde "Rheinland-Pfalz"
     url: https://www.bienenkunde.rlp.de/

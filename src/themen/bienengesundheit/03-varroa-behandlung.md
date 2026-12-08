@@ -6,6 +6,15 @@ reihenfolge: 3
 zielgruppe: [imker]
 status: entwurf-ki
 heikel: true
+mehr:
+  - titel: "Zugelassene Varroa-Tierarzneimittel (PDF)"
+    url: https://llh.hessen.de/wp-content/uploads/2026/01/Liste-Varroamedikamente-20251022_GBS.pdf
+    anbieter: "Bieneninstitut Kirchhain (LLH Hessen)"
+    text: "Amtliche Liste der in Deutschland zugelassenen Mittel."
+  - titel: "Varroabehandlung"
+    url: https://www.apis-ev.de/varroabehandlung.html
+    anbieter: "Apis e.V. / Bieneninstitut Münster"
+    text: "Hinweise zur Behandlung, mit der aktuellen Liste zugelassener Mittel."
 quellen:
   - titel: Varroose der Honigbienen – Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Fachzentrum Bienen
     url: https://www.lwg.bayern.de/cms06/bienen/krankheiten/082090/index.php

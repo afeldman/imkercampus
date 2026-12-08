@@ -6,6 +6,15 @@ reihenfolge: 6
 zielgruppe: [imker]
 status: entwurf-ki
 heikel: true
+mehr:
+  - titel: "Vorlage Bestandsbuch (PDF)"
+    url: https://llh.hessen.de/wp-content/uploads/2026/01/Bestandsbuch-Vorlage-20260115_GBS.pdf
+    anbieter: "Bieneninstitut Kirchhain (LLH Hessen)"
+    text: "Ausdruckbare Vorlage für das Bestandsbuch."
+  - titel: "Formulare"
+    url: https://www.laves.niedersachsen.de/startseite/tiere/bienenkunde/informationsmaterial/formulare-166512.html
+    anbieter: "LAVES Institut für Bienenkunde Celle"
+    text: "Formulare des Celler Instituts für die Praxis."
 quellen:
   - titel: Tierarzneimittelgesetz (TAMG) auf gesetze-im-internet.de
     url: https://www.gesetze-im-internet.de/tamg/

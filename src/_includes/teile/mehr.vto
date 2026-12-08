@@ -1,0 +1,12 @@
+<section class="mehr" aria-labelledby="mehr-titel">
+  <h2 id="mehr-titel">Mehr dazu</h2>
+  <ul>
+    {{ for m of mehr }}
+    <li>
+      <a href="{{ m.url |> escape }}">{{ m.titel |> escape }}</a>
+      {{ if m.anbieter }}<span class="mehr__anbieter">{{ m.anbieter |> escape }}</span>{{ /if }}
+      {{ if m.text }}<p>{{ m.text |> escape }}</p>{{ /if }}
+    </li>
+    {{ /for }}
+  </ul>
+</section>

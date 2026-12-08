@@ -5,6 +5,19 @@ kurs: bienen-entdecken
 reihenfolge: 4
 zielgruppe: [neugierige, schule]
 status: entwurf-ki
+mehr:
+  - titel: "Bienenweide und Bestäubung"
+    url: https://www2.hu-berlin.de/bienenkunde2/index.php?id=73
+    anbieter: "Länderinstitut für Bienenkunde Hohen Neuendorf"
+    text: "Welche Pflanzen Bienen nutzen und was sie dabei bestäuben."
+  - titel: "Bienenschutz im Pflanzenschutz"
+    url: https://www.apis-ev.de/bienenschutz-im-pflanzenschutz.html
+    anbieter: "Apis e.V. / Bieneninstitut Münster"
+    text: "Wie Pflanzenschutzmittel Bienen gefährden und wie man sie schützt."
+  - titel: "Bestäubung"
+    url: https://de.wikipedia.org/wiki/Best%C3%A4ubung
+    anbieter: "Wikipedia"
+    text: "Wind- und Tierbestäubung und wie Blüten Insekten anlocken."
 quellen:
   - titel: Schutz der Blütenbestäuber im internationalen Kontext (Bundesamt für Naturschutz)
     url: https://www.bfn.de/schutz-der-bluetenbestaeuber-im-internationalen-kontext

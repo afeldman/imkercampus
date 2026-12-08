@@ -6,6 +6,23 @@ reihenfolge: 5
 zielgruppe: [imker]
 status: entwurf-ki
 heikel: true
+mehr:
+  - titel: "Bienenkrankheiten"
+    url: https://llh.hessen.de/bildung/bieneninstitut-kirchhain/imkerei-wissen/krankheiten/
+    anbieter: "Bieneninstitut Kirchhain (LLH Hessen)"
+    text: "Übersicht über Varroose, Brutkrankheiten, Schädlinge und Vergiftungen."
+  - titel: "Der Kleine Beutenkäfer"
+    url: https://www.apis-ev.de/der-kleine-beutenkaefer.html
+    anbieter: "Apis e.V. / Bieneninstitut Münster"
+    text: "Ein eingeschleppter Schädling, auf den Imker achten sollen."
+  - titel: "Asiatische Hornisse (Vespa velutina)"
+    url: https://www.apis-ev.de/vespa-velutina.html
+    anbieter: "Apis e.V. / Bieneninstitut Münster"
+    text: "Erkennen der Hornisse und was Imker tun können."
+  - titel: "Krankheiten, Vergiftungen und Pflanzenschutz"
+    url: https://www.laves.niedersachsen.de/startseite/tiere/bienenkunde/informationsmaterial/krankheiten-bienenvergiftungen-und-pflanzenschutzmittel-166494.html
+    anbieter: "LAVES Institut für Bienenkunde Celle"
+    text: "Infomaterial des Celler Instituts."
 quellen:
   - titel: Bienenkrankheiten (Bayerisches Landesamt für Gesundheit und Lebensmittelsicherheit, LGL)
     url: https://www.lgl.bayern.de/tiergesundheit/tierkrankheiten/tierkrankheiten_a_z/bienenkrankheiten.htm

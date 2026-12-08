@@ -8,6 +8,15 @@ zielgruppe:
   - einsteiger
   - imker
 status: entwurf-ki
+mehr:
+  - titel: "Wärme- und Lagerschäden"
+    url: https://www2.hu-berlin.de/bienenkunde2/index.php?id=99
+    anbieter: "Länderinstitut für Bienenkunde Hohen Neuendorf"
+    text: "Wie Hitze und falsche Lagerung Honig verändern."
+  - titel: "Kontrolle Honiglager (PDF)"
+    url: https://www.landwirtschaftskammer.de/landwirtschaft/tierproduktion/bienenkunde/pdf/kontrolle-honiglager.pdf
+    anbieter: "Landwirtschaftskammer NRW, Bienenkunde"
+    text: "Kontrollblatt für das Honiglager."
 quellen:
   - titel: Deutscher Imkerbund e. V. – Honig
     url: https://deutscherimkerbund.de/honig/

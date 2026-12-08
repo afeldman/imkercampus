@@ -7,6 +7,11 @@ zielgruppe:
   - neugierige
   - einsteiger
 status: entwurf-ki
+mehr:
+  - titel: "Bienenweide und Bestäubung"
+    url: https://www2.hu-berlin.de/bienenkunde2/index.php?id=73
+    anbieter: "Länderinstitut für Bienenkunde Hohen Neuendorf"
+    text: "Welche Pflanzen Bienen nutzen und was sie dabei bestäuben."
 quellen:
   - titel: Bundesamt für Naturschutz (BfN)
     url: https://www.bfn.de/

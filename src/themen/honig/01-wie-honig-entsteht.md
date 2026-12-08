@@ -7,6 +7,11 @@ zielgruppe:
   - neugierige
   - einsteiger
 status: entwurf-ki
+mehr:
+  - titel: "Honig"
+    url: https://de.wikipedia.org/wiki/Honig
+    anbieter: "Wikipedia"
+    text: "Entstehung, Zusammensetzung, Sorten und Kristallisation."
 quellen:
   - titel: Deutscher Imkerbund e. V. – Honig
     url: https://deutscherimkerbund.de/honig/
