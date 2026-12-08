@@ -10,6 +10,7 @@
     "serve": "deno task lume -s --port=3000",
     "test": "deno test -A tests/",
     "bilder:offen": "deno run -A scripts/bild_prompts_liste.ts",
+    "bilder:erzeugen": "deno run -A scripts/comfy_bilder.ts",
     "check": "deno fmt --check && deno lint && deno task build && deno task build:test && deno task test"
   },
   "fmt": {
