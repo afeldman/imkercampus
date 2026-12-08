@@ -10,7 +10,7 @@ Viele Bienen sitzen dicht beieinander zwischen den Waben in einem dunklen Stock.
 
 ## Kapitel
 
-`/kurse/imkern-lernen/02-winter/`
+`/themen/imkern-lernen/02-winter/`
 
 ## Prompt
 

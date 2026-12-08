@@ -132,7 +132,7 @@ Die Bienenseuchen-Verordnung regelt, wann ein Verdacht gemeldet werden muss. Bei
 Unsicherheit fragst du das zuständige Veterinäramt. Das
 [Institut für Bienenkunde Celle](https://www.laves.niedersachsen.de/startseite/tiere/bienenkunde/bienenkunde-73177.html)
 bietet außerdem Krankheitsdiagnostik an. Mehr dazu findest du im Kapitel
-[Gesunde Völker erkennen](/kurse/bienengesundheit/01-gesunde-voelker-erkennen/).
+[Gesunde Völker erkennen](/themen/bienengesundheit/01-gesunde-voelker-erkennen/).
 
 ## Hygiene nach der Durchsicht
 
@@ -153,4 +153,4 @@ Eintrag genügt. Wichtig ist, dass du ihn regelmäßig machst.
 
 Die nächste Etappe im Jahr ist das Frühjahr, wenn die Völker wachsen und die
 Arbeit an Fahrt gewinnt. Dazu mehr im Kapitel
-[Frühjahr](/kurse/imkern-lernen/04-fruehjahr/).
+[Frühjahr](/themen/imkern-lernen/04-fruehjahr/).

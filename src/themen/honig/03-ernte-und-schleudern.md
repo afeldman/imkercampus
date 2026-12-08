@@ -67,7 +67,7 @@ Die Ernte ist der Moment, auf den viele Imkerinnen und Imker das ganze Jahr
 hinarbeiten. Doch wann ist der Honig wirklich so weit? Und wie kommt er aus der
 Wabe ins Glas? Dieses Kapitel erklärt die Schritte in ihrer Reihenfolge. Wie aus
 Nektar Honig wird, steht im Kapitel
-[Wie Honig entsteht](/kurse/honig/01-wie-honig-entsteht/).
+[Wie Honig entsteht](/themen/honig/01-wie-honig-entsteht/).
 
 ## Wann ist der Honig reif?
 
@@ -84,7 +84,7 @@ feucht. Bleibt er zäh und klebt, ist er eher reif.
 Genauer wird es mit einem Refraktometer. Dieses Messgerät zeigt den Wassergehalt
 an. Die Fachstellen empfehlen, bei unklaren Ergebnissen zu messen. Welche Werte
 gelten, steht in der amtlichen Quelle und im Kapitel
-[Honigqualität](/kurse/honig/04-honigqualitaet/).
+[Honigqualität](/themen/honig/04-honigqualitaet/).
 
 ## Bienen von den Waben holen
 
@@ -133,6 +133,6 @@ amtlichen Quelle, die unten verlinkt ist.
 Zum Abfüllen nimmt man Honigeimer oder einen Auslaufhahn. Gläser müssen sauber
 und trocken sein. Der Honig sollte nicht zu warm abgefüllt werden, damit Aromen
 erhalten bleiben. Wie der Honig danach gelagert wird, erklärt das Kapitel
-[Lagerung und Kristallisation](/kurse/honig/06-lagerung-und-kristallisation/).
+[Lagerung und Kristallisation](/themen/honig/06-lagerung-und-kristallisation/).
 Vor dem Verkauf braucht jedes Glas ein Etikett. Was darauf stehen muss, steht im
-Kapitel [Kennzeichnung und Recht](/kurse/honig/05-kennzeichnung-und-recht/).
+Kapitel [Kennzeichnung und Recht](/themen/honig/05-kennzeichnung-und-recht/).

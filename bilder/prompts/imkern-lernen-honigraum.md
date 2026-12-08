@@ -10,7 +10,7 @@ Ein Honigraum als Aufsatz auf dem Brutraum, mit halb gefüllten Waben.
 
 ## Kapitel
 
-`/kurse/imkern-lernen/06-tracht-und-ernte/`
+`/themen/imkern-lernen/06-tracht-und-ernte/`
 
 ## Prompt
 

@@ -10,7 +10,7 @@ Eine Honigschleuder mit eingehängten Waben, im Hintergrund ein Arbeitstisch.
 
 ## Kapitel
 
-`/kurse/honig/03-ernte-und-schleudern/`
+`/themen/honig/03-ernte-und-schleudern/`
 
 ## Prompt
 

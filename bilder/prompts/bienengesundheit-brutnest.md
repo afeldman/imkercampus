@@ -10,7 +10,7 @@ Eine Wabe mit einem geschlossenen Brutnest, die Zellen sind dicht belegt.
 
 ## Kapitel
 
-`/kurse/bienengesundheit/01-gesunde-voelker-erkennen/`
+`/themen/bienengesundheit/01-gesunde-voelker-erkennen/`
 
 ## Prompt
 

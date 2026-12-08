@@ -10,7 +10,7 @@ Eine Wildbiene sitzt allein auf einer Blüte im Garten.
 
 ## Kapitel
 
-`/kurse/bienen-entdecken/05-honigbiene-und-wildbienen/`
+`/themen/bienen-entdecken/05-honigbiene-und-wildbienen/`
 
 ## Prompt
 

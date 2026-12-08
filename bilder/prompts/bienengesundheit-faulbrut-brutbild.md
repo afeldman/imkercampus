@@ -10,7 +10,7 @@ Eine Brutwabe mit lückenhaft verdeckelten Zellen, einige Zelldeckel sind einges
 
 ## Kapitel
 
-`/kurse/bienengesundheit/04-faulbrut-und-meldepflicht/`
+`/themen/bienengesundheit/04-faulbrut-und-meldepflicht/`
 
 ## Prompt
 

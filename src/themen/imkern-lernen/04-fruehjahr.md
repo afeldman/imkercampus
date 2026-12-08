@@ -120,7 +120,7 @@ Volk.
 Das ist eine biotechnische Maßnahme. Du nutzt also das Verhalten der Milbe,
 statt nur auf Mittel zu setzen. Wie du Drohnenrahmen in ein Gesamtkonzept
 einbettest und wo ihre Grenzen liegen, erklärt das Kapitel
-[Varroa-Behandlung](/kurse/bienengesundheit/03-varroa-behandlung/).
+[Varroa-Behandlung](/themen/bienengesundheit/03-varroa-behandlung/).
 
 ## Waben erneuern
 
@@ -144,4 +144,4 @@ Auch die Landesinstitute beraten, etwa das
 
 Im Frühjahr kann ein gut entwickeltes Volk schwärmen. Wie du das verhinderst
 oder erkennst, steht im nächsten Kapitel zur
-[Schwarmzeit](/kurse/imkern-lernen/05-schwarmzeit/).
+[Schwarmzeit](/themen/imkern-lernen/05-schwarmzeit/).

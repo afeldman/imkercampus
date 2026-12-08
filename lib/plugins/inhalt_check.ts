@@ -3,9 +3,9 @@ import type { Page } from "lume/core/file.ts";
 import { pruefeKapitel } from "../inhalt/pruefe_kapitel.ts";
 
 /** Seiten unter diesem Pfad müssen ein Kurs-Frontmatter haben. */
-const KURS_ORDNER = "/kurse/";
+const KURS_ORDNER = "/themen/";
 
-/** Ob eine Seite geprüft wird: Kurs-Frontmatter oder Pfad unter `/kurse/`. */
+/** Ob eine Seite geprüft wird: Kurs-Frontmatter oder Pfad unter `/themen/`. */
 export function sollGeprueftWerden(
   srcPfad: string,
   data: Record<string, unknown>,
@@ -15,7 +15,7 @@ export function sollGeprueftWerden(
 
 /**
  * Lume-Plugin: prüft das Frontmatter aller Markdown-Seiten mit `kurs`
- * oder unter `src/kurse/`.
+ * oder unter `src/themen/`.
  * Warnungen gehen an `console.warn`, Fehler werden gesammelt und am Ende
  * als ein Build-Fehler geworfen.
  */

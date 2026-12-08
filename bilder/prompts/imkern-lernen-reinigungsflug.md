@@ -10,7 +10,7 @@ Honigbienen fliegen vor einem Bienenstock bei frühlingshaftem Wetter ein und au
 
 ## Kapitel
 
-`/kurse/imkern-lernen/03-auswinterung/`
+`/themen/imkern-lernen/03-auswinterung/`
 
 ## Prompt
 

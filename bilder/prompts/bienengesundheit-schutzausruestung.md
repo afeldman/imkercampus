@@ -10,7 +10,7 @@ Ein Imker mit Schutzhandschuhen und Schutzanzug an einem geöffneten Bienenstock
 
 ## Kapitel
 
-`/kurse/bienengesundheit/03-varroa-behandlung/`
+`/themen/bienengesundheit/03-varroa-behandlung/`
 
 ## Prompt
 

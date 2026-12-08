@@ -16,7 +16,7 @@ interface Kopf {
 
 /** Alle Bilder aus Kapiteln unter `wurzel` (ohne `draft: true`). */
 export async function sammleBilder(
-  wurzel = "src/kurse",
+  wurzel = "src/themen",
 ): Promise<BildEintrag[]> {
   const eintraege: BildEintrag[] = [];
   for await (const pfad of markdownDateien(wurzel)) {
@@ -33,7 +33,7 @@ export async function sammleBilder(
   return eintraege;
 }
 
-/** Kurs und Slug aus `src/kurse/<kurs>/<slug>.md`. */
+/** Kurs und Slug aus `src/themen/<kurs>/<slug>.md`. */
 function kapitelOrt(pfad: string): { kurs: string; kapitel: string } {
   const teile = pfad.split("/");
   const kapitel = teile[teile.length - 1].replace(/\.md$/, "");
@@ -48,7 +48,7 @@ async function* markdownDateien(verzeichnis: string): AsyncGenerator<string> {
   }
 }
 
-/** Kapitel-URL wie im Build: `/kurse/<kurs>/<slug>/`. */
+/** Kapitel-URL wie im Build: `/themen/<kurs>/<slug>/`. */
 export function kapitelUrl(eintrag: Pick<BildEintrag, "kurs" | "kapitel">) {
-  return `/kurse/${eintrag.kurs}/${eintrag.kapitel}/`;
+  return `/themen/${eintrag.kurs}/${eintrag.kapitel}/`;
 }

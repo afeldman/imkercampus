@@ -10,7 +10,7 @@ Bienen fliegen am Flugloch eines Bienenstocks ein und aus.
 
 ## Kapitel
 
-`/kurse/bienengesundheit/01-gesunde-voelker-erkennen/`
+`/themen/bienengesundheit/01-gesunde-voelker-erkennen/`
 
 ## Prompt
 

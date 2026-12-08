@@ -80,12 +80,12 @@ Dieser Teil ist der Schwarm. Im Stock bleibt ein Volk mit einer jungen Königin
 zurück.
 
 Für den Imker ist das Schwärmen meist unerwünscht. Der
-[Honigertrag](/kurse/imkern-lernen/06-tracht-und-ernte/) des Ausgangsvolks sinkt
-deutlich. Außerdem kann ein Schwarm in einer ungünstigen Ecke landen, zum
+[Honigertrag](/themen/imkern-lernen/06-tracht-und-ernte/) des Ausgangsvolks
+sinkt deutlich. Außerdem kann ein Schwarm in einer ungünstigen Ecke landen, zum
 Beispiel im Dachstuhl oder im Nachbargarten. Deshalb ist Schwarmverhinderung ein
 wichtiges Thema in der Imkerei.
 
-Die Schwarmzeit beginnt im [Frühjahr](/kurse/imkern-lernen/04-fruehjahr/), wenn
+Die Schwarmzeit beginnt im [Frühjahr](/themen/imkern-lernen/04-fruehjahr/), wenn
 das Volk stark wird. Sie dauert einige Wochen und kann je nach Witterung früher
 oder später liegen.
 

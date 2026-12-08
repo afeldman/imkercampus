@@ -6,22 +6,22 @@ function pruefe(ist: string, soll: string): void {
 
 Deno.test("Kapitel-Schlüssel: index.html wird abgeschnitten", () => {
   pruefe(
-    kapitelSchluessel("/kurse/honig/01-wie-honig-entsteht/index.html"),
-    "/kurse/honig/01-wie-honig-entsteht/",
+    kapitelSchluessel("/themen/honig/01-wie-honig-entsteht/index.html"),
+    "/themen/honig/01-wie-honig-entsteht/",
   );
 });
 
 Deno.test("Kapitel-Schlüssel: fehlender Schrägstrich wird ergänzt", () => {
   pruefe(
-    kapitelSchluessel("/kurse/honig/01-wie-honig-entsteht"),
-    "/kurse/honig/01-wie-honig-entsteht/",
+    kapitelSchluessel("/themen/honig/01-wie-honig-entsteht"),
+    "/themen/honig/01-wie-honig-entsteht/",
   );
 });
 
 Deno.test("Kapitel-Schlüssel: bereits normalisiert bleibt gleich", () => {
   pruefe(
-    kapitelSchluessel("/kurse/honig/01-wie-honig-entsteht/"),
-    "/kurse/honig/01-wie-honig-entsteht/",
+    kapitelSchluessel("/themen/honig/01-wie-honig-entsteht/"),
+    "/themen/honig/01-wie-honig-entsteht/",
   );
 });
 

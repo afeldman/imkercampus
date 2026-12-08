@@ -1,6 +1,6 @@
 import { readSite } from "./helpers.ts";
 
-const FIXTURE = "kurse/bienen-entdecken/00-test-fixture/index.html";
+const FIXTURE = "themen/bienen-entdecken/00-test-fixture/index.html";
 
 function assert(bedingung: unknown, meldung: string): void {
   if (!bedingung) throw new Error(meldung);

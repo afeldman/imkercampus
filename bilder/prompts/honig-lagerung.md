@@ -10,7 +10,7 @@ Verschlossene Honiggläser stehen dunkel und geordnet im Regal.
 
 ## Kapitel
 
-`/kurse/honig/06-lagerung-und-kristallisation/`
+`/themen/honig/06-lagerung-und-kristallisation/`
 
 ## Prompt
 

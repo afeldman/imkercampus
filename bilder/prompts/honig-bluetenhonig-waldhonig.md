@@ -10,7 +10,7 @@ Zwei Gläser mit Honig, links hell und klar, rechts dunkel und dickflüssig.
 
 ## Kapitel
 
-`/kurse/honig/02-honigsorten/`
+`/themen/honig/02-honigsorten/`
 
 ## Prompt
 

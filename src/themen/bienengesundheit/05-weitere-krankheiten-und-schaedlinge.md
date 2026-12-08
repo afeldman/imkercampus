@@ -72,8 +72,8 @@ selbsttest:
       Deshalb informiert man zuerst die zuständige Behörde.
 ---
 
-Neben [Varroa](/kurse/bienengesundheit/02-varroa/) und
-[Faulbrut](/kurse/bienengesundheit/04-faulbrut-und-meldepflicht/) gibt es
+Neben [Varroa](/themen/bienengesundheit/02-varroa/) und
+[Faulbrut](/themen/bienengesundheit/04-faulbrut-und-meldepflicht/) gibt es
 weitere Krankheiten und Schädlinge, die ein Bienenvolk schwächen oder den ganzen
 Stand gefährden können. Dieses Kapitel gibt dir einen Überblick. Du lernst,
 woran du die wichtigsten Fälle erkennst, was du vorbeugend tun kannst und wann
@@ -118,7 +118,7 @@ wassergefüllten Sack. Lässt sich dieser Sack als Ganzes von der Zellwand
 abziehen, liegt der Verdacht nahe. Eine direkte Behandlung gibt es nicht. Ein
 gut geführtes, starkes Volk mit niedriger Varroa-Belastung schützt die Brut am
 besten. Mehr dazu findest du im Kapitel
-[Varroa](/kurse/bienengesundheit/02-varroa/). Bei auffälliger Brut hilft ein
+[Varroa](/themen/bienengesundheit/02-varroa/). Bei auffälliger Brut hilft ein
 Blick durch eine erfahrene Imkerin oder einen erfahrenen Imker oder eine Probe
 bei der Fachstelle.
 

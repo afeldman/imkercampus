@@ -10,7 +10,7 @@ Eine Honigbiene tanzt auf einer Wabe und wackelt mit dem Hinterleib.
 
 ## Kapitel
 
-`/kurse/bienen-entdecken/03-wie-bienen-sich-verstaendigen/`
+`/themen/bienen-entdecken/03-wie-bienen-sich-verstaendigen/`
 
 ## Prompt
 

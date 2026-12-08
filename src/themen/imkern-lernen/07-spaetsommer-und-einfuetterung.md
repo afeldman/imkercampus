@@ -97,7 +97,7 @@ Deshalb ist der Spätsommer ein wichtiger Zeitpunkt für die Kontrolle.
 
 Zuerst kontrollierst du den Befall, erst danach entscheidest du, ob du
 behandelst. Wie man den Befall misst und was er bedeutet, erklärt das Kapitel
-[Varroa](/kurse/bienengesundheit/02-varroa/). Dort findest du auch die
+[Varroa](/themen/bienengesundheit/02-varroa/). Dort findest du auch die
 Grundlagen, die du für die Kontrolle brauchst.
 
 ## Behandeln: nur nach Anleitung
@@ -108,7 +108,7 @@ behandelst, hängt vom Befall ab, den du zuvor festgestellt hast.
 
 Die genauen Vorgaben stehen in der Gebrauchsinformation des Mittels und in der
 amtlichen Quelle. Das Kapitel
-[Varroa-Behandlung](/kurse/bienengesundheit/03-varroa-behandlung/) erklärt die
+[Varroa-Behandlung](/themen/bienengesundheit/03-varroa-behandlung/) erklärt die
 Grundsätze. Du behandelst nie bei aufgesetztem Honigraum. Frag im Zweifel bei
 einem erfahrenen Imker oder bei deiner Fachberatung nach.
 

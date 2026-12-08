@@ -1,6 +1,6 @@
 import { assert, readSite } from "./helpers.ts";
 
-const FIXTURE = "kurse/bienen-entdecken/02-test-fixture-escaping/index.html";
+const FIXTURE = "themen/bienen-entdecken/02-test-fixture-escaping/index.html";
 
 Deno.test("Escaping: Frage, Option und Erklärung als Text escaped", async () => {
   const html = await readSite(FIXTURE);

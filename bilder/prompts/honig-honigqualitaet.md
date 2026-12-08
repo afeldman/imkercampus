@@ -10,7 +10,7 @@ Ein Glas Honig neben einem Löffel, im Licht eines Fensters.
 
 ## Kapitel
 
-`/kurse/honig/04-honigqualitaet/`
+`/themen/honig/04-honigqualitaet/`
 
 ## Prompt
 

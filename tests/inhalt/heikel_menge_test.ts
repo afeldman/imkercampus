@@ -1,6 +1,6 @@
 import { pruefeKapitel } from "../../lib/inhalt/pruefe_kapitel.ts";
 
-const PFAD = "kurse/bienengesundheit/heikel.md";
+const PFAD = "themen/bienengesundheit/heikel.md";
 const MELDUNG = "heikles Kapitel enthält Mengenangabe";
 
 function assert(

@@ -54,7 +54,7 @@ selbsttest:
     erklaerung: >-
       Die Varroamilbe saugt an Bienen und Brut und kann dabei Flügel und
       Körper verkrüppeln. Mehr dazu im Kapitel
-      [Varroa](/kurse/bienengesundheit/02-varroa/).
+      [Varroa](/themen/bienengesundheit/02-varroa/).
   - frage: Welche Maßnahme hilft am besten, um Räuberei am Stock zu vermeiden?
     typ: einfach
     optionen:
@@ -115,17 +115,17 @@ der Königin liegen, an fehlender Pflege oder an einer Krankheit.
 
 Auch eingefallene oder löchrige Zelldeckel fallen auf. Sie können auf Faulbrut
 hindeuten, eine Seuche, die anzeigepflichtig ist. Das Kapitel
-[Faulbrut und Meldepflicht](/kurse/bienengesundheit/04-faulbrut-und-meldepflicht/)
+[Faulbrut und Meldepflicht](/themen/bienengesundheit/04-faulbrut-und-meldepflicht/)
 erklärt, was dann zu tun ist. Verkrüppelte Flügel bei jungen Bienen gehen oft
 auf die Varroamilbe zurück, mehr dazu im Kapitel
-[Varroa](/kurse/bienengesundheit/02-varroa/).
+[Varroa](/themen/bienengesundheit/02-varroa/).
 
 Kotspuren an Waben, im Stock oder vor dem Flugloch können auf eine
 Darmerkrankung hinweisen. Gerade im Winter, wenn die Bienen lange im Stock
 bleiben, fallen solche Spuren besonders auf. Ein auffälliger Geruch, der nach
 dem Öffnen auffällt, verdient ebenfalls Aufmerksamkeit. Weitere mögliche
 Ursachen beschreibt das Kapitel
-[Weitere Krankheiten und Schädlinge](/kurse/bienengesundheit/05-weitere-krankheiten-und-schaedlinge/).
+[Weitere Krankheiten und Schädlinge](/themen/bienengesundheit/05-weitere-krankheiten-und-schaedlinge/).
 
 ## Vorbeugen ist die beste Hilfe
 

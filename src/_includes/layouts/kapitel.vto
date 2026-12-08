@@ -10,8 +10,8 @@ layout: layouts/basis.vto
 <nav class="brotkrumen" aria-label="Pfad">
   <ol>
     <li><a href="/">Start</a></li>
-    {{ if kursInfo }}<li><a href="/kurse/">Kurse</a></li>
-    <li><a href="/kurse/{{ kursInfo.slug |> escape }}/">{{ kursInfo.titel |> escape }}</a></li>{{ /if }}
+    {{ if kursInfo }}<li><a href="/themen/">Themen</a></li>
+    <li><a href="/themen/{{ kursInfo.slug |> escape }}/">{{ kursInfo.titel |> escape }}</a></li>{{ /if }}
     <li aria-current="page">{{ title |> escape }}</li>
   </ol>
 </nav>
@@ -32,7 +32,7 @@ layout: layouts/basis.vto
 {{ /if }}
 {{ if quellen }}{{ include "teile/quellen.vto" }}{{ /if }}
 {{ if nav.vorher || nav.nachher }}
-<nav class="vor-zurueck" aria-label="Kurs-Navigation">
+<nav class="vor-zurueck" aria-label="Kapitel-Navigation">
   {{ if nav.vorher }}<a class="vor-zurueck__vor" href="{{ nav.vorher.url |> escape }}">← {{ nav.vorher.title |> escape }}</a>{{ /if }}
   {{ if nav.nachher }}<a class="vor-zurueck__nach" href="{{ nav.nachher.url |> escape }}">{{ nav.nachher.title |> escape }} →</a>{{ /if }}
 </nav>

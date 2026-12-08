@@ -39,7 +39,7 @@ async function lese(pfad: string): Promise<string> {
 
 /** Kapitel-Slugs eines Kurses in der Reihenfolge ihres ersten Auftretens auf der Kursseite. */
 function kapitelLinks(html: string, kurs: string): string[] {
-  const pattern = new RegExp(`href="/kurse/${kurs}/([^"/]+)/"`, "g");
+  const pattern = new RegExp(`href="/themen/${kurs}/([^"/]+)/"`, "g");
   const slugs: string[] = [];
   for (const m of html.matchAll(pattern)) {
     if (!slugs.includes(m[1])) slugs.push(m[1]);
@@ -56,7 +56,7 @@ function gleich(ist: string[], erwartet: string[], titel: string): void {
 
 async function kapitelSeiten(kurs: string, slugs: string[]): Promise<void> {
   for (const slug of slugs) {
-    const html = await lese(`kurse/${kurs}/${slug}/index.html`);
+    const html = await lese(`themen/${kurs}/${slug}/index.html`);
     const h1 = html.match(/<h1[\s>]/g)?.length ?? 0;
     assert(h1 === 1, `${slug}: ${h1} h1-Elemente, erwartet 1`);
     assert(html.includes('id="selbsttest"'), `${slug}: Selbsttest fehlt`);
@@ -64,7 +64,7 @@ async function kapitelSeiten(kurs: string, slugs: string[]): Promise<void> {
 }
 
 Deno.test("Kurs Imkern lernen: 8 Kapitel in fester Reihenfolge", async () => {
-  const html = await lese("kurse/imkern-lernen/index.html");
+  const html = await lese("themen/imkern-lernen/index.html");
   gleich(
     kapitelLinks(html, "imkern-lernen"),
     IMKERN_LERNEN,
@@ -73,7 +73,7 @@ Deno.test("Kurs Imkern lernen: 8 Kapitel in fester Reihenfolge", async () => {
 });
 
 Deno.test("Kurs Bienengesundheit: 6 Kapitel in fester Reihenfolge", async () => {
-  const html = await lese("kurse/bienengesundheit/index.html");
+  const html = await lese("themen/bienengesundheit/index.html");
   gleich(
     kapitelLinks(html, "bienengesundheit"),
     BIENENGESUNDHEIT,
@@ -95,7 +95,7 @@ Deno.test("Kapitel heikel: Hinweissatz vorhanden, sonst nicht", async () => {
     ...HEIKEL_BIENENGESUNDHEIT.map((s) => ["bienengesundheit", s] as const),
   ];
   for (const [kurs, slug] of heikel) {
-    const html = await lese(`kurse/${kurs}/${slug}/index.html`);
+    const html = await lese(`themen/${kurs}/${slug}/index.html`);
     assert(html.includes(HEIKEL_SATZ), `${slug}: Hinweissatz fehlt`);
   }
   const nichtHeikel = [
@@ -104,12 +104,12 @@ Deno.test("Kapitel heikel: Hinweissatz vorhanden, sonst nicht", async () => {
     ["bienengesundheit", BIENENGESUNDHEIT[0]] as const,
   ];
   for (const [kurs, slug] of nichtHeikel) {
-    const html = await lese(`kurse/${kurs}/${slug}/index.html`);
+    const html = await lese(`themen/${kurs}/${slug}/index.html`);
     assert(!html.includes(HEIKEL_SATZ), `${slug}: Hinweissatz unerwartet`);
   }
 });
 
-Deno.test("Alle Seiten: jeder interne /kurse/-Link zeigt auf eine Datei", async () => {
+Deno.test("Alle Seiten: jeder interne /themen/-Link zeigt auf eine Datei", async () => {
   const seiten = await alleHtmlDateien(BUILD_DIR);
   assert(seiten.length > 0, "keine HTML-Dateien in _site gefunden");
   const kaputt: string[] = [];

@@ -156,9 +156,9 @@ Lebensmittelüberwachung. Verlass dich bei konkreten Fragen zu Etikett, Mengen
 und Fristen nicht auf dieses Kapitel allein, sondern auf die amtliche Quelle.
 
 Wie der Honig vorher entsteht und welche Qualitätsmerkmale er hat, findest du in
-[Wie Honig entsteht](/kurse/honig/01-wie-honig-entsteht/),
-[Honigsorten](/kurse/honig/02-honigsorten/),
-[Ernte und Schleudern](/kurse/honig/03-ernte-und-schleudern/) und
-[Honigqualität](/kurse/honig/04-honigqualitaet/). Wie du Honig richtig lagerst
+[Wie Honig entsteht](/themen/honig/01-wie-honig-entsteht/),
+[Honigsorten](/themen/honig/02-honigsorten/),
+[Ernte und Schleudern](/themen/honig/03-ernte-und-schleudern/) und
+[Honigqualität](/themen/honig/04-honigqualitaet/). Wie du Honig richtig lagerst
 und warum er kristallisiert, erklärt das Kapitel
-[Lagerung und Kristallisation](/kurse/honig/06-lagerung-und-kristallisation/).
+[Lagerung und Kristallisation](/themen/honig/06-lagerung-und-kristallisation/).

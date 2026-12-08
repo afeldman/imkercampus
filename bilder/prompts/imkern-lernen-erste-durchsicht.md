@@ -10,7 +10,7 @@ Imker prüft eine Wabe eines Bienenvolks im Frühjahr
 
 ## Kapitel
 
-`/kurse/imkern-lernen/03-auswinterung/`
+`/themen/imkern-lernen/03-auswinterung/`
 
 ## Prompt
 

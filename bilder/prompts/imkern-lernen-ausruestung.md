@@ -10,7 +10,7 @@ Schutzkleidung, ein Stockmeißel und ein Smoker liegen auf einem Holztisch vor e
 
 ## Kapitel
 
-`/kurse/imkern-lernen/01-was-brauche-ich-zum-anfangen/`
+`/themen/imkern-lernen/01-was-brauche-ich-zum-anfangen/`
 
 ## Prompt
 

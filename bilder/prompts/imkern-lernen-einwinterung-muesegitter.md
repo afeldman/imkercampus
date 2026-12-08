@@ -10,7 +10,7 @@ Ein Mäusegitter, das vor dem Flugloch eines Bienenstocks angebracht wird.
 
 ## Kapitel
 
-`/kurse/imkern-lernen/08-einwinterung/`
+`/themen/imkern-lernen/08-einwinterung/`
 
 ## Prompt
 

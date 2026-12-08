@@ -136,7 +136,7 @@ Kümmere dich früh darum, damit du rechtlich sauber startest.
 ## Das Bestandsbuch nicht vergessen
 
 Ein
-[**Bestandsbuch**](/kurse/bienengesundheit/06-bestandsbuch-und-tierarzneimittel/)
+[**Bestandsbuch**](/themen/bienengesundheit/06-bestandsbuch-und-tierarzneimittel/)
 ist der gesetzlich geforderte Nachweis über Erwerb und Anwendung von
 Tierarzneimitteln. Deine Völker- und Kontrollnotizen gehören dagegen in die
 freiwillige **Stockkarte**. Sie hilft dir, die Entwicklung eines Volkes über die

@@ -10,7 +10,7 @@ Eine Wildblumenwiese im Sommer mit mehreren Blütenarten in Weiß, Gelb und Viol
 
 ## Kapitel
 
-`/kurse/bienenweide/01-was-ist-bienenweide/`
+`/themen/bienenweide/01-was-ist-bienenweide/`
 
 ## Prompt
 

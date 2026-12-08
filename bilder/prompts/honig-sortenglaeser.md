@@ -10,7 +10,7 @@ Mehrere kleine Gläser mit Sortenhonigen nebeneinander, deutlich unterschiedlich
 
 ## Kapitel
 
-`/kurse/honig/02-honigsorten/`
+`/themen/honig/02-honigsorten/`
 
 ## Prompt
 

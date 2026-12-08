@@ -10,7 +10,7 @@ Eine Bienenwabe mit Brut, auf der Milben-Kontrolle vorbereitet wird.
 
 ## Kapitel
 
-`/kurse/imkern-lernen/07-spaetsommer-und-einfuetterung/`
+`/themen/imkern-lernen/07-spaetsommer-und-einfuetterung/`
 
 ## Prompt
 

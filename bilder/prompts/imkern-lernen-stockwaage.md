@@ -10,7 +10,7 @@ Ein Bienenvolk steht auf einer Stockwaage, daneben ein Anzeigegerät.
 
 ## Kapitel
 
-`/kurse/imkern-lernen/06-tracht-und-ernte/`
+`/themen/imkern-lernen/06-tracht-und-ernte/`
 
 ## Prompt
 

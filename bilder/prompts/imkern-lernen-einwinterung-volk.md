@@ -10,7 +10,7 @@ Ein Bienenvolk im Herbst, die Waben sind mit Winterfutter versorgt, das Flugloch
 
 ## Kapitel
 
-`/kurse/imkern-lernen/08-einwinterung/`
+`/themen/imkern-lernen/08-einwinterung/`
 
 ## Prompt
 

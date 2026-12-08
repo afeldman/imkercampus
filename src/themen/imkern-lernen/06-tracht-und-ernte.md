@@ -102,7 +102,7 @@ Königin meist unten, sodass im Honigraum möglichst keine Brut entsteht.
 
 Der Honigraum sollte früh genug kommen, bevor die Tracht richtig läuft. Sonst
 fehlt den Bienen der Platz, und sie können in Schwarmstimmung geraten. Mehr dazu
-steht im Kapitel [Schwarmzeit](/kurse/imkern-lernen/05-schwarmzeit/). Ein Volk,
+steht im Kapitel [Schwarmzeit](/themen/imkern-lernen/05-schwarmzeit/). Ein Volk,
 das nur wenig Platz hat, bringt außerdem weniger ein.
 
 ## Trachtbeobachtung mit Stockwaage und Bienenflug
@@ -129,9 +129,9 @@ nach anderen Ursachen, etwa einer kalten Phase oder einem Volk mit wenig Bienen.
 Geerntet wird, wenn der Honig reif ist, nicht nach dem Kalender. Das erkennt man
 vor allem an verdeckelten Zellen und am richtigen Wassergehalt. Details zur
 Ernte erklärt das Kapitel
-[Ernte und Schleudern](/kurse/honig/03-ernte-und-schleudern/). Was einen guten
+[Ernte und Schleudern](/themen/honig/03-ernte-und-schleudern/). Was einen guten
 Honig ausmacht, steht im Kapitel
-[Honigqualität](/kurse/honig/04-honigqualitaet/).
+[Honigqualität](/themen/honig/04-honigqualitaet/).
 
 Meist lohnt es sich, am Ende einer Tracht zu ernten, wenn die Waben überwiegend
 verdeckelt sind. Waben, die noch offen und feucht sind, bleiben besser im Volk.
@@ -146,8 +146,8 @@ die Grundlage für den Winter. Deshalb sorgst du nach der Ernte dafür, dass gen
 Futter im Stock bleibt, sei es als Restfutter aus Honig oder durch Einfütterung.
 Reicht der Vorrat nicht, muss im Spätsommer eingefüttert werden. Wie das geht,
 erklären die Kapitel
-[Spätsommer und Einfütterung](/kurse/imkern-lernen/07-spaetsommer-und-einfuetterung/)
-und [Einwinterung](/kurse/imkern-lernen/08-einwinterung/). Man gibt dort
+[Spätsommer und Einfütterung](/themen/imkern-lernen/07-spaetsommer-und-einfuetterung/)
+und [Einwinterung](/themen/imkern-lernen/08-einwinterung/). Man gibt dort
 ausreichend Futter und hält sich an die Hinweise der Fachstellen.
 
 ## Kurz zur Wanderimkerei
@@ -157,4 +157,4 @@ etwa in ein Rapsfeld oder in ein Heidegebiet. Dafür gelten Regeln. Die Völker
 müssen angemeldet werden, und oft braucht es einen Nachweis über ihren
 Gesundheitszustand. Welche Regeln im eigenen Bundesland gelten, klärt man am
 besten vorab mit dem zuständigen Veterinäramt. Zur Gesundheit der Völker passt
-das Kurskapitel [Bienengesundheit](/kurse/bienengesundheit/).
+das Thema [Bienengesundheit](/themen/bienengesundheit/).

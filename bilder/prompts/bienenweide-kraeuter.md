@@ -10,7 +10,7 @@ Eine Biene sammelt an einer blühenden Lavendelpflanze in einem Topf.
 
 ## Kapitel
 
-`/kurse/bienenweide/03-balkon-und-kuebel/`
+`/themen/bienenweide/03-balkon-und-kuebel/`
 
 ## Prompt
 

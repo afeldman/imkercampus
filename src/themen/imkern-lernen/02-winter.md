@@ -60,13 +60,13 @@ selbsttest:
   - frage: Wo findest du verlässliche Angaben zur Winterbehandlung gegen Varroa?
     typ: einfach
     optionen:
-      - In der Zulassung und Anleitung des Mittels und im Kurs Bienengesundheit.
+      - In der Zulassung und Anleitung des Mittels und im Thema Bienengesundheit.
       - In dem ersten Video, das bei der Suche auftaucht.
       - Bei dem Nachbarn, der seine Bienen schon immer so behandelt.
     richtig: [0]
     erklaerung: >-
       Behandlungsmittel sind an eine Anleitung gebunden. Verlässliche Hinweise
-      findest du dort und im Kapitel [zur Varroa-Behandlung](/kurse/bienengesundheit/03-varroa-behandlung/).
+      findest du dort und im Kapitel [zur Varroa-Behandlung](/themen/bienengesundheit/03-varroa-behandlung/).
 ---
 
 Im Winter ist am Bienenstand vor allem eines gefragt: Geduld. Viele
@@ -139,7 +139,7 @@ stürmischen Nächten den Stand.
 Die Varroamilbe ist eine der größten Gefahren für Bienenvölker. Ob und wie du im
 Winter behandelst, hängt von vielen Faktoren ab. Die Details, welche Mittel
 zugelassen sind und wie sie richtig angewendet werden, findest du im Kapitel
-[Varroa-Behandlung](/kurse/bienengesundheit/03-varroa-behandlung/). Halte dich
+[Varroa-Behandlung](/themen/bienengesundheit/03-varroa-behandlung/). Halte dich
 immer an die Anleitung des zugelassenen Mittels.
 
 ## Zeit für Vorbereitung
@@ -151,5 +151,5 @@ Weiterbildungen, Vorträge und die Möglichkeit, erfahrene Imkerinnen und Imker 
 fragen. Nutze diese Gelegenheit, denn im Frühjahr wird es schnell voll.
 
 Wie du deinen Stand auf den Winter vorbereitest, steht im Kapitel
-[Einwinterung](/kurse/imkern-lernen/08-einwinterung/). Was im Frühjahr ansteht,
-zeigt das Kapitel [Auswinterung](/kurse/imkern-lernen/03-auswinterung/).
+[Einwinterung](/themen/imkern-lernen/08-einwinterung/). Was im Frühjahr ansteht,
+zeigt das Kapitel [Auswinterung](/themen/imkern-lernen/03-auswinterung/).

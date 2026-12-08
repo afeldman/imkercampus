@@ -10,7 +10,7 @@ Eine Nisthilfe aus Holz mit mehreren gebohrten Röhren an einer Hauswand.
 
 ## Kapitel
 
-`/kurse/bienenweide/03-balkon-und-kuebel/`
+`/themen/bienenweide/03-balkon-und-kuebel/`
 
 ## Prompt
 

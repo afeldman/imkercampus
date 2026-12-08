@@ -10,7 +10,7 @@ Eine Wabe mit Fraßspuren, daneben ein lockeres Gespinst.
 
 ## Kapitel
 
-`/kurse/bienengesundheit/05-weitere-krankheiten-und-schaedlinge/`
+`/themen/bienengesundheit/05-weitere-krankheiten-und-schaedlinge/`
 
 ## Prompt
 

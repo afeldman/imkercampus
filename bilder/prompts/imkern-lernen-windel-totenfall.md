@@ -10,7 +10,7 @@ Eine Windel im Gitterboden des Stocks mit einigen toten Bienen.
 
 ## Kapitel
 
-`/kurse/imkern-lernen/02-winter/`
+`/themen/imkern-lernen/02-winter/`
 
 ## Prompt
 

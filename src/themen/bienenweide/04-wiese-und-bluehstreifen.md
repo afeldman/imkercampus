@@ -152,6 +152,6 @@ die seltener mäht, spart Arbeit, muss den Bürgern aber erklären, warum das Gr
 länger stehen darf. Mit einer klaren Absprache lässt sich beides gut verbinden.
 
 Passende Vorarbeit leisten die Kapitel
-[Was ist Bienenweide?](/kurse/bienenweide/01-was-ist-bienenweide/), der
-[Blühkalender](/kurse/bienenweide/02-bluehkalender-und-trachtluecken/) und
-[Balkon und Kübel](/kurse/bienenweide/03-balkon-und-kuebel/).
+[Was ist Bienenweide?](/themen/bienenweide/01-was-ist-bienenweide/), der
+[Blühkalender](/themen/bienenweide/02-bluehkalender-und-trachtluecken/) und
+[Balkon und Kübel](/themen/bienenweide/03-balkon-und-kuebel/).

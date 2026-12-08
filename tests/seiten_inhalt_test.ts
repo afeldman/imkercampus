@@ -45,9 +45,9 @@ Deno.test("Lehrkräfte: Zielgruppe Klasse 3/4 Sachunterricht", async () => {
   assert(html.includes("Klasse 3"), "Klasse 3 fehlt");
 });
 
-Deno.test("Lehrkräfte: je Kurs Materialbereich mit Leertext", async () => {
+Deno.test("Lehrkräfte: je Thema Materialbereich mit Leertext", async () => {
   const html = await readSite("lehrkraefte/index.html");
-  const leer = html.split("Material für diesen Kurs folgt.").length - 1;
+  const leer = html.split("Material für dieses Thema folgt.").length - 1;
   // bienen-entdecken hat Material, die anderen vier noch nicht.
   assert(
     leer === KURSE.length - 1,
@@ -62,8 +62,8 @@ Deno.test("Fortschritt: listet alle Kapitel mit data-kapitel", async () => {
   const html = await readSite("fortschritt/index.html");
   for (
     const url of [
-      "/kurse/bienen-entdecken/00-test-fixture/",
-      "/kurse/bienen-entdecken/01-test-fixture-selbsttest/",
+      "/themen/bienen-entdecken/00-test-fixture/",
+      "/themen/bienen-entdecken/01-test-fixture-selbsttest/",
     ]
   ) {
     assert(html.includes(`data-kapitel="${url}"`), `${url} fehlt`);

@@ -10,7 +10,7 @@ Ein Glas mit festem, hellem Honig, daneben ein Löffel.
 
 ## Kapitel
 
-`/kurse/honig/06-lagerung-und-kristallisation/`
+`/themen/honig/06-lagerung-und-kristallisation/`
 
 ## Prompt
 

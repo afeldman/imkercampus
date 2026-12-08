@@ -142,6 +142,6 @@ deinem Standort passen.
 Ein Blühkalender muss nicht perfekt sein. Schon wenige Pflanzen, die sich
 zeitlich ergänzen, verkleinern die Lücke spürbar. Wie du das im Garten, auf dem
 Balkon oder auf einer Wiese umsetzt, zeigen die Kapitel
-[Balkon und Kübel](/kurse/bienenweide/03-balkon-und-kuebel/),
-[Wiese und Blühstreifen](/kurse/bienenweide/04-wiese-und-bluehstreifen/) und
-[Bäume und Sträucher](/kurse/bienenweide/05-baeume-und-straeucher/).
+[Balkon und Kübel](/themen/bienenweide/03-balkon-und-kuebel/),
+[Wiese und Blühstreifen](/themen/bienenweide/04-wiese-und-bluehstreifen/) und
+[Bäume und Sträucher](/themen/bienenweide/05-baeume-und-straeucher/).

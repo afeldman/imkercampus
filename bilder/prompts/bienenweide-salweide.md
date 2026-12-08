@@ -10,7 +10,7 @@ Männliche Kätzchen einer Salweide, dicht besetzt mit gelben Staubbeuteln.
 
 ## Kapitel
 
-`/kurse/bienenweide/05-baeume-und-straeucher/`
+`/themen/bienenweide/05-baeume-und-straeucher/`
 
 ## Prompt
 

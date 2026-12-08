@@ -10,7 +10,7 @@ Eine Wabe mit Brut und Honig wird im Frühjahr aus einem Bienenstock gehoben
 
 ## Kapitel
 
-`/kurse/imkern-lernen/04-fruehjahr/`
+`/themen/imkern-lernen/04-fruehjahr/`
 
 ## Prompt
 

@@ -114,7 +114,7 @@ achten dabei auf vier Punkte:
 - **Konsistenz:** Honig kann flüssig, cremig oder fest sein. Kristallisation ist
   ein natürlicher Vorgang und kein Qualitätsmangel. Mehr dazu findest du im
   Kapitel
-  [Lagerung und Kristallisation](/kurse/honig/06-lagerung-und-kristallisation/).
+  [Lagerung und Kristallisation](/themen/honig/06-lagerung-und-kristallisation/).
 - **Sauberkeit:** Der Honig enthält keine Fremdstoffe wie Schmutz, Haare oder
   Wachsstücke. Er ist klar und frei von Bodensatz, der nicht hineingehört.
 
@@ -123,7 +123,7 @@ achten dabei auf vier Punkte:
 Die Honigverordnung legt fest, welche Anforderungen Honig mindestens erfüllen
 muss. Sie regelt außerdem, wie Honig gekennzeichnet werden darf. Die Details zum
 Verkauf stehen im Kapitel
-[Kennzeichnung und Recht](/kurse/honig/05-kennzeichnung-und-recht/).
+[Kennzeichnung und Recht](/themen/honig/05-kennzeichnung-und-recht/).
 
 Verbände gehen oft weiter. Die Qualitätsrichtlinien des Deutschen Imkerbunds
 sind bei mehreren Merkmalen strenger als das Gesetz. Beim Wassergehalt liegen

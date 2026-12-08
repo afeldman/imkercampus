@@ -10,7 +10,7 @@ Eine Wabe mit verdeckelten Zellen aus hellem Wachs.
 
 ## Kapitel
 
-`/kurse/honig/01-wie-honig-entsteht/`
+`/themen/honig/01-wie-honig-entsteht/`
 
 ## Prompt
 

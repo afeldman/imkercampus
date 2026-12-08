@@ -7,7 +7,7 @@ layout: layouts/basis.vto
 
 # Bienen entdecken – Material für Klasse 3/4
 
-Hier findest du Material für den Kurs „Bienen entdecken“. Er passt in den
+Hier findest du Material zum Thema „Bienen entdecken“. Es passt in den
 Sachunterricht in Klasse 3 und 4 in Nordrhein-Westfalen, im Bereich Natur und
 Leben. Du kannst die Kapitel direkt im Unterricht nutzen oder selbst als
 Hintergrund lesen.
@@ -40,15 +40,15 @@ Sammle die Antworten an der Tafel, ohne sie zu bewerten.
 **Erarbeitung (ca. 60 Minuten).** Die Kinder arbeiten in Partnerarbeit oder
 Kleingruppen mit den Kapiteln. Vorschlag für die Reihenfolge:
 
-1. [Wer lebt im Bienenstock?](/kurse/bienen-entdecken/01-wer-lebt-im-bienenstock/)
+1. [Wer lebt im Bienenstock?](/themen/bienen-entdecken/01-wer-lebt-im-bienenstock/)
    (Königin, Arbeiterinnen, Drohnen)
-2. [Ein Bienenleben](/kurse/bienen-entdecken/02-ein-bienenleben/) (Stockdienste,
-   Altersfolge)
-3. [Wie Bienen sich verständigen](/kurse/bienen-entdecken/03-wie-bienen-sich-verstaendigen/)
+2. [Ein Bienenleben](/themen/bienen-entdecken/02-ein-bienenleben/)
+   (Stockdienste, Altersfolge)
+3. [Wie Bienen sich verständigen](/themen/bienen-entdecken/03-wie-bienen-sich-verstaendigen/)
    (Tanz und Duft)
-4. [Bestäubung: Warum wir Bienen brauchen](/kurse/bienen-entdecken/04-bestaeubung/)
-5. [Honigbiene und Wildbienen](/kurse/bienen-entdecken/05-honigbiene-und-wildbienen/)
-6. [Das Bienenjahr](/kurse/bienen-entdecken/06-das-bienenjahr/)
+4. [Bestäubung: Warum wir Bienen brauchen](/themen/bienen-entdecken/04-bestaeubung/)
+5. [Honigbiene und Wildbienen](/themen/bienen-entdecken/05-honigbiene-und-wildbienen/)
+6. [Das Bienenjahr](/themen/bienen-entdecken/06-das-bienenjahr/)
 
 Liest eine Lerngruppe langsamer, reichen für die Doppelstunde die Kapitel 1
 bis 3. Die Kapitel 4 bis 6 eignen sich als Vertiefung oder Hausaufgabe. Das
@@ -83,6 +83,6 @@ Unterschiede benennen.
 
 ## Hinweise für den Unterricht
 
-Der Kurs handelt von Biologie, nicht von Imkerei. Die Kapitel nennen keine
+Das Thema handelt von Biologie, nicht von Imkerei. Die Kapitel nennen keine
 Mittel und keine Mengen. Bei Fragen zu Stichen oder Allergien verweist du die
 Kinder an Eltern oder an Ärztinnen und Ärzte.

@@ -10,7 +10,7 @@ Eine artenreiche Blumenwiese mit Margeriten, Glockenblumen und Gräsern im Somme
 
 ## Kapitel
 
-`/kurse/bienenweide/04-wiese-und-bluehstreifen/`
+`/themen/bienenweide/04-wiese-und-bluehstreifen/`
 
 ## Prompt
 

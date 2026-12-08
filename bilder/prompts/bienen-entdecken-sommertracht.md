@@ -10,7 +10,7 @@ Eine Biene sammelt Nektar aus einer Blüte im Sommer.
 
 ## Kapitel
 
-`/kurse/bienen-entdecken/06-das-bienenjahr/`
+`/themen/bienen-entdecken/06-das-bienenjahr/`
 
 ## Prompt
 

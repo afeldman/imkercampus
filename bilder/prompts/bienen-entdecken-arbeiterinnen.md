@@ -10,7 +10,7 @@ Arbeiterinnen auf einer Wabe, eine trägt gelben Pollen an den Beinen.
 
 ## Kapitel
 
-`/kurse/bienen-entdecken/01-wer-lebt-im-bienenstock/`
+`/themen/bienen-entdecken/01-wer-lebt-im-bienenstock/`
 
 ## Prompt
 

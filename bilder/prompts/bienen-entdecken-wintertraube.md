@@ -10,7 +10,7 @@ Viele Bienen sitzen dicht zusammen in einer Wintertraube im dunklen Stock.
 
 ## Kapitel
 
-`/kurse/bienen-entdecken/06-das-bienenjahr/`
+`/themen/bienen-entdecken/06-das-bienenjahr/`
 
 ## Prompt
 

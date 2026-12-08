@@ -10,7 +10,7 @@ Bienen arbeiten auf einer Wabe, in einigen Zellen glänzt die dünne Flüssigkei
 
 ## Kapitel
 
-`/kurse/honig/01-wie-honig-entsteht/`
+`/themen/honig/01-wie-honig-entsteht/`
 
 ## Prompt
 

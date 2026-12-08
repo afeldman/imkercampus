@@ -155,8 +155,8 @@ Blüten. Bienen finden darin wenig Pollen und oft weniger Nektar. Eine einfache
 Blüte ist deshalb meist die bessere Wahl.
 
 Mehr dazu, welche Pflanzen in welchem Monat blühen, steht im Kapitel
-[Blühkalender und Trachtlücken](/kurse/bienenweide/02-bluehkalender-und-trachtluecken/).
+[Blühkalender und Trachtlücken](/themen/bienenweide/02-bluehkalender-und-trachtluecken/).
 Für kleine Flächen hilft das Kapitel
-[Balkon und Kübel](/kurse/bienenweide/03-balkon-und-kuebel/). Für größere
+[Balkon und Kübel](/themen/bienenweide/03-balkon-und-kuebel/). Für größere
 Flächen lohnt sich
-[Wiese und Blühstreifen](/kurse/bienenweide/04-wiese-und-bluehstreifen/).
+[Wiese und Blühstreifen](/themen/bienenweide/04-wiese-und-bluehstreifen/).

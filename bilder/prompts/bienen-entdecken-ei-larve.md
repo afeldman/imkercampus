@@ -10,7 +10,7 @@ Waben mit Brutzellen, in einigen Zellen sind Eier und Larven zu sehen.
 
 ## Kapitel
 
-`/kurse/bienen-entdecken/02-ein-bienenleben/`
+`/themen/bienen-entdecken/02-ein-bienenleben/`
 
 ## Prompt
 

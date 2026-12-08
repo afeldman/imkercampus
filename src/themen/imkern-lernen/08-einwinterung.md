@@ -85,7 +85,7 @@ Temperaturen stark fallen. Füttere nach Anleitung und achte darauf, dass du
 nicht zu viel auf einmal gibst. Die genaue Menge hängt von der Volksstärke ab.
 Für die Mengen schaust du in die Fachquellen. Das Vorgehen beim Füttern erklärt
 das Kapitel
-[Spätsommer und Einfütterung](/kurse/imkern-lernen/07-spaetsommer-und-einfuetterung/).
+[Spätsommer und Einfütterung](/themen/imkern-lernen/07-spaetsommer-und-einfuetterung/).
 
 ## Gesundheit im Blick behalten
 
@@ -93,9 +93,9 @@ Ein gesundes Volk übersteht den Winter deutlich besser. Achte deshalb auf
 Krankheitszeichen und auf den Varroabefall. Die Milbe ist der größte
 Gefahrenfaktor für die Völker, und ihre Behandlung gehört in den Spätsommer und
 Herbst. Wie du die Milbe erkennst, zeigt das Kapitel
-[Varroa](/kurse/bienengesundheit/02-varroa/). Welche Grundsätze für die
+[Varroa](/themen/bienengesundheit/02-varroa/). Welche Grundsätze für die
 Behandlung gelten, steht im Kapitel
-[Varroa-Behandlung](/kurse/bienengesundheit/03-varroa-behandlung/). Halte dich
+[Varroa-Behandlung](/themen/bienengesundheit/03-varroa-behandlung/). Halte dich
 bei jeder Behandlung strikt an die Anleitung des zugelassenen Mittels.
 
 ## Schwache Völker vereinigen

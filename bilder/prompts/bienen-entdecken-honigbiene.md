@@ -10,7 +10,7 @@ Eine Honigbiene sitzt auf einer Blüte und sammelt Pollen.
 
 ## Kapitel
 
-`/kurse/bienen-entdecken/05-honigbiene-und-wildbienen/`
+`/themen/bienen-entdecken/05-honigbiene-und-wildbienen/`
 
 ## Prompt
 

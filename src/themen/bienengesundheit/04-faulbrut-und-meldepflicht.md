@@ -104,7 +104,7 @@ Wege sind:
 ## Woran du es erkennst
 
 Achte zuerst auf das
-[Brutbild](/kurse/bienengesundheit/01-gesunde-voelker-erkennen/). Ein
+[Brutbild](/themen/bienengesundheit/01-gesunde-voelker-erkennen/). Ein
 lückenhaftes Brutnest, in dem zwischen verdeckelter Brut leere oder offene
 Zellen liegen, ist ein unspezifisches Zeichen. Typischer sind eingesunkene,
 löchrige Zelldeckel, die oft feucht glänzen. Abgestorbene Larven werden zu einer

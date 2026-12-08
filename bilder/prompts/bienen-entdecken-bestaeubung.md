@@ -10,7 +10,7 @@ Eine Biene sitzt auf einer Blüte und sammelt Pollen.
 
 ## Kapitel
 
-`/kurse/bienen-entdecken/04-bestaeubung/`
+`/themen/bienen-entdecken/04-bestaeubung/`
 
 ## Prompt
 

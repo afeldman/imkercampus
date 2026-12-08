@@ -108,9 +108,9 @@ Du musst nicht viel Platz haben, um eine Bienenweide anzulegen. Schon ein
 Balkonkasten oder ein kleiner Streifen im Garten hilft. Achte darauf, dass in
 verschiedenen Monaten etwas blüht. Verzichte möglichst auf Pflanzenschutzmittel
 im Blütenbereich. Das Thema vertiefen die folgenden Kapitel: Im
-[Blühkalender](/kurse/bienenweide/02-bluehkalender-und-trachtluecken/) planst du
-die Blütezeiten, und im Kapitel
-[Balkon und Kübel](/kurse/bienenweide/03-balkon-und-kuebel/) findest du Ideen
+[Blühkalender](/themen/bienenweide/02-bluehkalender-und-trachtluecken/) planst
+du die Blütezeiten, und im Kapitel
+[Balkon und Kübel](/themen/bienenweide/03-balkon-und-kuebel/) findest du Ideen
 für kleine Flächen.
 
 Wenn du die Grundlagen verstanden hast, bist du gut vorbereitet. Eine

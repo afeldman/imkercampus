@@ -11,11 +11,11 @@ const KURSE = [
 Deno.test("Startseite: drei Einstiege mit genauen hrefs", async () => {
   const html = await readSite("index.html");
   assert(
-    hatLink(html, "/kurse/bienen-entdecken/", "Neugierig oder in der Schule"),
+    hatLink(html, "/themen/bienen-entdecken/", "Neugierig oder in der Schule"),
     "Einstieg Schule fehlt",
   );
   assert(
-    hatLink(html, "/kurse/imkern-lernen/", "Ich will imkern"),
+    hatLink(html, "/themen/imkern-lernen/", "Ich will imkern"),
     "Einstieg imkern fehlt",
   );
   assert(
@@ -32,7 +32,7 @@ Deno.test("Startseite: Link Für Lehrkräfte und alle fünf Kurse", async () => 
   );
   for (const kurs of KURSE) {
     assert(
-      html.includes(`href="/kurse/${kurs.slug}/"`),
+      html.includes(`href="/themen/${kurs.slug}/"`),
       `Kurs ${kurs.slug} fehlt auf der Startseite`,
     );
   }
@@ -49,14 +49,14 @@ Deno.test("Kopfzeile: Links Fortschritt und Glossar", async () => {
 
 Deno.test("Kursseiten: jede Seite hat h1 mit Kurstitel", async () => {
   for (const kurs of KURSE) {
-    const html = await readSite(`kurse/${kurs.slug}/index.html`);
+    const html = await readSite(`themen/${kurs.slug}/index.html`);
     const h1 = new RegExp(`<h1[^>]*>\\s*${kurs.titel}\\s*</h1>`);
     assert(h1.test(html), `${kurs.slug}: <h1> mit „${kurs.titel}“ fehlt`);
   }
 });
 
 Deno.test("Kursseite: Vertiefung als Text ohne Link", async () => {
-  const html = await readSite("kurse/bienenweide/index.html");
+  const html = await readSite("themen/bienenweide/index.html");
   assert(
     html.includes("Vertiefung: Mehr in WiesenCampus"),
     "Vertiefungszeile fehlt",
@@ -68,24 +68,24 @@ Deno.test("Kursseite: Vertiefung als Text ohne Link", async () => {
 });
 
 Deno.test("Kursseite ohne bruecke: keine Vertiefungszeile", async () => {
-  const html = await readSite("kurse/bienen-entdecken/index.html");
+  const html = await readSite("themen/bienen-entdecken/index.html");
   assert(!html.includes("Vertiefung:"), "Vertiefung ohne bruecke");
 });
 
 Deno.test("Kursseite: Kapitel in Reihenfolge (Fixture)", async () => {
-  const html = await readSite("kurse/bienen-entdecken/index.html");
-  const eins = html.indexOf("/kurse/bienen-entdecken/00-test-fixture/");
+  const html = await readSite("themen/bienen-entdecken/index.html");
+  const eins = html.indexOf("/themen/bienen-entdecken/00-test-fixture/");
   const zwei = html.indexOf(
-    "/kurse/bienen-entdecken/01-test-fixture-selbsttest/",
+    "/themen/bienen-entdecken/01-test-fixture-selbsttest/",
   );
   assert(eins >= 0 && zwei > eins, "Kapitel fehlen oder falsch sortiert");
 });
 
-Deno.test("/kurse/: listet alle fünf Kurse", async () => {
-  const html = await readSite("kurse/index.html");
+Deno.test("/themen/: listet alle fünf Kurse", async () => {
+  const html = await readSite("themen/index.html");
   for (const kurs of KURSE) {
     assert(
-      html.includes(`href="/kurse/${kurs.slug}/"`),
+      html.includes(`href="/themen/${kurs.slug}/"`),
       `Kurs ${kurs.slug} fehlt`,
     );
   }

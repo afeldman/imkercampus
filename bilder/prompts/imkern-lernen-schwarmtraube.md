@@ -10,7 +10,7 @@ Eine Schwarmtraube hängt als dichtes Bienenknäuel an einem Ast.
 
 ## Kapitel
 
-`/kurse/imkern-lernen/05-schwarmzeit/`
+`/themen/imkern-lernen/05-schwarmzeit/`
 
 ## Prompt
 

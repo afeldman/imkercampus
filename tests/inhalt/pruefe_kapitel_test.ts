@@ -13,7 +13,7 @@ function assertEquals(ist: unknown, soll: unknown): void {
   if (a !== b) throw new Error(`erwartet ${b}, erhalten ${a}`);
 }
 
-const PFAD = "kurse/bienen-entdecken/test.md";
+const PFAD = "themen/bienen-entdecken/test.md";
 
 const gueltig: Record<string, unknown> = {
   title: "Was ist eine Biene?",

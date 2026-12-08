@@ -66,7 +66,7 @@ selbsttest:
     erklaerung: Mittel, Chargennummer, Datum, behandelte Völker und Wartezeit gehören ins Bestandsbuch. Eine Erfolgskontrolle ist eine Empfehlung, zum Beispiel in der Stockkarte. Persönliche Vorlieben gehören nicht in die Dokumentation.
 ---
 
-Die [Varroamilbe](/kurse/bienengesundheit/02-varroa/) ist der wichtigste
+Die [Varroamilbe](/themen/bienengesundheit/02-varroa/) ist der wichtigste
 Schädling der Honigbiene. Sie saugt an Bienen und Brut und überträgt Viren. Die
 dadurch ausgelöste Krankheit heißt Varroose. Unbehandelt schwächt sie das Volk
 Jahr für Jahr, bis es zusammenbricht. Wer Bienen hält, braucht deshalb kein
@@ -136,7 +136,7 @@ Schutzbrille und gegebenenfalls Atemschutz. Lies vorher nach, welche
 Schutzmaßnahmen das Präparat verlangt.
 
 Schreibe jede Behandlung in dein **Bestandsbuch** (mehr dazu im Kapitel
-[Bestandsbuch und Tierarzneimittel](/kurse/bienengesundheit/06-bestandsbuch-und-tierarzneimittel/)).
+[Bestandsbuch und Tierarzneimittel](/themen/bienengesundheit/06-bestandsbuch-und-tierarzneimittel/)).
 Notiere Datum, Volk, Maßnahme und eingesetztes Mittel. Halte auch den Befund
 fest. Diese Aufzeichnungen helfen dir, im nächsten Jahr besser zu planen, und
 sie sind bei Kontrollen wichtig.

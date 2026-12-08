@@ -1,7 +1,7 @@
 import { readSite } from "./helpers.ts";
 
-const MIT = "kurse/bienen-entdecken/01-test-fixture-selbsttest/index.html";
-const OHNE = "kurse/bienen-entdecken/00-test-fixture/index.html";
+const MIT = "themen/bienen-entdecken/01-test-fixture-selbsttest/index.html";
+const OHNE = "themen/bienen-entdecken/00-test-fixture/index.html";
 
 function assert(bedingung: unknown, meldung: string): void {
   if (!bedingung) throw new Error(meldung);
@@ -36,9 +36,9 @@ Deno.test("Selbsttest: einfach ist radio, mehrfach ist checkbox", async () => {
 
 Deno.test("Selbsttest: data-richtig trägt die richtigen Indizes", async () => {
   const [einfach, mehrfach] = fragen(await readSite(MIT));
-  assert(einfach.includes('data-richtig="1"'), "einfach: data-richtig fehlt");
+  assert(einfach.includes('data-richtig="0"'), "einfach: data-richtig fehlt");
   assert(
-    mehrfach.includes('data-richtig="0,2"'),
+    mehrfach.includes('data-richtig="2,3"'),
     "mehrfach: data-richtig fehlt",
   );
 });

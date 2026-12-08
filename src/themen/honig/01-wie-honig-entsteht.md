@@ -112,11 +112,11 @@ Ein verdeckelter Honig gilt deshalb in der Regel als reif. Sicherer ist die
 Messung des Wassergehalts. Offene Zellen mit flüssigem Honig sind dagegen noch
 nicht fertig. Bei der Ernte achtet man darauf, dass die Waben überwiegend
 verdeckelt sind. Mehr dazu steht im Kapitel
-[Ernte und Schleudern](/kurse/honig/03-ernte-und-schleudern/).
+[Ernte und Schleudern](/themen/honig/03-ernte-und-schleudern/).
 
 ## Warum das alles wichtig ist
 
 Der Honig ist ein Vorrat für das ganze Volk. Er liefert Energie für den Flug,
 die Wärme im Winter und das Futter für die Brut. Dass er so lange haltbar
 bleibt, liegt am niedrigen Wassergehalt und an den Enzymen. Welche Sorten daraus
-entstehen, zeigt das Kapitel [Honigsorten](/kurse/honig/02-honigsorten/).
+entstehen, zeigt das Kapitel [Honigsorten](/themen/honig/02-honigsorten/).

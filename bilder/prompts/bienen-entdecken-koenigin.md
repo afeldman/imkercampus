@@ -10,7 +10,7 @@ Eine Bienenkönigin, zu erkennen am langen Hinterleib, zwischen Arbeiterinnen au
 
 ## Kapitel
 
-`/kurse/bienen-entdecken/01-wer-lebt-im-bienenstock/`
+`/themen/bienen-entdecken/01-wer-lebt-im-bienenstock/`
 
 ## Prompt
 

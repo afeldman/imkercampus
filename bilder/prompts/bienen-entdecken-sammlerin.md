@@ -10,7 +10,7 @@ Eine Honigbiene sammelt Pollen an einer Blüte.
 
 ## Kapitel
 
-`/kurse/bienen-entdecken/02-ein-bienenleben/`
+`/themen/bienen-entdecken/02-ein-bienenleben/`
 
 ## Prompt
 

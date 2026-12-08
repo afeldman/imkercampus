@@ -1,6 +1,6 @@
 import { assert, readSite } from "./helpers.ts";
 
-const FIXTURE = "kurse/bienen-entdecken/00-test-fixture/index.html";
+const FIXTURE = "themen/bienen-entdecken/00-test-fixture/index.html";
 
 Deno.test("Bild: vorhandenes Bild als img mit Lazy-Loading und Maßen", async () => {
   const html = await readSite(FIXTURE);

@@ -4,7 +4,7 @@ layout: layouts/basis.vto
 ---
 <h1>Für Lehrkräfte</h1>
 <p>ImkerCampus ist als Hintergrund für den Sachunterricht in Klasse 3 und 4 in Nordrhein-Westfalen gedacht.</p>
-<h2>Material je Kurs</h2>
+<h2>Material je Thema</h2>
 {{ for kurs of kurse }}
 <section class="lehr-kurs" aria-labelledby="lehr-{{ kurs.slug |> escape }}">
   <h3 id="lehr-{{ kurs.slug |> escape }}">{{ kurs.titel |> escape }}</h3>
@@ -15,7 +15,7 @@ layout: layouts/basis.vto
     {{ /for }}
   </ul>
   {{ else }}
-  <p>Material für diesen Kurs folgt.</p>
+  <p>Material für dieses Thema folgt.</p>
   {{ /if }}
 </section>
 {{ /for }}

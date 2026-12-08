@@ -138,7 +138,7 @@ im Honig feste Kristalle. Manche Sorten werden dabei rasch fest und grobkörnig,
 andere bleiben lange flüssig. Der Vorgang sagt also nichts über die Qualität
 aus. Wer den Honig gleichmäßig cremig möchte, rührt ihn während der
 Kristallisation regelmäßig. Mehr dazu findest du im Kapitel
-[Lagerung und Kristallisation](/kurse/honig/06-lagerung-und-kristallisation/).
+[Lagerung und Kristallisation](/themen/honig/06-lagerung-und-kristallisation/).
 
 ## Warum Sortenreinheit eine Frage der Analyse ist
 
@@ -153,7 +153,7 @@ Zwei Methoden helfen:
 Beide Methoden ergänzen sich. Ein einzelnes Pollenkorn oder eine helle Farbe
 reichen nicht für eine sichere Aussage. Wie der Honig später gekennzeichnet
 werden darf, behandelt das Kapitel
-[Kennzeichnung und Recht](/kurse/honig/05-kennzeichnung-und-recht/).
+[Kennzeichnung und Recht](/themen/honig/05-kennzeichnung-und-recht/).
 
 ## Wer prüft Honig?
 

@@ -10,7 +10,7 @@ Ein Drohnenrahmen aus einer Wabe mit den größeren, gewölbten Zellen der Drohn
 
 ## Kapitel
 
-`/kurse/bienengesundheit/03-varroa-behandlung/`
+`/themen/bienengesundheit/03-varroa-behandlung/`
 
 ## Prompt
 

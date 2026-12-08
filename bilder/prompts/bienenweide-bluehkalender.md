@@ -10,7 +10,7 @@ Eine Honigbiene sitzt auf einer blauen Phacelia-Blüte.
 
 ## Kapitel
 
-`/kurse/bienenweide/02-bluehkalender-und-trachtluecken/`
+`/themen/bienenweide/02-bluehkalender-und-trachtluecken/`
 
 ## Prompt
 

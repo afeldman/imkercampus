@@ -10,7 +10,7 @@ Bienen sitzen am Flugloch eines Bienenstocks.
 
 ## Kapitel
 
-`/kurse/bienen-entdecken/03-wie-bienen-sich-verstaendigen/`
+`/themen/bienen-entdecken/03-wie-bienen-sich-verstaendigen/`
 
 ## Prompt
 

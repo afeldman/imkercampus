@@ -34,6 +34,8 @@ Hinweise für Claude Code in diesem Repo.
 - `_config.ts`: Lume-Konfiguration (`src/` als Quelle)
 - `src/_includes/layouts/`: Vento-Layouts
 - `src/index.vto`: Startseite
+- Sichtbar heißen die Bereiche „Themen“ (URLs `/themen/<slug>/`). Intern
+  bleiben `kurs:`, `kurse.yml`, `lib/kurse/` und CSS-Klassen `kurs-*`.
 - `src/_data/`: Daten (`kurse.yml`, `glossar.yml`)
 - `src/js/`: Browser-Module (Selbsttest, Fortschritt), ohne Build-Schritt
 - `lib/`: Reine Logik für Build und Vorlagen, mit Tests in `tests/`

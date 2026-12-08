@@ -10,7 +10,7 @@ Eine Varroamilbe sitzt auf dem Rücken einer Bienenpuppe in einer verdeckelten B
 
 ## Kapitel
 
-`/kurse/bienengesundheit/02-varroa/`
+`/themen/bienengesundheit/02-varroa/`
 
 ## Prompt
 

@@ -19,9 +19,9 @@ const GUELTIG = {
   quellen: [{ titel: "Quelle", url: "https://example.org" }],
 };
 
-Deno.test("sollGeprueftWerden: /kurse/ ohne kurs wird geprüft", () => {
+Deno.test("sollGeprueftWerden: /themen/ ohne kurs wird geprüft", () => {
   const { kurs: _, ...ohneKurs } = GUELTIG;
-  assert(sollGeprueftWerden("/kurse/bienen-entdecken/01-x", ohneKurs));
+  assert(sollGeprueftWerden("/themen/bienen-entdecken/01-x", ohneKurs));
 });
 
 Deno.test("sollGeprueftWerden: /index ohne kurs wird nicht geprüft", () => {
@@ -55,7 +55,7 @@ Deno.test("inhaltCheck: Kurs-Seite ohne kurs wirft mit „kurs fehlt“", () => 
   const { kurs: _, ...ohneKurs } = GUELTIG;
   let meldung = "";
   try {
-    verarbeite([seite("/kurse/bienen-entdecken/01-x", ohneKurs)]);
+    verarbeite([seite("/themen/bienen-entdecken/01-x", ohneKurs)]);
   } catch (e) {
     meldung = e instanceof Error ? e.message : String(e);
   }

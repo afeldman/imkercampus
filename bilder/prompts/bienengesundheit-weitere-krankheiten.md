@@ -10,7 +10,7 @@ Waben eines Bienenvolkes mit Brut, aufgenommen bei Tageslicht.
 
 ## Kapitel
 
-`/kurse/bienengesundheit/05-weitere-krankheiten-und-schaedlinge/`
+`/themen/bienengesundheit/05-weitere-krankheiten-und-schaedlinge/`
 
 ## Prompt
 

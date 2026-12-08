@@ -10,7 +10,7 @@ Ein Honigglas mit einem beschrifteten Etikett auf einem hellen Tisch.
 
 ## Kapitel
 
-`/kurse/honig/05-kennzeichnung-und-recht/`
+`/themen/honig/05-kennzeichnung-und-recht/`
 
 ## Prompt
 

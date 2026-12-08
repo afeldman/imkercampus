@@ -10,7 +10,7 @@ Ein Imker füllt Zuckerlösung in ein Futtergefäß am Bienenvolk.
 
 ## Kapitel
 
-`/kurse/imkern-lernen/07-spaetsommer-und-einfuetterung/`
+`/themen/imkern-lernen/07-spaetsommer-und-einfuetterung/`
 
 ## Prompt
 

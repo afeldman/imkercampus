@@ -10,7 +10,7 @@ Ein aufgeschlagenes Bestandsbuch mit handschriftlichen Einträgen neben einem Bi
 
 ## Kapitel
 
-`/kurse/bienengesundheit/06-bestandsbuch-und-tierarzneimittel/`
+`/themen/bienengesundheit/06-bestandsbuch-und-tierarzneimittel/`
 
 ## Prompt
 

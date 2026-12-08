@@ -1,31 +1,31 @@
 import { anker, assert, hatLink, readSite } from "./helpers.ts";
 
 const SEITE = "lehrkraefte/bienen-entdecken/index.html";
-const PROD_KURS = "_site/kurse/bienen-entdecken/index.html";
+const PROD_KURS = "_site/themen/bienen-entdecken/index.html";
 
 const KAPITEL = [
   {
-    url: "/kurse/bienen-entdecken/01-wer-lebt-im-bienenstock/",
+    url: "/themen/bienen-entdecken/01-wer-lebt-im-bienenstock/",
     titel: "Wer lebt im Bienenstock?",
   },
   {
-    url: "/kurse/bienen-entdecken/02-ein-bienenleben/",
+    url: "/themen/bienen-entdecken/02-ein-bienenleben/",
     titel: "Ein Bienenleben",
   },
   {
-    url: "/kurse/bienen-entdecken/03-wie-bienen-sich-verstaendigen/",
+    url: "/themen/bienen-entdecken/03-wie-bienen-sich-verstaendigen/",
     titel: "Wie Bienen sich verständigen",
   },
   {
-    url: "/kurse/bienen-entdecken/04-bestaeubung/",
+    url: "/themen/bienen-entdecken/04-bestaeubung/",
     titel: "Bestäubung: Warum wir Bienen brauchen",
   },
   {
-    url: "/kurse/bienen-entdecken/05-honigbiene-und-wildbienen/",
+    url: "/themen/bienen-entdecken/05-honigbiene-und-wildbienen/",
     titel: "Honigbiene und Wildbienen",
   },
   {
-    url: "/kurse/bienen-entdecken/06-das-bienenjahr/",
+    url: "/themen/bienen-entdecken/06-das-bienenjahr/",
     titel: "Das Bienenjahr",
   },
 ];
