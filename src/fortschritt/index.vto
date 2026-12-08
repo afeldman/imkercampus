@@ -20,7 +20,7 @@ layout: layouts/basis.vto
   <h2 id="fortschritt-{{ kurs.slug |> escape }}">{{ kurs.titel |> escape }}</h2>
   <ul class="fortschritt-liste">
     {{ for k of kapitel }}
-    <li data-kapitel="{{ k.url |> escape }}"><a href="{{ k.url |> escape }}">{{ k.title |> escape }}</a> <span class="fortschritt__stand"></span></li>
+    <li data-kapitel="{{ k.url |> url |> escape }}"><a href="{{ k.url |> escape }}">{{ k.title |> escape }}</a> <span class="fortschritt__stand"></span></li>
     {{ /for }}
   </ul>
 </section>

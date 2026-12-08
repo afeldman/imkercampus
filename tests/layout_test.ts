@@ -42,14 +42,17 @@ Deno.test("Fixture: genau ein <h1>", async () => {
   assert(anzahl === 1, `erwartet 1 <h1>, gefunden ${anzahl}`);
 });
 
-Deno.test("Fixture: @font-face nur mit /fonts/-Pfaden", async () => {
+Deno.test("Fixture: @font-face nur mit lokalen ../fonts/-Pfaden", async () => {
   const css = await readSite("css/fonts.css");
   assert(css.includes("@font-face"), "kein @font-face in basis.css");
   assert(!css.includes("http"), "fonts.css enthält eine externe URL");
   const urls = [...css.matchAll(/url\(\s*["']?([^"')]+)/g)].map((m) => m[1]);
   assert(urls.length > 0, "keine url() in @font-face");
   for (const url of urls) {
-    assert(url.startsWith("/fonts/"), `Schrift nicht unter /fonts/: ${url}`);
+    assert(
+      url.startsWith("../fonts/"),
+      `Schrift nicht unter ../fonts/: ${url}`,
+    );
   }
 });
 

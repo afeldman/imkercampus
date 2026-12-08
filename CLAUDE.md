@@ -16,7 +16,10 @@ Hinweise für Claude Code in diesem Repo.
 
 - Nur Deno-Tooling. Kein npm, yarn oder package.json. Lume: `lume/` →
   `https://deno.land/x/lume@v3.2.5/`.
-- Nur lokal. Kein Deploy, keine Domain, kein Impressum.
+- Deploy: GitHub Pages unter `https://afeldman.github.io/imkercampus/`
+  (`.github/workflows/deploy.yml`). Absolute Links nur in HTML-Seiten; Lume
+  `base_path` setzt den Unterpfad. Kopierte Dateien (CSS, JS) nutzen relative
+  Pfade. `deno task build:basis` prüft das.
 - Keine Cookies, kein Tracking, keine externen Fonts, CDNs oder Skripte.
 - Fortschritt nur in `localStorage`, Schlüssel `imkercampus:fortschritt`.
 - Dateien höchstens ~150 Zeilen, eine Verantwortung pro Datei.
@@ -34,8 +37,8 @@ Hinweise für Claude Code in diesem Repo.
 - `_config.ts`: Lume-Konfiguration (`src/` als Quelle)
 - `src/_includes/layouts/`: Vento-Layouts
 - `src/index.vto`: Startseite
-- Sichtbar heißen die Bereiche „Themen“ (URLs `/themen/<slug>/`). Intern
-  bleiben `kurs:`, `kurse.yml`, `lib/kurse/` und CSS-Klassen `kurs-*`.
+- Sichtbar heißen die Bereiche „Themen“ (URLs `/themen/<slug>/`). Intern bleiben
+  `kurs:`, `kurse.yml`, `lib/kurse/` und CSS-Klassen `kurs-*`.
 - `src/_data/`: Daten (`kurse.yml`, `glossar.yml`)
 - `src/js/`: Browser-Module (Selbsttest, Fortschritt), ohne Build-Schritt
 - `lib/`: Reine Logik für Build und Vorlagen, mit Tests in `tests/`
